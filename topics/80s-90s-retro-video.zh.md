@@ -4,7 +4,7 @@
 
 [← 返回总目录](../README_ZH.md) &nbsp;·&nbsp; [English Version](./80s-90s-retro-video.md) &nbsp;·&nbsp; **[🌐 在官网观看本专题高清合集 →](https://www.museaigen.com/zh/gallery/topics/80s-90s-retro-video)**
 
-<a href="https://www.museaigen.com/zh/gallery/topics/80s-90s-retro-video"><img src="../assets/topics/80s-90s-retro-video.jpg" alt="80/90年代怀旧视频" width="480" /></a>
+<a href="https://www.museaigen.com/zh/gallery/topics/80s-90s-retro-video"><img src="../assets/topics/80s-90s-retro-video.jpg" alt="80/90年代怀旧视频" width="260" /></a>
 
 抖音热门的 80/90年代怀旧视频生成提示词合集
 

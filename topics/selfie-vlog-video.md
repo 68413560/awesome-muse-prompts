@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) &nbsp;·&nbsp; [简体中文](./selfie-vlog-video.zh.md) &nbsp;·&nbsp; **[🌐 Watch Full HD Collection Online →](https://www.museaigen.com/gallery/topics/selfie-vlog-video)**
 
-<a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video"><img src="../assets/topics/selfie-vlog-video.jpg" alt="Selfie Vlog Videos" width="480" /></a>
+<a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video"><img src="../assets/topics/selfie-vlog-video.jpg" alt="Selfie Vlog Videos" width="260" /></a>
 
 Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting.
 

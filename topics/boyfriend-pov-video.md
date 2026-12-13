@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) &nbsp;·&nbsp; [简体中文](./boyfriend-pov-video.zh.md) &nbsp;·&nbsp; **[🌐 Watch Full HD Collection Online →](https://www.museaigen.com/gallery/topics/boyfriend-pov-video)**
 
-<a href="https://www.museaigen.com/gallery/topics/boyfriend-pov-video"><img src="../assets/topics/boyfriend-pov-video.jpg" alt="Boyfriend POV Videos" width="480" /></a>
+<a href="https://www.museaigen.com/gallery/topics/boyfriend-pov-video"><img src="../assets/topics/boyfriend-pov-video.jpg" alt="Boyfriend POV Videos" width="260" /></a>
 
 First-person boyfriend POV AI video prompts featuring natural eye contact, cozy everyday dates, and realistic interactive moments.
 

@@ -4,7 +4,7 @@
 
 [← 返回总目录](../README_ZH.md) &nbsp;·&nbsp; [English Version](./boyfriend-pov-video.md) &nbsp;·&nbsp; **[🌐 在官网观看本专题高清合集 →](https://www.museaigen.com/zh/gallery/topics/boyfriend-pov-video)**
 
-<a href="https://www.museaigen.com/zh/gallery/topics/boyfriend-pov-video"><img src="../assets/topics/boyfriend-pov-video.jpg" alt="男友POV视角互动" width="480" /></a>
+<a href="https://www.museaigen.com/zh/gallery/topics/boyfriend-pov-video"><img src="../assets/topics/boyfriend-pov-video.jpg" alt="男友POV视角互动" width="260" /></a>
 
 第一人称男友视角互动 AI 视频提示词合集，涵盖日常约会、近距离眼神交流与自然对话等真实沉浸式场景。
 

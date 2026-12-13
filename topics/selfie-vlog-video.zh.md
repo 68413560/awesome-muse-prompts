@@ -4,7 +4,7 @@
 
 [← 返回总目录](../README_ZH.md) &nbsp;·&nbsp; [English Version](./selfie-vlog-video.md) &nbsp;·&nbsp; **[🌐 在官网观看本专题高清合集 →](https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video)**
 
-<a href="https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video"><img src="../assets/topics/selfie-vlog-video.jpg" alt="自拍Vlog" width="480" /></a>
+<a href="https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video"><img src="../assets/topics/selfie-vlog-video.jpg" alt="自拍Vlog" width="260" /></a>
 
 真实手机前置自拍与日常 Vlog 风格 AI 视频提示词合集，还原自然手持质感、微动作表情与生活化光影氛围。
 

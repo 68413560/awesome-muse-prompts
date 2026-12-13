@@ -4,7 +4,7 @@
 
 [← 返回总目录](../README_ZH.md) &nbsp;·&nbsp; [English Version](./fashion-closeup-video.md) &nbsp;·&nbsp; **[🌐 在官网观看本专题高清合集 →](https://www.museaigen.com/zh/gallery/topics/fashion-closeup-video)**
 
-<a href="https://www.museaigen.com/zh/gallery/topics/fashion-closeup-video"><img src="../assets/topics/fashion-closeup-video.jpg" alt="时尚特写" width="480" /></a>
+<a href="https://www.museaigen.com/zh/gallery/topics/fashion-closeup-video"><img src="../assets/topics/fashion-closeup-video.jpg" alt="时尚特写" width="260" /></a>
 
 电影级人像与时尚特写 AI 视频提示词合集，专注精致五官光影、夜景街拍氛围与高质感微距运镜细节。
 

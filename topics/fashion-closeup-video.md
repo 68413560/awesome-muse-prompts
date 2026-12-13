@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) &nbsp;·&nbsp; [简体中文](./fashion-closeup-video.zh.md) &nbsp;·&nbsp; **[🌐 Watch Full HD Collection Online →](https://www.museaigen.com/gallery/topics/fashion-closeup-video)**
 
-<a href="https://www.museaigen.com/gallery/topics/fashion-closeup-video"><img src="../assets/topics/fashion-closeup-video.jpg" alt="Fashion Close-Up Videos" width="480" /></a>
+<a href="https://www.museaigen.com/gallery/topics/fashion-closeup-video"><img src="../assets/topics/fashion-closeup-video.jpg" alt="Fashion Close-Up Videos" width="260" /></a>
 
 Cinematic fashion and portrait close-up AI video prompts highlighting editorial lighting, night street atmosphere, and expressive macro camera work.
 

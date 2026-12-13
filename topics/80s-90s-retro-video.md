@@ -4,7 +4,7 @@
 
 [← Back to README](../README.md) &nbsp;·&nbsp; [简体中文](./80s-90s-retro-video.zh.md) &nbsp;·&nbsp; **[🌐 Watch Full HD Collection Online →](https://www.museaigen.com/gallery/topics/80s-90s-retro-video)**
 
-<a href="https://www.museaigen.com/gallery/topics/80s-90s-retro-video"><img src="../assets/topics/80s-90s-retro-video.jpg" alt="80s &amp; 90s Retro Video" width="480" /></a>
+<a href="https://www.museaigen.com/gallery/topics/80s-90s-retro-video"><img src="../assets/topics/80s-90s-retro-video.jpg" alt="80s &amp; 90s Retro Video" width="260" /></a>
 
 A collection of prompts for generating popular 80s/90s nostalgic videos on TikTok.
 
