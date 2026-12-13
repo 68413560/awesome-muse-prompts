@@ -1,51 +1,58 @@
+<div align="center">
+
 # Boyfriend POV Videos
 
-[← Back to Index](../README.md) · [中文版](./boyfriend-pov-video.zh.md) · [Browse Live Topic on Muse AI Generator →](https://www.museaigen.com/gallery/topics/boyfriend-pov-video)
+[← Back to README](../README.md) &nbsp;·&nbsp; [简体中文](./boyfriend-pov-video.zh.md) &nbsp;·&nbsp; **[🌐 Watch Full HD Collection Online →](https://www.museaigen.com/gallery/topics/boyfriend-pov-video)**
+
+<a href="https://www.museaigen.com/gallery/topics/boyfriend-pov-video"><img src="../assets/topics/boyfriend-pov-video.jpg" alt="Boyfriend POV Videos" width="480" /></a>
 
 First-person boyfriend POV AI video prompts featuring natural eye contact, cozy everyday dates, and realistic interactive moments.
 
-This collection contains **10** curated prompts.
+**11** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
+
+</div>
 
 ---
 
-### Playful Girlfriend Handheld Phone POV
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/glasses-girl-head-tilt-wink"><img src="../assets/thumbs/glasses-girl-head-tilt-wink.jpg" alt="Glasses Girl's Sweet Head-Tilt Wink" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/glasses-girl-head-tilt-wink">Glasses Girl's Sweet Head-Tilt Wink</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/0xbawan/status/2131235953859760636">x.com</a></sub><br/><sub>#Boyfriend POV #Close-Up #Portrait</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/glasses-girl-head-tilt-wink"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>9:16 vertical indoor lifestyle close-up portrait video, 10 seconds, handheld selfie/boyfriend-POV close-up, shallow depth of field with natural bokeh.
 
-**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16`
+A young East Asian girl with long jet-black hair loosely tied in a low ponytail, naturally loose fine bangs and stray strands around her forehead and both sides of her cheeks; wearing thin silver metal oval-frame glasses, small white pearl stud earrings, and an ultra-fine silver pendant necklace; dressed in a simple white thin-strap camisole/tank top, revealing her collarbones and shoulder-neck lines; natural dimples on her face.
 
-[![Playful Girlfriend Handheld Phone POV](https://img.museaigen.com/datasite/covers/e04c3e72-97e9-4864-a07a-ecac715141cb.webp)](https://www.museaigen.com/gallery/playful-girlfriend-handheld-pov)
+Soft natural indoor lighting; the background is a dark green vintage textured wall/backdrop curtain with natural blur at the edges; light comes from the front side and softly illuminates her face, glasses frames and hair strands, creating delicate, vivid subtle glimmer highlights and warm skin-tone texture.
 
-> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/playful-girlfriend-handheld-pov)**
+Second-by-second action and camera movement:
+0-2s: The video opens in close-up. The girl tilts her head slightly downward, angled to the side of the camera, laughing openly and shyly with her teeth showing, her eyes curving into crescent moons; her expression is sweet, candid and genuine, with strands of hair gently hanging down.
+2.5-4.5s: Still smiling, she slowly lifts her head and tilts it strongly to her right, raising her gaze to meet the camera; a gentle, affectionate sweet smile plays at the corners of her mouth, her eyes clear and loving, dimples faintly visible.
+5-6.5s: Keeping her head tilted, she subtly adjusts her expression, smiling softly at the camera with extremely natural tiny blinks and micro-movements of her face, her eyes full of affection.
+7-8.5s: She slightly straightens her head and leans closer to the camera again, breaking into a bright, sweet, toothy laugh, her eyes lively and expressive.
+8.5-10s: She tilts her head slightly, playfully gives the camera a sweet wink with her right eye, and ends with a subtle, satisfied sweet smile at the corners of her mouth—extremely vivid and natural.
 
-<details>
-<summary><b>View Full Prompt</b></summary>
-
-```text
-My girlfriend acting playfully affectionate and clingy toward me, intimate mood, handheld phone camera POV with natural slight shake.
-```
-
-</details>
-
----
-
-### Night Snow Toss and Hair Flip
-
-**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/bobolv235824/status/2129066120250531929)
-
-[![Night Snow Toss and Hair Flip](https://img.museaigen.com/datasite/covers/a4c45bed-424e-47a9-9e84-bb10d680c1e5.webp)](https://www.museaigen.com/gallery/night-snow-street-blonde-hair-toss-follow-cam)
-
-> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/night-snow-street-blonde-hair-toss-follow-cam)**
-
-<details>
-<summary><b>View Full Prompt</b></summary>
-
-```text
-Generate a 9:16 vertical nighttime snow-field handheld follow-cam phone video at 720×1280, 30 fps. Continuous footage from F000 to F281, total duration 9.40 seconds. All left and right directions refer to the viewer's perspective. The same young adult woman on the snow has ultra-long pale golden-blonde loose hair and wears a black fur-trimmed hooded down puffer jacket, black pleated mini skirt, and white fleece gloves. The opening frame shows her from behind, offset to the right. She takes small weight-shifting steps, turns toward frame-right to face front, and tosses a handful of powder snow cupped in her hands up over her head. Snow powder drifts down between her face and the lens for a moment. She lowers both hands, leans forward, and lifts her gaze as the camera moves closer. After close eye contact, she spins toward frame-right, whipping her blonde hair horizontally across the frame, turns back toward the lens, and settles naturally with a faint smile. Actions connect on exact second beats: snow is tossed only once, and the hair flip is driven by one continuous spin.
+Preserve realistic skin texture, pores, fine peach fuzz and natural light and shadow; lenses show no harsh reflections or distortion; no excessive skin smoothing, no plastic look, no obvious frame drops, and no facial feature distortion.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/night-snow-street-blonde-hair-toss-follow-cam"><img src="../assets/thumbs/night-snow-street-blonde-hair-toss-follow-cam.jpg" alt="Night Snow Toss and Hair Flip" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/night-snow-street-blonde-hair-toss-follow-cam">Night Snow Toss and Hair Flip</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/bobolv235824/status/2129066120250531929">x.com</a></sub><br/><sub>#Boyfriend POV #Winter Snow #Night</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/night-snow-street-blonde-hair-toss-follow-cam"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Generate a 9:16 vertical nighttime snow-field handheld follow-cam phone video at 720×1280, 30 fps. Continuous footage from F000 to F281, total duration 9.40 seconds. All left and right directions refer to the viewer's perspective. The same young adult woman on the snow has ultra-long pale golden-blonde loose hair and wears a black fur-trimmed hooded down puffer jacket, black pleated mini skirt, and white fleece gloves. The opening frame shows her from behind, offset to the right. She takes small weight-shifting steps, turns toward frame-right to face front, and tosses a handful of powder snow cupped in her hands up over her head. Snow powder drifts down between her face and the lens for a moment. She lowers both hands, leans forward, and lifts her gaze as the camera moves closer. After close eye contact, she spins toward frame-right, whipping her blonde hair horizontally across the frame, turns back toward the lens, and settles naturally with a faint smile. Actions connect on exact second beats: snow is tossed only once, and the hair flip is driven by one continuous spin.
 
 The location is a wide packed-snow street under a deep blue night sky. Nearby snow shows sparse footprints, tiny surface bumps, and faint gray tracks from people and vehicles. At mid-right lies a long, slightly darker diagonal groove running from frame-right down toward the bottom border during motion, serving as a reference for camera roll. In the distance stand dark gray buildings whose pitched roof silhouettes cut into the deep blue sky, overlapped by scattered bare branches and dark tree crowns in front. Near the top edge of the first frame hangs a string of red-orange lanterns beside a taller cool-white streetlight casting a small halo. Farther down the street, strings of red lanterns stretch into the distance with spacing between lights. In the mid-far distance appear a green car, a bright glass micro-car, tiny distant red-and-white figures, a cool-white horizontal signboard, and a warm yellowish-red storefront sign, with occasional small headlights near the horizon. The lightboxes are bright yet small, reading as distant storefront glow blocks against the background. All facades, lamp posts, vehicles, and snow tracks keep fixed spatial positions, sweeping past coherently with the single handheld viewpoint.
 
 The color palette distributes deep blue overhead, cool white underfoot, and small accents of warm red in the distance, with real skin taking on slight warmth under close practical white light. The snow surface is brighter than the night sky, showing a layer of compacted granular texture. Lanterns look saturated against the dark sky with slight halation, while storefront lightboxes and streetlights illuminate small local pockets. The bright snow bounces a cool fill onto the black jacket, white gloves, and hanging blonde hair, while warm streetlights leave faint warm highlight lines along the crown and outer strands. Skin tone is desaturated warm pink with faint blush on cheeks and nose tip, and small natural highlights along the nose bridge and under-eyes. Shadows retain detail, with mild smartphone night-shot grain and compression softness. As snow powder passes in front of her face, local contrast drops in a misty white veil before returning to original contrast once dispersed.
 
-[Subject, Hair Color & Outfit]
+[Subject, Hair Color &amp; Outfit]
 
 This adult woman has a soft narrow oval face, natural slender eyebrows, and a rounded chin, retaining consistent eye shape and spacing. When open, her eyes catch tiny practical light specks; after tossing the snow, her nose tip and cheeks flush lightly; her lips are soft muted rose-pink and open only slightly. Wispy bangs drape thinly across the center and sides of her forehead, letting forehead skin show between strands. In profile, the line from nose tip to jaw belongs to the exact same facial structure seen later in frontal close-up. At first she watches her hands and the snow, squints briefly with parted lips inside the snow mist, then lowers her gaze, lifts her face, holds eye contact close-up, and finally lifts both mouth corners lightly. Emotion builds beat by beat through subtle shifts in eyelids, chin, and mouth corners.
 
@@ -55,7 +62,7 @@ The down jacket shell, hood body, full fluffy fur hood trim, and horizontal quil
 
 A black pleated mini skirt peeks beneath the down jacket hem. Pleat roots are evenly spaced, alternating front and back faces shifting between black and gray under light, swaying softly with her steps slightly behind her hip rotation. Below the skirt she wears fitted gray tights and light-colored winter boots with clear cuffs, soles, and contact shadows on the snow. Both hands wear matching neutral-white fleece gloves with uniform tone from fingertips to cuffs, subtle cool-gray shading in palms and between fingers, and faint warm-white cast near streetlights. The gloves look denser than snow with steady outlines along fingers and wrists. While cupping snow, a loose cluster sits between and above both palms with crumbly edges; once tossed, the snow separates cleanly while both gloves keep their exact fleece volume. When powder snow drifts in front of black sleeves, blonde hair, or white gloves, it naturally obscures them by depth order.
 
-[Camera Movement & Snow Particles]
+[Camera Movement &amp; Snow Particles]
 
 Retain the vertical bobbing and roll of a handheld smartphone follow-cam. At the start, the camera looks slightly downward from behind and to her side, with broad snow filling the lower frame and the distant street slanting toward upper frame-right. As she turns front-facing, the camera operator shifts position and angle, rolling through level until the distant street slants down toward lower frame-right, roof silhouettes and lantern lines tilting in sync. During the snow toss, much of her hem and the ground remain visible; next, the camera steps briefly closer as some powder drifts toward the lens. After she lowers her hands, it eases back to a wider medium shot, then pushes into a chest-up close-up around 4.03s. Following the hair flip, framing returns to a slightly wider chest-to-waist shot while keeping camera tilt. Distance changes are simultaneously evident from facial scale, parallax of background vehicles, and bottom-edge cropping. Snow specks, hair tips, and streetlights blur proportionally by distance.
 
@@ -114,159 +121,103 @@ Hair color shifting, orange hair, neon yellow hair, large dark roots, black bang
 
 [Final Cut Alignment]
 
-Verify F000 rear view and tilted framing, F028 turn-around position, F034–F040 snow burst height and hand landing spots, F083 near-snow soft white veil, F109 forward lean and F133 close-up, F186 black jacket rear view, F192 horizontal sweeping blonde hair, F204–F207 brief motion-softening beat, and F221–F281 closing eye contact. Compare occlusion speeds point by point, preserving natural hang time for snow dispersal and hair settling. For audio alignment, mux the original sound from 0.000s at 1.0x speed and trim the trailing ~0.05s of the ~9.45s audio track to match the 9.40s picture end.
-```
-
-</details>
-
----
-
-### Windy Rooftop Sunset Promise POV
-
-**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2107296871043744175)
-
-[![Windy Rooftop Sunset Promise POV](https://img.museaigen.com/datasite/covers/55f7bc65-0fe8-4dc2-b79d-96b6729336a4.webp)](https://www.museaigen.com/gallery/windy-rooftop-sunset-promise-pov)
-
-> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/windy-rooftop-sunset-promise-pov)**
-
-<details>
-<summary><b>View Full Prompt</b></summary>
-
-```text
-9:16 vertical short video, 720×1280 resolution, 10 seconds duration, with live ambient sound and character dialogue audio, realistic live-action texture. Strict first-person POV: the camera is the boyfriend's eyes, iPhone candid lifestyle style with natural slight handheld shake, occasional organic soft focus, and casual framing. Female lead Lin Wantang follows the character reference image: a stunning East Asian beauty with long black hair, delicate features, fair skin, gentle and sweet aura, and a great figure. The boyfriend never appears on screen; only his hand or forearm may occasionally appear at the edge of the frame. No subtitles, no watermarks, no overlaid text effects. The storyline is intimate and flirtatious yet tasteful, never crossing boundaries, explicit, or deliberately revealing. Scene: watching the sunset on a rooftop, strong breeze, distant city skyline. Her long hair whips softly in the wind as she leans her head toward the camera (onto the boyfriend's shoulder), and the camera tilts slightly downward. She whispers softly: "Let's watch every sunset together from now on, okay?" Sound of wind, gentle and quiet. Highlight: her silhouette with windblown hair in the sunset afterglow.
-```
-
-</details>
-
----
-
-### Rooftop Sunset Back Hug Boyfriend POV
-
-**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2106978313550102814)
-
-[![Rooftop Sunset Back Hug Boyfriend POV](https://img.museaigen.com/datasite/covers/946f251f-4c45-4211-bcea-82e16359ef26.webp)](https://www.museaigen.com/gallery/rooftop-sunset-back-hug-pov)
-
-> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/rooftop-sunset-back-hug-pov)**
-
-<details>
-<summary><b>View Full Prompt</b></summary>
-
-```text
-Authentic iPhone candid lifestyle shot. Strict first-person perspective throughout: the camera is the boyfriend's eyes, the boyfriend himself never appears on screen, and only his hands or forearms may occasionally enter the edge of the frame. Subject: a young East Asian beauty, her long black hair tinted golden-red by the setting sun, wearing a long dress with a flowing hem. Setting: rooftop at dusk, the sun slowly sinking as the sky shifts from golden-red to purple. Action: 0-2s: Facing away from the camera, she opens her arms into the wind, hair and skirt billowing as the sunset rims her in gold, looking like a painting. 2-4s: The camera steps closer; she turns back, her backlit smiling face warm and radiant. 4-6s: Both forearms enter the frame from behind and gently wrap around her waist; she leans back slightly, resting right in front of the camera (in the boyfriend's embrace). 6-10s: Together they watch the sun dip below the horizon as the sky shifts colors; she whispers, "Let's come watch again tomorrow," and the camera gives a gentle nod (agreeing). Dialogue: "Let's come watch again tomorrow." Audio: rooftop wind and faint distant city voices. No subtitles, watermarks, or logos.
-```
-
-</details>
-
----
-
-### Living Room Doodle Pouty Cheeks POV
-
-**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2107353193579462871)
-
-[![Living Room Doodle Pouty Cheeks POV](https://img.museaigen.com/datasite/covers/26aed449-91d9-4a78-ae30-5d7243a31769.webp)](https://www.museaigen.com/gallery/living-room-doodle-pouty-cheeks-pov)
-
-> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/living-room-doodle-pouty-cheeks-pov)**
-
-<details>
-<summary><b>View Full Prompt</b></summary>
-
-```text
-9:16 vertical short video, 720×1280 resolution, 10 seconds duration, with live ambient sound and character dialogue audio, realistic live-action texture. Strict first-person POV: the camera is the boyfriend's eyes, iPhone candid lifestyle style with natural slight handheld shake, occasional organic soft focus, and casual framing. Female lead Lin Wantang follows the character reference image: a stunning East Asian beauty with long black hair, delicate features, fair skin, gentle and sweet aura, and a great figure. The boyfriend never appears on screen; only his hand or forearm may occasionally appear at the edge of the frame. No subtitles, no watermarks, no overlaid text effects. The storyline is intimate and flirtatious yet tasteful, never crossing boundaries, explicit, or deliberately revealing. Scene: living room, she holds a drawing board and sketches earnestly, then solemnly holds the drawing up to the camera—on the paper is a stick figure with chubby bun-like cheeks. She explains earnestly: "This is art—it captures your essence." The boyfriend bursts out laughing. She puffs out her cheeks: "Keep laughing and my face is really going to look like this." Then she holds up the drawing while puffing her chubby cheeks in frame, fishing for praise. Afternoon sunlight, lighthearted and funny. Highlight: her puffed-up cheeks framed right alongside her "masterpiece."
-```
-
-</details>
-
----
-
-### Beach Sunset White Dress Lookback POV
-
-**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `16:9` · **Source:** [x.com](https://x.com/7998l201/status/2107341007495037314)
-
-[![Beach Sunset White Dress Lookback POV](https://img.museaigen.com/datasite/covers/dcc701c3-0f47-4ef3-956b-e47cfed1670f.webp)](https://www.museaigen.com/gallery/beach-sunset-white-dress-lookback-pov)
-
-> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/beach-sunset-white-dress-lookback-pov)**
-
-<details>
-<summary><b>View Full Prompt</b></summary>
-
-```text
-9:16 vertical short video, 720×1280 resolution, 10 seconds duration, with live ambient sound and character dialogue audio, realistic live-action texture. Strict first-person POV: the camera is the boyfriend's eyes, iPhone candid lifestyle style with natural slight handheld shake, occasional organic soft focus, and casual framing. Female lead Lin Wantang follows the character reference image: a stunning East Asian beauty with long black hair, delicate features, fair skin, gentle and sweet aura, and a great figure. The boyfriend never appears on screen; only his hand or forearm may occasionally appear at the edge of the frame. No subtitles, no watermarks, no overlaid text effects. The storyline is intimate and flirtatious yet tasteful, never crossing boundaries, explicit, or deliberately revealing. Scene: seaside beach at sunset. Wearing a long white dress, she holds up her skirt and runs ahead, then suddenly looks back and calls out: "Hurry up!" The ocean breeze lifts the hem of her dress, her long hair flies in the wind, and her smile shines brighter than the setting sun. Sound of ocean waves, breathtakingly poetic. Highlight: the exact moment she looks back—white dress, sea breeze, and setting sun.
-```
-
-</details>
-
----
-
-### Late Night Rock Paper Scissors POV
-
-**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2105684399866159339)
-
-[![Late Night Rock Paper Scissors POV](https://img.museaigen.com/datasite/covers/abb63b01-092e-4846-bea0-6dbe7d6af467.webp)](https://www.museaigen.com/gallery/late-night-rock-paper-scissors-pov)
-
-> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/late-night-rock-paper-scissors-pov)**
-
-<details>
-<summary><b>View Full Prompt</b></summary>
-
-```text
-Vertical 9:16, first-person boyfriend POV, continuing from the previous crayfish night episode. Late-night apartment living room, authentic iPhone candid lifestyle shot. Overall vibe: playful late-night post-snack rivalry—"best two out of three, the winner gets to make one demand." Same young adult East Asian woman, wearing an oversized dark T-shirt, barefoot, hair loosely tied up, fired up to compete. [Strict Perspective Rule: strict first-person POV throughout; the camera is the boyfriend's eyes, the boyfriend himself never appears in frame, only his voice and laughter can be heard.] 0-2s: Half-cleared crayfish leftovers sit on the coffee table with two cans of cola in the middle. She sits cross-legged on the rug, gets a mischievous idea as her eyes dart, pats the empty spot beside her, and looks excitedly at the camera: "Come on! Rock, paper, scissors, best two out of three—the winner gets to make any demand, anything at all!" The camera (you) laughs and sits down, gently swaying. 2-5s: Round one: your hand and hers enter the frame together—"Rock, paper, scissors!" She throws paper, you throw rock; she wins. She pumps her fist with a quiet "Yes!" and bobs her head smugly. Round two: she throws scissors, you throw paper; she wins again! She leans close to the lens, raises an eyebrow, and draws out playfully: "Oh my—what good luck," wagging a smug finger in front of you. 5-8s: The tiebreaker round; both get serious. She counts word by word: "Three—two—one!" Both hands shoot out at once: she throws rock, you throw paper, and you win! Laughing, you raise your winning hand and wave it in front of the camera. Her eyes go wide in disbelief and she immediately plays sore loser, waving her hands: "No, no! That round doesn't count, my hand slipped, do-over!" reaching out to grab your hand for another round. 8-10s: You (off-screen voice, low and chuckling) pin her hand down: "A bet's a bet. Go ahead, any demand you want." She goes quiet for a second, her eyes flicking playfully, then leans close to the lens with a mischievous smile and lowers her voice: "Then... peel shrimp for me for the rest of our lives." She gets shy and bursts out laughing right after saying it, reaching out to cover the camera lens like hiding her face in bashfulness; the shot ends in her laughter and the darkness of her palm. Character performance: the same young adult East Asian woman cycling through four beats—excited, smug, playfully cheating, and shy. Intimacy comes from hand-game interaction, leaning close to the lens, and the final sweet confession—pure childish couple sweetness, with no explicit or sexual actions. Camera language: iPhone main camera standard video mode, genuine handheld feel at seated eye level, subtle shake and focus breathing, slight follow-through motion on the throws, one continuous 10-second single take with no cuts. No gimbal smoothness, big zooms/pushes, orbiting shots, or slow motion. Environment motion: steady warm living room lighting; empty crayfish boxes and cola cans on the coffee table (one can popping open with a fizz); rug creases; loose hair strands swaying as she leans in. Audio: both shouting "Rock, paper, scissors" in unison, her cheerful "Yes!", playful laughter as she protests, the fizz of a cola can opening, your low chuckle, her soft final line "peel shrimp for me for the rest of our lives," and her laughter as she covers the lens. Constraints: strict first-person POV throughout, boyfriend never appears in frame; frequent hand visibility, strictly no deformed fingers, extra fingers, or distorted hands; no exaggerated hip-swaying runway poses, no rapid hair whipping, no deliberate pulling or exposing of clothing, no vulgar wardrobe malfunctions or explicit sexual content, no close-ups of chest or legs, no body proportion shifts, no clothing warping, no facial drift, no heavy skin smoothing, no cinematic shallow depth of field, no commercial ad photoshoot look.
-```
-
-</details>
-
----
-
-### New Dress Playful Wink Chase POV
-
-**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2107325807287058803)
-
-[![New Dress Playful Wink Chase POV](https://img.museaigen.com/datasite/covers/dcf32952-6add-4095-8cb6-34a561ab540e.webp)](https://www.museaigen.com/gallery/new-dress-playful-wink-chase-pov)
-
-> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/new-dress-playful-wink-chase-pov)**
-
-<details>
-<summary><b>View Full Prompt</b></summary>
-
-```text
-9:16 vertical short video, 720×1280 resolution, 10 seconds duration, with live ambient sound and character dialogue audio, realistic live-action texture. Strict first-person POV: the camera is the boyfriend's eyes, iPhone candid lifestyle style with natural slight handheld shake, occasional organic soft focus, and casual framing. Female lead Lin Wantang follows the character reference image: a stunning East Asian beauty with long black hair, delicate features, fair skin, gentle and sweet aura, and a great figure. The boyfriend never appears on screen; only his hand or forearm may occasionally appear at the edge of the frame. No subtitles, no watermarks, no overlaid text effects. The storyline is intimate and flirtatious yet tasteful, never crossing boundaries, explicit, or deliberately revealing. Scene: at home, she tries on a new dress, turns around to ask, "How does it look?" and throws a wink at the camera with a sultry, mischievous gaze. The camera visibly jolts and steps back half a pace. She chases after him smugly: "Oh, running away already? Don't run!" Playful laughing chase with handheld camera shake. Playful, tasteful dialogue that stays appropriate. Highlight: the close-up of her gorgeous, mischievously alluring wink with captivating eyes.
-```
-
-</details>
-
----
-
-### Riverside Breeze Boyfriend POV Shoulder Lean
-
-**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16` · **Source:** [x.com](https://x.com/7998l201/status/2106801702729089505)
-
-[![Riverside Breeze Boyfriend POV Shoulder Lean](https://img.museaigen.com/datasite/covers/d4b25797-8bd0-41fd-88a7-e7c99718c5f2.webp)](https://www.museaigen.com/gallery/riverside-evening-breeze-pov-lean)
-
-> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/riverside-evening-breeze-pov-lean)**
-
-<details>
-<summary><b>View Full Prompt</b></summary>
-
-```text
-Chinese prompt: [POV Boyfriend Perspective, Episode 94, 10s, 9:16 vertical] Authentic iPhone candid lifestyle shot. Strict first-person perspective throughout: the camera is the boyfriend's eyes, the boyfriend himself never appears on screen, and only his hand or forearm may occasionally enter the edge of the frame. Subject: a young East Asian beauty with long black hair and a breathtaking side profile, the kind who looks impossibly gorgeous when the breeze blows. Setting: by the river at dusk, a brisk evening breeze blowing, shimmering water on the river surface, distant city lights just coming on. Action: 0-2s: She stands by the riverside railing as the evening breeze tousles her long hair; she lifts a hand to tuck strands behind her ear, her side profile stunning in the twilight. 2-5s: The camera slowly moves closer; she turns toward the camera with hair still fluttering and gives a gentle smile. 5-7s: A forearm enters the frame as the boyfriend reaches out to hold down her windblown hair; she leans in naturally, resting her head lightly beside the camera (on the boyfriend's shoulder). 7-10s: The two watch the river together with the breeze brushing past and distant lights twinkling; she whispers, "This is so nice," and the camera subtly nods. Dialogue: "This is so nice." Audio: river breeze and lapping water. No subtitles, watermarks, or logos.
-```
-
-</details>
-
----
-
-### Boyfriend POV
-
-**Model:** [Muse Video](https://www.museaigen.com/models/muse-video) · **Type:** Video · **Aspect Ratio:** `9:16`
-
-[![Boyfriend POV](https://img.museaigen.com/datasite/covers/6db0962a-a5e4-4381-aff6-717b202bfb84.webp)](https://www.museaigen.com/gallery/boyfriend-pov)
-
-> ▶ **[Watch HD Video & Try This Prompt Online →](https://www.museaigen.com/gallery/boyfriend-pov)**
-
-<details>
-<summary><b>View Full Prompt</b></summary>
-
-```text
-Vertical 9:16, 10 seconds, one continuous shot, no cuts. Strict first-person perspective (POV) with the boyfriend: the camera is the boyfriend's eyes; the boyfriend is never fully in the frame, only his hands or forearms are allowed. Realistic iPhone handheld shooting feel, slight natural camera shake, no subtitles, no watermarks, no logos.
+Verify F000 rear view and tilted framing, F028 turn-around position, F034–F040 snow burst height and hand landing spots, F083 near-snow soft white veil, F109 forward lean and F133 close-up, F186 black jacket rear view, F192 horizontal sweeping blonde hair, F204–F207 brief motion-softening beat, and F221–F281 closing eye contact. Compare occlusion speeds point by point, preserving natural hang time for snow dispersal and hair settling. For audio alignment, mux the original sound from 0.000s at 1.0x speed and trim the trailing ~0.05s of the ~9.45s audio track to match the 9.40s picture end.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/windy-rooftop-sunset-promise-pov"><img src="../assets/thumbs/windy-rooftop-sunset-promise-pov.jpg" alt="Windy Rooftop Sunset Promise POV" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/windy-rooftop-sunset-promise-pov">Windy Rooftop Sunset Promise POV</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/7998l201/status/2107296871043744175">x.com</a></sub><br/><sub>#Boyfriend POV #Sunset #Handheld</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/windy-rooftop-sunset-promise-pov"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>9:16 vertical short video, 720×1280 resolution, 10 seconds duration, with live ambient sound and character dialogue audio, realistic live-action texture. Strict first-person POV: the camera is the boyfriend's eyes, iPhone candid lifestyle style with natural slight handheld shake, occasional organic soft focus, and casual framing. Female lead Lin Wantang follows the character reference image: a stunning East Asian beauty with long black hair, delicate features, fair skin, gentle and sweet aura, and a great figure. The boyfriend never appears on screen; only his hand or forearm may occasionally appear at the edge of the frame. No subtitles, no watermarks, no overlaid text effects. The storyline is intimate and flirtatious yet tasteful, never crossing boundaries, explicit, or deliberately revealing. Scene: watching the sunset on a rooftop, strong breeze, distant city skyline. Her long hair whips softly in the wind as she leans her head toward the camera (onto the boyfriend's shoulder), and the camera tilts slightly downward. She whispers softly: &quot;Let's watch every sunset together from now on, okay?&quot; Sound of wind, gentle and quiet. Highlight: her silhouette with windblown hair in the sunset afterglow.</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/rooftop-sunset-back-hug-pov"><img src="../assets/thumbs/rooftop-sunset-back-hug-pov.jpg" alt="Rooftop Sunset Back Hug Boyfriend POV" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/rooftop-sunset-back-hug-pov">Rooftop Sunset Back Hug Boyfriend POV</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/7998l201/status/2106978313550102814">x.com</a></sub><br/><sub>#Boyfriend POV #Sunset #Handheld</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/rooftop-sunset-back-hug-pov"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Authentic iPhone candid lifestyle shot. Strict first-person perspective throughout: the camera is the boyfriend's eyes, the boyfriend himself never appears on screen, and only his hands or forearms may occasionally enter the edge of the frame. Subject: a young East Asian beauty, her long black hair tinted golden-red by the setting sun, wearing a long dress with a flowing hem. Setting: rooftop at dusk, the sun slowly sinking as the sky shifts from golden-red to purple. Action: 0-2s: Facing away from the camera, she opens her arms into the wind, hair and skirt billowing as the sunset rims her in gold, looking like a painting. 2-4s: The camera steps closer; she turns back, her backlit smiling face warm and radiant. 4-6s: Both forearms enter the frame from behind and gently wrap around her waist; she leans back slightly, resting right in front of the camera (in the boyfriend's embrace). 6-10s: Together they watch the sun dip below the horizon as the sky shifts colors; she whispers, &quot;Let's come watch again tomorrow,&quot; and the camera gives a gentle nod (agreeing). Dialogue: &quot;Let's come watch again tomorrow.&quot; Audio: rooftop wind and faint distant city voices. No subtitles, watermarks, or logos.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/living-room-doodle-pouty-cheeks-pov"><img src="../assets/thumbs/living-room-doodle-pouty-cheeks-pov.jpg" alt="Living Room Doodle Pouty Cheeks POV" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/living-room-doodle-pouty-cheeks-pov">Living Room Doodle Pouty Cheeks POV</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/7998l201/status/2107353193579462871">x.com</a></sub><br/><sub>#Boyfriend POV #Handheld #Hand Gestures</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/living-room-doodle-pouty-cheeks-pov"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>9:16 vertical short video, 720×1280 resolution, 10 seconds duration, with live ambient sound and character dialogue audio, realistic live-action texture. Strict first-person POV: the camera is the boyfriend's eyes, iPhone candid lifestyle style with natural slight handheld shake, occasional organic soft focus, and casual framing. Female lead Lin Wantang follows the character reference image: a stunning East Asian beauty with long black hair, delicate features, fair skin, gentle and sweet aura, and a great figure. The boyfriend never appears on screen; only his hand or forearm may occasionally appear at the edge of the frame. No subtitles, no watermarks, no overlaid text effects. The storyline is intimate and flirtatious yet tasteful, never crossing boundaries, explicit, or deliberately revealing. Scene: living room, she holds a drawing board and sketches earnestly, then solemnly holds the drawing up to the camera—on the paper is a stick figure with chubby bun-like cheeks. She explains earnestly: &quot;This is art—it captures your essence.&quot; The boyfriend bursts out laughing. She puffs out her cheeks: &quot;Keep laughing and my face is really going to look like this.&quot; Then she holds up the drawing while puffing her chubby cheeks in frame, fishing for praise. Afternoon sunlight, lighthearted and funny. Highlight: her puffed-up cheeks framed right alongside her &quot;masterpiece.&quot;</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/beach-sunset-white-dress-lookback-pov"><img src="../assets/thumbs/beach-sunset-white-dress-lookback-pov.jpg" alt="Beach Sunset White Dress Lookback POV" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/beach-sunset-white-dress-lookback-pov">Beach Sunset White Dress Lookback POV</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/7998l201/status/2107341007495037314">x.com</a></sub><br/><sub>#Boyfriend POV #Coast #Sunset</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/beach-sunset-white-dress-lookback-pov"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>9:16 vertical short video, 720×1280 resolution, 10 seconds duration, with live ambient sound and character dialogue audio, realistic live-action texture. Strict first-person POV: the camera is the boyfriend's eyes, iPhone candid lifestyle style with natural slight handheld shake, occasional organic soft focus, and casual framing. Female lead Lin Wantang follows the character reference image: a stunning East Asian beauty with long black hair, delicate features, fair skin, gentle and sweet aura, and a great figure. The boyfriend never appears on screen; only his hand or forearm may occasionally appear at the edge of the frame. No subtitles, no watermarks, no overlaid text effects. The storyline is intimate and flirtatious yet tasteful, never crossing boundaries, explicit, or deliberately revealing. Scene: seaside beach at sunset. Wearing a long white dress, she holds up her skirt and runs ahead, then suddenly looks back and calls out: &quot;Hurry up!&quot; The ocean breeze lifts the hem of her dress, her long hair flies in the wind, and her smile shines brighter than the setting sun. Sound of ocean waves, breathtakingly poetic. Highlight: the exact moment she looks back—white dress, sea breeze, and setting sun.</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/late-night-rock-paper-scissors-pov"><img src="../assets/thumbs/late-night-rock-paper-scissors-pov.jpg" alt="Late Night Rock Paper Scissors POV" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/late-night-rock-paper-scissors-pov">Late Night Rock Paper Scissors POV</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/7998l201/status/2105684399866159339">x.com</a></sub><br/><sub>#Boyfriend POV #Night #Handheld</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/late-night-rock-paper-scissors-pov"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Vertical 9:16, first-person boyfriend POV, continuing from the previous crayfish night episode. Late-night apartment living room, authentic iPhone candid lifestyle shot. Overall vibe: playful late-night post-snack rivalry—&quot;best two out of three, the winner gets to make one demand.&quot; Same young adult East Asian woman, wearing an oversized dark T-shirt, barefoot, hair loosely tied up, fired up to compete. [Strict Perspective Rule: strict first-person POV throughout; the camera is the boyfriend's eyes, the boyfriend himself never appears in frame, only his voice and laughter can be heard.] 0-2s: Half-cleared crayfish leftovers sit on the coffee table with two cans of cola in the middle. She sits cross-legged on the rug, gets a mischievous idea as her eyes dart, pats the empty spot beside her, and looks excitedly at the camera: &quot;Come on! Rock, paper, scissors, best two out of three—the winner gets to make any demand, anything at all!&quot; The camera (you) laughs and sits down, gently swaying. 2-5s: Round one: your hand and hers enter the frame together—&quot;Rock, paper, scissors!&quot; She throws paper, you throw rock; she wins. She pumps her fist with a quiet &quot;Yes!&quot; and bobs her head smugly. Round two: she throws scissors, you throw paper; she wins again! She leans close to the lens, raises an eyebrow, and draws out playfully: &quot;Oh my—what good luck,&quot; wagging a smug finger in front of you. 5-8s: The tiebreaker round; both get serious. She counts word by word: &quot;Three—two—one!&quot; Both hands shoot out at once: she throws rock, you throw paper, and you win! Laughing, you raise your winning hand and wave it in front of the camera. Her eyes go wide in disbelief and she immediately plays sore loser, waving her hands: &quot;No, no! That round doesn't count, my hand slipped, do-over!&quot; reaching out to grab your hand for another round. 8-10s: You (off-screen voice, low and chuckling) pin her hand down: &quot;A bet's a bet. Go ahead, any demand you want.&quot; She goes quiet for a second, her eyes flicking playfully, then leans close to the lens with a mischievous smile and lowers her voice: &quot;Then... peel shrimp for me for the rest of our lives.&quot; She gets shy and bursts out laughing right after saying it, reaching out to cover the camera lens like hiding her face in bashfulness; the shot ends in her laughter and the darkness of her palm. Character performance: the same young adult East Asian woman cycling through four beats—excited, smug, playfully cheating, and shy. Intimacy comes from hand-game interaction, leaning close to the lens, and the final sweet confession—pure childish couple sweetness, with no explicit or sexual actions. Camera language: iPhone main camera standard video mode, genuine handheld feel at seated eye level, subtle shake and focus breathing, slight follow-through motion on the throws, one continuous 10-second single take with no cuts. No gimbal smoothness, big zooms/pushes, orbiting shots, or slow motion. Environment motion: steady warm living room lighting; empty crayfish boxes and cola cans on the coffee table (one can popping open with a fizz); rug creases; loose hair strands swaying as she leans in. Audio: both shouting &quot;Rock, paper, scissors&quot; in unison, her cheerful &quot;Yes!&quot;, playful laughter as she protests, the fizz of a cola can opening, your low chuckle, her soft final line &quot;peel shrimp for me for the rest of our lives,&quot; and her laughter as she covers the lens. Constraints: strict first-person POV throughout, boyfriend never appears in frame; frequent hand visibility, strictly no deformed fingers, extra fingers, or distorted hands; no exaggerated hip-swaying runway poses, no rapid hair whipping, no deliberate pulling or exposing of clothing, no vulgar wardrobe malfunctions or explicit sexual content, no close-ups of chest or legs, no body proportion shifts, no clothing warping, no facial drift, no heavy skin smoothing, no cinematic shallow depth of field, no commercial ad photoshoot look.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/new-dress-playful-wink-chase-pov"><img src="../assets/thumbs/new-dress-playful-wink-chase-pov.jpg" alt="New Dress Playful Wink Chase POV" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/new-dress-playful-wink-chase-pov">New Dress Playful Wink Chase POV</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/7998l201/status/2107325807287058803">x.com</a></sub><br/><sub>#Boyfriend POV #Handheld #Portrait</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/new-dress-playful-wink-chase-pov"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>9:16 vertical short video, 720×1280 resolution, 10 seconds duration, with live ambient sound and character dialogue audio, realistic live-action texture. Strict first-person POV: the camera is the boyfriend's eyes, iPhone candid lifestyle style with natural slight handheld shake, occasional organic soft focus, and casual framing. Female lead Lin Wantang follows the character reference image: a stunning East Asian beauty with long black hair, delicate features, fair skin, gentle and sweet aura, and a great figure. The boyfriend never appears on screen; only his hand or forearm may occasionally appear at the edge of the frame. No subtitles, no watermarks, no overlaid text effects. The storyline is intimate and flirtatious yet tasteful, never crossing boundaries, explicit, or deliberately revealing. Scene: at home, she tries on a new dress, turns around to ask, &quot;How does it look?&quot; and throws a wink at the camera with a sultry, mischievous gaze. The camera visibly jolts and steps back half a pace. She chases after him smugly: &quot;Oh, running away already? Don't run!&quot; Playful laughing chase with handheld camera shake. Playful, tasteful dialogue that stays appropriate. Highlight: the close-up of her gorgeous, mischievously alluring wink with captivating eyes.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/riverside-evening-breeze-pov-lean"><img src="../assets/thumbs/riverside-evening-breeze-pov-lean.jpg" alt="Riverside Breeze Boyfriend POV Shoulder Lean" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/riverside-evening-breeze-pov-lean">Riverside Breeze Boyfriend POV Shoulder Lean</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/7998l201/status/2106801702729089505">x.com</a></sub><br/><sub>#Boyfriend POV #Sunset #Handheld</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/riverside-evening-breeze-pov-lean"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Chinese prompt: [POV Boyfriend Perspective, Episode 94, 10s, 9:16 vertical] Authentic iPhone candid lifestyle shot. Strict first-person perspective throughout: the camera is the boyfriend's eyes, the boyfriend himself never appears on screen, and only his hand or forearm may occasionally enter the edge of the frame. Subject: a young East Asian beauty with long black hair and a breathtaking side profile, the kind who looks impossibly gorgeous when the breeze blows. Setting: by the river at dusk, a brisk evening breeze blowing, shimmering water on the river surface, distant city lights just coming on. Action: 0-2s: She stands by the riverside railing as the evening breeze tousles her long hair; she lifts a hand to tuck strands behind her ear, her side profile stunning in the twilight. 2-5s: The camera slowly moves closer; she turns toward the camera with hair still fluttering and gives a gentle smile. 5-7s: A forearm enters the frame as the boyfriend reaches out to hold down her windblown hair; she leans in naturally, resting her head lightly beside the camera (on the boyfriend's shoulder). 7-10s: The two watch the river together with the breeze brushing past and distant lights twinkling; she whispers, &quot;This is so nice,&quot; and the camera subtly nods. Dialogue: &quot;This is so nice.&quot; Audio: river breeze and lapping water. No subtitles, watermarks, or logos.</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/playful-girlfriend-handheld-pov"><img src="../assets/thumbs/playful-girlfriend-handheld-pov.jpg" alt="Playful Girlfriend Handheld Phone POV" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/playful-girlfriend-handheld-pov">Playful Girlfriend Handheld Phone POV</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code></sub><br/><sub>#Boyfriend POV #Handheld #Interactive</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/playful-girlfriend-handheld-pov"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>My girlfriend acting playfully affectionate and clingy toward me, intimate mood, handheld phone camera POV with natural slight shake.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/boyfriend-pov"><img src="../assets/thumbs/boyfriend-pov.jpg" alt="Boyfriend POV" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/boyfriend-pov">Boyfriend POV</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code></sub><br/><sub>#Boyfriend POV #Handheld #Portrait</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/boyfriend-pov"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Vertical 9:16, 10 seconds, one continuous shot, no cuts. Strict first-person perspective (POV) with the boyfriend: the camera is the boyfriend's eyes; the boyfriend is never fully in the frame, only his hands or forearms are allowed. Realistic iPhone handheld shooting feel, slight natural camera shake, no subtitles, no watermarks, no logos.
 
 Late night, a living room with warm yellow lighting: fabric sofa, lit table lamp, picture frames and dolls on a wall shelf, a warm and quiet atmosphere.
 
@@ -276,9 +227,9 @@ Continuous action: The camera (boyfriend) pushes open the door and enters the ho
 
 The expressions are natural and restrained, primarily subtle, conveying a sweet yet not cloying, and appropriately ambiguous feeling. The lighting is warm, indoor yellow light, resulting in realistic skin tones and a clean visual style.
 
-Negative Constraints: No cuts, no scene changes, no teleportation; the boyfriend's face is not shown, nor is he fully featured on screen; the female lead's acting is not exaggerated, and she does not widen her eyes or grin; no text, no watermarks, no logos.
-```
-
-</details>
-
----
+Negative Constraints: No cuts, no scene changes, no teleportation; the boyfriend's face is not shown, nor is he fully featured on screen; the female lead's acting is not exaggerated, and she does not widen her eyes or grin; no text, no watermarks, no logos.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top"></td>
+  </tr>
+</table>
