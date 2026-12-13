@@ -1,11 +1,11 @@
 {
   "siteUrl": "https://www.museaigen.com",
   "repoUrl": "https://github.com/museaigen/awesome-muse-prompts",
-  "generatedAt": "2026-12-13T12:54:20.970Z",
+  "generatedAt": "2026-12-13T13:28:43.591Z",
   "counts": {
-    "topics": 6,
-    "prompts": 67,
-    "videos": 61,
+    "topics": 7,
+    "prompts": 72,
+    "videos": 66,
     "images": 6
   },
   "topics": [
@@ -29,7 +29,7 @@
       "descriptionZh": "第一人称男友视角互动 AI 视频提示词合集，涵盖日常约会、近距离眼神交流与自然对话等真实沉浸式场景。",
       "coverUrl": "https://img.museaigen.com/datasite/covers/d4b25797-8bd0-41fd-88a7-e7c99718c5f2.webp",
       "localCover": "assets/topics/boyfriend-pov-video.jpg",
-      "count": 12,
+      "count": 13,
       "urlEn": "https://www.museaigen.com/gallery/topics/boyfriend-pov-video",
       "urlZh": "https://www.museaigen.com/zh/gallery/topics/boyfriend-pov-video"
     },
@@ -41,7 +41,7 @@
       "descriptionZh": "真实手机前置自拍与日常 Vlog 风格 AI 视频提示词合集，还原自然手持质感、微动作表情与生活化光影氛围。",
       "coverUrl": "https://img.museaigen.com/datasite/covers/42b8b723-a642-4c51-b0e6-a44f7cc2cc41.webp",
       "localCover": "assets/topics/selfie-vlog-video.jpg",
-      "count": 18,
+      "count": 19,
       "urlEn": "https://www.museaigen.com/gallery/topics/selfie-vlog-video",
       "urlZh": "https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video"
     },
@@ -53,7 +53,7 @@
       "descriptionZh": "电影级人像与时尚特写 AI 视频提示词合集，专注精致五官光影、夜景街拍氛围与高质感微距运镜细节。",
       "coverUrl": "https://img.museaigen.com/datasite/covers/5179ca70-acc7-4ccb-ad4a-4d39bfe242dd.webp",
       "localCover": "assets/topics/fashion-closeup-video.jpg",
-      "count": 7,
+      "count": 8,
       "urlEn": "https://www.museaigen.com/gallery/topics/fashion-closeup-video",
       "urlZh": "https://www.museaigen.com/zh/gallery/topics/fashion-closeup-video"
     },
@@ -75,14 +75,179 @@
       "titleZh": "电影感剧情短片",
       "descriptionEn": "Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts.",
       "descriptionZh": "聚焦电影级叙事分镜、人物情绪张力与光影构图，涵盖悬疑、科幻、治愈等微电影短剧 AI 视频提示词。",
-      "coverUrl": "https://img.museaigen.com/datasite/covers/40c4c919-3cc5-42e4-869d-30f9437d1193.webp",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/359ecb29-c007-4ed7-94fc-6c20d78e9a1d.webp",
       "localCover": "assets/topics/cinematic-story-drama.jpg",
-      "count": 2,
+      "count": 3,
       "urlEn": "https://www.museaigen.com/gallery/topics/cinematic-story-drama",
       "urlZh": "https://www.museaigen.com/zh/gallery/topics/cinematic-story-drama"
+    },
+    {
+      "slug": "documentary-landscapes",
+      "titleEn": "Documentary & Landscapes",
+      "titleZh": "纪实与自然风光",
+      "descriptionEn": "AI prompts for aerial landscapes, city timelapses, natural wonders, and documentary-style cinematography with realistic lighting and atmospheric depth.",
+      "descriptionZh": "汇聚航拍山河、城市延时夜景、自然奇观与人文纪实风格提示词，还原真实光影细节与大气磅礴的镜头语言。",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/05de0cbf-da07-4a75-9251-33507bbb8319.webp",
+      "localCover": "assets/topics/documentary-landscapes.jpg",
+      "count": 1,
+      "urlEn": "https://www.museaigen.com/gallery/topics/documentary-landscapes",
+      "urlZh": "https://www.museaigen.com/zh/gallery/topics/documentary-landscapes"
     }
   ],
   "prompts": [
+    {
+      "slug": "subway-car-realistic-storyboard-short",
+      "topicSlug": "fashion-closeup-video",
+      "kind": "video",
+      "modelId": "muse-video",
+      "modelName": "Muse Video",
+      "modelUrlEn": "https://www.museaigen.com/models/muse-video",
+      "modelUrlZh": "https://www.museaigen.com/zh/models/muse-video",
+      "tagsZh": [
+        "人像",
+        "生活实拍",
+        "电影感"
+      ],
+      "tagsEn": [
+        "Portrait",
+        "Handheld",
+        "Cinematic"
+      ],
+      "ratio": "9:16",
+      "titleEn": "Realistic Subway Car Storyboard Short",
+      "titleZh": "地铁车厢写实分镜短片",
+      "promptEn": "Character\n\n• Face: strictly follow the left-side headshot in the reference image. Facial features, face shape, hairstyle, and hair color must match the headshot, and every shot must keep the same face. In the original video, she has black-brown waist-length straight hair with blunt bangs.\n• Clothing and body: strictly follow the right-side three-view reference, including outfit style, colors, accessories, shoes, and body proportions. The outfit from the original video is only a fallback when no reference is available:\n• Light blue long-sleeve shirt tucked into the skirt;\n• Gray bodycon short skirt;\n• Sheer black tights and black pointed-toe stiletto heels;\n• Black lanyard with a work ID badge around the neck;\n• Black shoulder bag.\n\n• Consistency: the face and outfit must remain unchanged across all 5 shots.\n\nScene\n\n• Inside a subway car with white interior walls and vertical metal grab poles.\n• Yellow-and-black warning strips beside the doors; exit and safety signage on the doors.\n• Other passengers in the car: some looking down at their phones, some seated, some standing, some with a red suitcase and a purple bag. The passengers are natural and unposed, and they do not look at the camera.\n\nLighting: white fluorescent ceiling lights in the subway car, even and bright illumination, cool white tone, realistic.\n\nCamera: all shots are handheld smartphone footage, eye-level or slightly low angle, vertical portrait orientation.\n\nStoryboard\nShot 1 | 0.00–1.97 s | Standing leaning by the door, with a passenger looking at a phone nearby\n\n• Camera: eye-level medium full shot; full body visible in the vertical frame. In the left foreground is a male passenger in a blue T-shirt looking down at his phone; the subject is center-right, leaning back against the train door.\n• 0.00–0.40: the subject leans back against the door, one leg bent with the sole braced backward against the door. Her right hand is raised to the side of her neck, touching her hair, looking at the camera.\n• 0.40–0.80: the raised foot returns to the floor and she stands with feet together, her right hand lowers to her chest.\n• 0.80–1.40: both hands hang naturally, her body leans against the door, head slightly lowered.\n• 1.40–1.97: her right hand rises to her ear and tucks her hair behind her ear, eyes looking down.\n\nShot 2 | 1.97–3.37 s | Sitting on the seat with legs crossed, profile facing left\n\n• Camera: slightly high side-front angle, medium full shot. The subject is on the right side, seated on a subway seat; on the left is a male passenger wearing glasses and dark clothes, looking down at his phone, with another passenger standing nearby.\n• 1.97–2.60: hard cut in. The subject sits with legs crossed, black shoulder bag on her lap, both hands resting on the bag, head turned to screen left, profile facing the camera.\n• 2.60–3.37: pose unchanged, eyes looking front-left, hair hanging naturally behind her back, body remains mostly still.\n\nShot 3 | 3.37–5.33 s | Standing holding the vertical pole, tucking hair\n\n• Camera: frontal eye-level medium shot, framed above the thighs. The subject stands in the middle of the aisle, a metal vertical pole on the left, with the deep subway interior and other passengers in the background. The camera slowly pushes in.\n• 3.37–3.90: hard cut in. The subject's right hand grips the pole, black bag on her left shoulder, looking at the camera.\n• 3.90–4.40: her left hand rises and tucks the hair at the side of her face behind her ear.\n• 4.40–5.33: her left hand stays by her ear holding her hair, her head tilts slightly to the right, looking at the camera, while her right hand keeps gripping the pole.\n\nShot 4 | 5.33–7.27 s | Standing leaning against the partition, holding milk tea\n\n• Camera: eye-level full shot, shooting from the depth of the subway car. The subject is on the right, leaning back against the white partition beside the door; on the left is the long subway car interior with many passengers and suitcases.\n• 5.33–6.00: hard cut in. The subject stands leaning against the partition, legs together, left hand holding a cup of milk tea with a straw at her chest, right arm hanging at her side, black bag on the floor beside her or hanging from her arm, looking at the camera.\n• 6.00–7.27: pose mostly unchanged, her head turns slightly toward the car interior and then back to the camera, with slight handheld shake.\n\nShot 5 | 7.27–8.73 s | Leaning against the wall with one leg bent, tucking hair then turning her head\n\n• Camera: eye-level medium full shot, closer to the subject than Shot 4. The subject is still leaning against the same white partition, with seated passengers and luggage in the left background.\n• 7.27–7.60: hard cut in. The subject leans back against the partition, one leg bent with the sole braced backward against the partition. Her right hand is raised to the side of her head, tucking her hair, left hand holding milk tea, head tilted as she looks at the camera.\n• 7.60–8.10: her right hand lowers and rests on her hip, still holding the bent-leg pose.\n• 8.10–8.73: the raised foot returns to the floor, legs together and standing straight. Her head turns to screen left, looking into the car interior, profile facing the camera.\n\n(Supplement) Shot 5 continuation | 8.73–10.00\n\n• 8.73–9.40: camera unchanged. The subject remains standing and slowly turns her head back to look at the camera.\n• 9.40–10.00: left hand holds the milk tea at her chest, right hand hangs naturally, body leans lightly against the partition, and the frame holds on this composition until the end.\n\nStyle: realistic live-action texture, casual vertical smartphone handheld feel, high definition, natural everyday scene, slight handheld shake.\n\nAudio: keep the background music; cut points at 1.97, 3.37, 5.33, and 7.27 s land on the music beat.\n\nParameters: 10.00 s, 9:16 vertical, 1080×1920, 30 fps.\n\nNegative prompt: face swap, facial distortion, hairstyle change, outfit color or style change, missing work badge, extra fingers, twisted limbs, abnormal leg proportions, passersby looking at the camera, deformed passerby faces, flickering, text watermark, background distortion, subway car structure errors.",
+      "promptZh": "人物\n\n• 脸部：完全按【参考图左侧大头照】，五官、脸型、发型、发色都以大头照为准，每个镜头保持同一张脸。原视频里是黑棕色齐腰长直发、齐刘海。\n• 服装和身材：完全按【参考图右侧三视图】，包括服装款式、颜色、配饰、鞋子和身材比例。原视频里的穿搭只作为没有参考时的备用：\n• 浅蓝色长袖衬衫，扎进裙子里；\n• 灰色包臀短裙；\n• 黑色薄丝袜，黑色尖头细高跟鞋；\n• 胸前挂黑色挂绳工牌；\n• 黑色单肩包。\n\n• 一致性：5 个镜头里人物的脸和服装不能变。\n\n场景\n\n• 地铁车厢里，白色车厢内壁，金属扶手竖杆。\n• 车门边有黄黑警示条，门上有出口和安全标识。\n• 车厢里有其他乘客：有的低头看手机，有的坐着，有的站着，有的放着红色行李箱和紫色袋子。乘客都是自然状态，不看镜头。\n\n光线：地铁车厢顶部的白色日光灯，照明均匀明亮，偏冷白色调，写实。\n\n机位：都是手机手持拍摄，平视或略低机位，竖屏。\n\n分镜\n镜头1｜0.00–1.97秒｜靠在车门边站着，旁边是看手机的乘客\n\n• 机位：平视中全景，竖屏能拍到全身。画面左侧前景是一位穿蓝色T恤、低头看手机的男乘客，人物在画面中间偏右，背靠车门。\n• 0.00–0.40：人物背靠车门，一条腿弯曲，脚掌向后抵在车门上。右手抬到颈侧摸着头发，看向镜头。\n• 0.40–0.80：抬起的脚放回地面，变成双脚并拢站立，右手放下到胸前。\n• 0.80–1.40：双手自然垂放，身体靠着车门，头微微低下。\n• 1.40–1.97：右手抬到耳边，把头发往耳后拨，眼睛向下看。\n\n镜头2｜1.97–3.37秒｜坐在座位上跷腿，侧脸看向左边\n\n• 机位：略高的侧前方机位，中全景。人物在画面右侧，坐在地铁座椅上，左侧有一位戴眼镜、穿深色衣服的男乘客，低头看手机，旁边还站着一位乘客。\n• 1.97–2.60：硬切进来。人物跷着二郎腿，黑色单肩包放在大腿上，双手放在包上，头转向画面左侧，侧脸朝镜头。\n• 2.60–3.37：姿势不变，眼睛看着左前方，头发自然垂在背后，身体基本保持不动。\n\n镜头3｜3.37–5.33秒｜手扶竖杆站着，拨头发\n\n• 机位：正面平视中景，拍到大腿以上。人物站在车厢过道中间，左边是金属竖杆，背景是纵深的车厢和其他乘客。镜头缓慢往前推。\n• 3.37–3.90：硬切进来。人物右手握着竖杆，左肩背着黑色包，看着镜头。\n• 3.90–4.40：左手抬起来，把脸侧的头发往耳后拨。\n• 4.40–5.33：左手停在耳边扶着头发，头微微向右歪，看着镜头，右手一直握着竖杆。\n\n镜头4｜5.33–7.27秒｜背靠车厢隔板站着，手里拿奶茶\n\n• 机位：平视全景，画面从车厢纵深方向拍过去。人物在画面右侧，背靠车门旁的白色隔板，左边是长长的车厢，里面有很多乘客和行李箱。\n• 5.33–6.00：硬切进来。人物背靠隔板站着，双腿并拢，左手在胸前拿着一杯带吸管的奶茶，右手垂在身侧，黑色包放在脚边或挂在手臂上，看着镜头。\n• 6.00–7.27：姿势基本不变，头微微转向车厢一侧，再转回来看着镜头，镜头有轻微的手持晃动。\n\n镜头5｜7.27–8.73秒｜靠墙曲腿，拨头发后转头\n\n• 机位：平视中全景，比镜头4离人物更近。人物还是靠着同一块白色隔板，左边背景是坐着的乘客和行李。\n• 7.27–7.60：硬切进来。人物背靠隔板，一条腿弯曲，脚掌向后抵在隔板上。右手抬到头侧拨头发，左手拿着奶茶，头歪着看向镜头。\n• 7.60–8.10：右手放下，叉在腰侧，还保持曲腿姿势。\n• 8.10–8.73：抬起的脚放回地面，双腿并拢站直。头转向画面左侧，看向车厢里面，侧脸朝镜头。\n\n（补充）镜头5延续｜8.73–10.00\n\n• 8.73–9.40：机位不变。人物保持站立，慢慢把头转回来看着镜头。\n• 9.40–10.00：左手拿着奶茶放在胸前，右手自然垂下，身体轻轻靠着隔板，画面停在这个构图上直到结束。\n\n风格：写实真人质感，手机竖屏随手拍的感觉，高清，自然生活场景，带轻微手持晃动。\n\n音频：保留背景音乐，切镜点 1.97、3.37、5.33、7.27 秒对准音乐节拍。\n\n参数：10.00 秒，9:16 竖屏，1080×1920，30fps。\n\n负面提示词：换脸、五官变形、发型改变、服装颜色或款式变化、工牌消失、多出手指、肢体扭曲、腿部比例异常、路人看镜头、路人脸部畸形、画面闪烁、文字水印、背景变形、车厢结构错乱。",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/77911566-b1c6-493c-bb1b-eb7d314345d0.webp",
+      "localThumb": "assets/thumbs/subway-car-realistic-storyboard-short.jpg",
+      "resultUrl": "https://img.museaigen.com/datasite/results/videos/58b05afe-95f9-480d-8ebe-e8cb06d2b35a.mp4",
+      "sourceUrl": "https://x.com/beizhi606/status/2115301628387655983",
+      "urlEn": "https://www.museaigen.com/gallery/subway-car-realistic-storyboard-short",
+      "urlZh": "https://www.museaigen.com/zh/gallery/subway-car-realistic-storyboard-short",
+      "updatedAt": "2026-12-13T13:01:43.221Z"
+    },
+    {
+      "slug": "warm-sun-heart-toast-beat-sync",
+      "topicSlug": "selfie-vlog-video",
+      "kind": "video",
+      "modelId": "muse-video",
+      "modelName": "Muse Video",
+      "modelUrlEn": "https://www.museaigen.com/models/muse-video",
+      "modelUrlZh": "https://www.museaigen.com/zh/models/muse-video",
+      "tagsZh": [
+        "人像",
+        "情绪特写",
+        "生活实拍"
+      ],
+      "tagsEn": [
+        "Portrait",
+        "Close-Up",
+        "Handheld"
+      ],
+      "ratio": "16:9",
+      "titleEn": "Warm Sun Heart Toast Beat Sync",
+      "titleZh": "暖阳爱心吐司卡点",
+      "promptEn": "Subject:\nThe subject's facial features, hairstyle, makeup, outfit, and accessories must strictly follow the [reference image]. Keep the face, body shape, and clothing consistent in every shot; do not change the styling.\n\nScene:\nThe scene is a cozy home interior, with the subject sitting on the floor. On the left background is a full-length mirror reflecting white wardrobe doors, a wooden floor, and a black cat sitting on the floor; on the right are white sheer curtains and a window. Afternoon sunlight slants in, creating warm golden light and Venetian-blind-like striped light and shadow across the subject and the wall. The overall image has a warm, lazy Japanese-style atmosphere.\n\nProps:\n- A slice of white toast with a heart-shaped cutout in the center.\n- A cute hair clip shaped like a toast crust on top of the head (if the reference image already includes headwear, this item can be removed).\n\nShot list and actions (10 seconds, 5 beat-synced shots):\n1. 0–1.5s, close-up: the subject holds the heart-cutout toast in their mouth, supports it with one hand, and looks directly into the camera through the frame with an innocent gaze; slightly low-angle shot.\n2. 1.5–4.3s, medium shot: the subject raises one hand to the top of the head; the other hand first places the fingers by the lips to blow a kiss, then reaches toward the camera making a cute gesture, while playfully winking one eye and tilting the head with a smile.\n3. 4.3–6.3s, close-up: the subject bites the heart toast again, slightly lowers the head from a side angle, looks up at the camera, with strands of hair naturally falling beside the face.\n4. 6.3–7.6s, medium shot: the subject lifts their hair with both hands, one hand supporting the back of the head while the other tucks loose strands by the ear; lazy expression, dreamy gaze toward the camera.\n5. 7.6–10s, medium close-up: the subject rests one hand on top of the head, bites the heart toast, and quietly gazes straight at the camera, ending with subtle breathing and gently moving hair strands.\n\nCamera movement:\nHandheld smartphone footage with a slight breathing shake, low camera angle, slightly upward from below. Every cut lands on the music beat, with crisp, clean transitions.\n\nStyle:\nDouyin/Xiaohongshu-style moody beat-synced short video, realistic, high definition, warm-toned afternoon sunlight filter, soft light, translucent skin tone, natural sun flares and layered shadows, shallow depth of field.\n\nAudio:\nRhythmic pop beat-synced music.\n\nParameters:\n16:9 landscape, 10 seconds, 30fps, photorealistic.\n\nNegative prompt: face swap, clothing changes, toast deformation, heart shape disappearing, deformed fingers, extra limbs, flickering, lighting jumps, low resolution, watermark, subtitles.",
+      "promptZh": "人物：\n人物的长相、发型、妆容、服装穿搭和配饰全部严格按照【参考图】，每个镜头都保持脸部、身材和服装一致，不要改变造型。\n\n场景：\n场景是一个温馨的居家室内，人物坐在地板上。左侧背景是一面落地镜，映出白色衣柜门、木地板和一只坐在地上的黑猫；右侧是白色纱帘和窗边。午后的阳光斜射进来，形成暖金色的光和百叶窗式的条纹光影，洒在人物身上和墙面上。整个画面是温暖慵懒的日系氛围。\n\n道具：\n- 一片白吐司，中间镂空成一个爱心形状。\n- 头顶戴着一个吐司边造型的可爱发夹（如果参考图里已经有头饰，可以去掉这一项）。\n\n分镜与动作（10秒，5个卡点镜头）：\n1. 0–1.5秒，近景特写：人物嘴里咬着爱心镂空吐司，单手扶着吐司，眼睛透过画面直视镜头，眼神无辜，镜头微微仰拍。\n2. 1.5–4.3秒，中景：人物一只手抬起放在头顶，另一只手先把手指放到唇边做飞吻，再伸向镜头比一个可爱的手势，同时俏皮地眨一只眼、歪头微笑。\n3. 4.3–6.3秒，近景特写：人物再次咬住爱心吐司，从侧面角度微微低头，抬眼看着镜头，发丝自然散落在脸侧。\n4. 6.3–7.6秒，中景：人物双手撩起头发，一只手扶在后脑，另一只手拨弄耳边的碎发，表情慵懒，眼神迷离地看向镜头。\n5. 7.6–10秒，中近景：人物一只手扶着头顶，嘴里咬着爱心吐司，正对镜头静静凝视，以轻微的呼吸感和发丝飘动收尾。\n\n运镜：\n手机手持拍摄，有轻微的呼吸晃动感，镜头偏低角度，从下往上微微仰拍。每次切镜都卡在音乐节拍上，切换干脆利落。\n\n风格：\n风格是抖音/小红书的氛围感卡点短视频，写实，高清，暖色调的午后阳光滤镜，柔光，肤色通透，有自然的阳光光斑和阴影层次，浅景深。\n\n音频：\n音频是节奏感强的流行卡点音乐。\n\n参数：\n16:9横屏，10秒，30fps，写实。\n\n负面提示词：换脸、服装变化、吐司变形、爱心形状消失、手指畸形、多余肢体、画面闪烁、光影跳变、低清、水印、字幕",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/3d001619-79a0-425b-9cc6-1489481212e3.webp",
+      "localThumb": "assets/thumbs/warm-sun-heart-toast-beat-sync.jpg",
+      "resultUrl": "https://img.museaigen.com/datasite/results/videos/2d2d6416-36c7-4b9b-8f3c-dc9761074942.mp4",
+      "sourceUrl": "https://x.com/beizhi606/status/2113504588393566336",
+      "urlEn": "https://www.museaigen.com/gallery/warm-sun-heart-toast-beat-sync",
+      "urlZh": "https://www.museaigen.com/zh/gallery/warm-sun-heart-toast-beat-sync",
+      "updatedAt": "2026-12-13T13:01:25.182Z"
+    },
+    {
+      "slug": "boyfriend-pov-amusement-park-campus-date",
+      "topicSlug": "boyfriend-pov-video",
+      "kind": "video",
+      "modelId": "muse-video",
+      "modelName": "Muse Video",
+      "modelUrlEn": "https://www.museaigen.com/models/muse-video",
+      "modelUrlZh": "https://www.museaigen.com/zh/models/muse-video",
+      "tagsZh": [
+        "男友POV",
+        "生活实拍",
+        "人像"
+      ],
+      "tagsEn": [
+        "Boyfriend POV",
+        "Handheld",
+        "Portrait"
+      ],
+      "ratio": "9:16",
+      "titleEn": "Cool Girlfriend Amusement Park & Campus Date",
+      "titleZh": "清冷女友游乐园校园约会",
+      "promptEn": "Character Consistency Control\nBoth segments use the same character reference image, strictly preserving the female lead's facial bone structure, facial feature proportions, hairline, and body characteristics. The first-frame images control each scene, composition, character pose, and environmental lighting.\n\nA 22-year-old East Asian woman, slender and tall, with a cool, aloof appearance. A slightly long small oval face, soft jawline, pale gray-brown straight eyebrows slightly drawn together at the center, deep brown almond eyes, long separated eyelashes, subtle double eyelids, a straight slim nose bridge, and full natural nude-pink lips. Clear light makeup, fair natural flesh-toned skin, soft matte texture. Black center-parted long straight hair falling below the chest. A white square-neck fitted-waist dress with lightweight puff sleeves, fine lace, and ruffles. A quiet demeanor with a slight sense of distance, occasionally showing a touch of casual languor.\n\nSegment 1 | 8 seconds | Amusement Park Date\nUse the character reference image to bind the female lead's identity, and use the amusement park first-frame image as the starting frame.\n\nScene: a real amusement park operating during the day, with a large vintage carousel, red-and-green decorations, gold carvings, warm yellow light bulbs, red fences, colorful balloons, and passing visitors. The environment is lively and natural.\n\nCamera: 9:16 vertical screen, the boyfriend holds the phone with one hand in front-facing wide-angle co-selfie mode, and the two walk slowly side by side. The boyfriend is at the right edge of the frame, only partially showing an olive-green short sleeve, shoulder, forearm, and a small portion of his side profile. The female lead occupies the left to center of the frame, in a medium close-up from the waist up. The phone is slightly above eye level, with a slight downward angle.\n\n0-2s: The girl lightly supports her cheek with one hand, fingers naturally resting outside her jaw, quietly looking at the phone screen. The two walk slowly forward, and the carousel gradually enters the background.\n\n2-5s: The female lead's gaze first moves to the left side of the frame, then her head turns naturally, and her eyes rest on a nearby amusement ride. She keeps the cheek-resting pose, lips slightly relaxed, black hair swaying gently with her steps. Background light bulbs, fences, and visitors continuously pass by.\n\n5-7s: Passing the edge of the carousel, sunlight briefly illuminates her hair and one side of her cheek. The girl squints slightly, her fingers slide from her cheek to her chin, and her attention remains on the surrounding environment.\n\n7-8s: Colorful balloons and a red awning appear in the background. The girl slowly brings her gaze back to the phone, returning to a near front-facing composition, with a natural and calm expression.\n\nSegment 2 | 9 seconds | Picking Her Up After Class on Campus\nContinue using the same character reference image, with the campus first-frame image as an independent starting frame. Continue the female lead's facial features, hairstyle, white dress, and makeup.\n\nScene: a summer university campus with leafy plane trees, weeping willows, red-brick teaching buildings covered in green vines, bulletin boards, parked bicycles, and university students carrying backpacks.\n\nCamera: the boyfriend holds the phone in front-facing wide-angle co-selfie mode, and the two walk side by side. The boyfriend is at the right edge of the frame, partially showing a dark blue short sleeve and the shoulder strap of a black backpack. The female lead is slightly left of center, framed from the top of her head to above her thighs.\n\n0-2s: The girl naturally crosses her arms, holding several blue, white, and red textbooks against her chest, palms supporting the book spines. She looks forward, lightly presses her lips, and walks in step with the boyfriend.\n\n2-5s: The girl looks down at the books in her arms, slightly adjusts her arm position, then turns her head to look at classmates passing on the left side of the frame. Her long hair slides naturally with the head turn, and background students pass behind her.\n\n5-7s: Passing the boundary between tree shade and sunlight, dappled sunlight briefly sweeps across her cheek, white sleeve, and books. The girl squints slightly from the light, then relaxes again.\n\n7-9s: The girl briefly looks at the phone, then moves her gaze back to the front, keeps holding the books, and continues walking, ending with natural footsteps and slight camera shake.\n\nRealism and Photography Constraints\nOrdinary phone front-camera straight output, 24-26mm equivalent wide angle, 720P, 30fps. Real walking produces slight up-and-down bobbing, wrist drift, natural motion blur, and subtle exposure changes. The subject and background share the same environmental light source, color temperature, and exposure.\n\nSkin retains natural flesh tones, subtle pores, slight redness around the nostrils, shallow under-eye shadows, and soft diffuse reflection. Hair shadows retain subtle noise, and clothing has natural wrinkles and gravity feedback.\n\nAvoid face drift, facial feature reshaping, oily skin, over-whitening, separate facial fill light, mechanical blinking, creepy smiles, continuously staring at the camera, limb clipping, book deformation, digital push-pull, and a gimbal floating feel.\n\nBoth segments are continuous one-take shots internally, with a direct hard cut at the 8th second. Throughout, there is no character dialogue, no automatic subtitles, and no music, only natural ambient background noise.",
+      "promptZh": "【人物一致性控制】\n两段共同使用同一张人物参考图，严格延续女主面部骨骼、五官比例、发际线及身材特征。首帧图控制各自场景、构图、人物姿态和环境光照。\n\n22岁东亚女生，身材纤细高挑，清冷感长相，偏长的小鹅蛋脸，柔和下颌线，淡灰棕平眉，眉心略微聚拢，深棕色杏眼，纤长分束睫毛，薄双眼皮，细直鼻梁，饱满自然的裸粉色嘴唇。清透淡妆，白皙自然肉色皮肤，柔和哑光质感。黑色中分长直发垂至胸口以下。白色方领收腰连衣裙，轻薄泡泡袖，细腻蕾丝与荷叶边。神态安静、略带疏离感，偶尔有一点漫不经心的慵懒。\n\n【第一段｜8秒｜游乐园约会】\n以人物参考图绑定女主身份，以游乐园首帧图作为起始画面。\n\n场景：白天真实营业的游乐园，大型复古旋转木马，红绿色装饰、金色雕花、暖黄色灯泡、红色围栏、彩色气球及往来游客，环境热闹自然。\n\n机位：9:16竖屏，男友单手持手机前置广角合拍，两人并肩缓慢行走。男友位于画面右侧边缘，仅局部露出橄榄绿色短袖、肩膀、前臂及少量侧脸。女主占据画面左侧至中央，腰部以上中近景。手机略高于眼睛，轻微俯拍。\n\n0—2s：女生一只手轻托脸颊，手指自然贴在下颌外侧，安静地看向手机屏幕。两人缓慢向前走，旋转木马逐渐进入背景。\n\n2—5s：女主视线先移向画面左侧，随后头部自然转动，目光停留在旁边的游乐设施上。保持托腮姿态，嘴唇微微放松，黑发随步伐轻摆。背景灯泡、围栏及游客连续掠过。\n\n5—7s：经过旋转木马边缘，阳光短暂照亮头发与半侧脸颊，女生略微眯眼，手指从脸颊滑向下巴，注意力依然停留在周围环境。\n\n7—8s：背景出现彩色气球和红色遮阳棚，女生缓缓将视线收回手机，恢复近正脸构图，神情自然平静。\n\n【第二段｜9秒｜校园陪她下课】\n继续使用同一人物参考图，以校园首帧图作为独立起始画面。延续女主五官、发型、白色连衣裙及妆容。\n\n场景：夏季大学校园，枝叶茂密的梧桐树、垂柳、爬满绿色藤蔓的红砖教学楼、公告栏、停放的自行车及背着书包往来的大学生。\n\n机位：男友手持手机前置广角合拍，两人并肩步行。男友位于画面右侧边缘，局部露出深蓝色短袖及黑色双肩包肩带。女主位于画面中央偏左，取景范围从头顶至大腿上方。\n\n0—2s：女生双臂自然交叠，将几本蓝色、白色和红色课本抱在胸前，手掌扶住书脊，目光看向前方，轻轻抿嘴，跟随男友步伐向前走。\n\n2—5s：女生低头看了一眼怀中的书，轻微调整手臂位置，随后转头看向画面左侧经过的同学。长发随转头自然滑动，背景学生从身后经过。\n\n5—7s：经过树荫与阳光交界处，斑驳日光短暂扫过脸颊、白色衣袖和书本。女生受到光线刺激轻微眯眼，随后恢复放松。\n\n7—9s：女生短暂看向手机，随即将视线移回前方，保持抱书姿势继续行走，在自然的步伐和轻微镜头晃动中结束。\n\n【真人感与摄影约束】\n普通手机前置直出，24—26mm等效广角，720P，30fps。真实步行产生轻微上下起伏、手腕偏移、自然运动模糊及细微曝光变化。人物与背景共享环境光源、色温和曝光。\n\n皮肤保留自然肉色、细微毛孔、鼻翼淡红、眼下浅阴影及柔和漫反射。头发暗部保留细微噪点，衣物具有自然褶皱和重力反馈。\n\n避免人脸漂移、五官重塑、油亮皮肤、过度美白、独立面部补光、机械眨眼、诡异微笑、持续盯镜头、肢体穿模、书本变形、数字推拉及稳定器漂浮感。\n\n两段内部均为连续一镜到底，第8秒处直接硬切。全程无人物对白、无自动字幕、无配乐，仅保留自然环境底噪。",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/98e4ff32-f36b-48c7-836f-6d9d395d3263.webp",
+      "localThumb": "assets/thumbs/boyfriend-pov-amusement-park-campus-date.jpg",
+      "resultUrl": "https://img.museaigen.com/datasite/results/videos/a5ae875a-7495-4676-8527-1911bfbb6c88.mp4",
+      "sourceUrl": "https://x.com/lesbellachlec8/status/2131755703026991164",
+      "urlEn": "https://www.museaigen.com/gallery/boyfriend-pov-amusement-park-campus-date",
+      "urlZh": "https://www.museaigen.com/zh/gallery/boyfriend-pov-amusement-park-campus-date",
+      "updatedAt": "2026-12-13T12:58:58.059Z"
+    },
+    {
+      "slug": "southern-old-fishing-harbor-summer-stroll",
+      "topicSlug": "cinematic-story-drama",
+      "kind": "video",
+      "modelId": "muse-video",
+      "modelName": "Muse Video",
+      "modelUrlEn": "https://www.museaigen.com/models/muse-video",
+      "modelUrlZh": "https://www.museaigen.com/zh/models/muse-video",
+      "tagsZh": [
+        "电影感",
+        "海边",
+        "日落"
+      ],
+      "tagsEn": [
+        "Cinematic",
+        "Coast",
+        "Sunset"
+      ],
+      "ratio": "4:3",
+      "titleEn": "Summer Stroll at an Old Southern Fishing Harbor",
+      "titleZh": "南方老渔港夏日漫步",
+      "promptEn": "Generate a 10-second realistic cinematic video, 4:3 aspect ratio, real-time speed, natural continuous long take.\nThe scene is a lived-in old fishing harbor in southern China on a summer evening. Low-angle golden sunset light illuminates a narrow concrete walkway. Beside it are mottled, faded blue-green walls and an old wooden door; potted plants fill the doorway, vines and small pink flowers grow along the wall, and wind chimes hang under the eaves. Peeling blue-green and orange-red metal railings line both sides of the walkway. On the right is an old corner shop stocked with drinks, snacks, plastic crates, and chairs; on the left, seawater, moored fishing boats, and densely packed colorful low-rise houses in the distance are visible. The environment is realistic and slightly cluttered, full of the lived-in atmosphere of a coastal town.\nA woman in her twenties, East Asian, with long black hair, wears a loose off-white cotton-linen shirt with the sleeves casually rolled up, light beige shorts, and flat sandals. She walks out naturally from a half-open old blue-green wooden door and strolls slowly forward along the seaside walkway, her arms swinging gently with each step. The sea breeze irregularly moves her long hair and shirt, with strands occasionally brushing across the side of her face. As she walks, she tilts her head slightly to look left toward the harbor, with a calm, relaxed expression.\nThe camera begins with a medium shot outside the door, moves smoothly as she steps out, naturally transitioning from a front-side angle to a rear-side angle, then follows her from behind at near eye level, gradually revealing the sea, fishing boats, and houses along the shore. Maintain a subtle, restrained handheld rise and fall so viewers feel they are walking along with her. Her gait, body weight, and the movement of fabric and hair obey realistic physics.\nThe overall mood is warm, languid, and nostalgic summer. Golden sunlight, blue-green shadows, soft highlights, moderate film grain, realistic skin and clothing textures, with recognizable lived-in details preserved in the background. Avoid over-smoothed skin, exaggerated bokeh, stiff posed acting, slow motion, sudden cuts, face morphing, limb deformities, and background warping. Do not add subtitles, watermarks, or UI elements to the frame.",
+      "promptZh": "生成一段10秒的写实电影感视频，4:3画幅，正常速度，自然连贯的长镜头。\n场景是中国南方一座有人生活的老渔港，时间为夏日傍晚。低角度的金色夕阳照亮狭窄的水泥步道。旁边是斑驳褪色的蓝绿色墙面和旧木门，门口摆满盆栽，藤蔓与粉色小花沿墙生长，屋檐下挂着风铃。步道两侧是掉漆的蓝绿色与橙红色铁栏杆。右侧有一家陈旧的小卖部，摆着饮料、零食、塑料筐和椅子；左侧可以看到海水、停泊的渔船，以及远处密集的彩色低矮房屋。环境真实、略显杂乱，充满沿海小镇的生活气息。\n一位二十多岁的东亚女性，黑色长发，穿宽松的米白色棉麻衬衫，袖口随意挽起，搭配浅米色短裤和平底凉鞋。她从半开的蓝绿色旧木门中自然走出，沿着海边步道缓缓向前走，手臂随步伐轻轻摆动。海风不规则地吹动她的长发和衬衫，发丝偶尔掠过脸侧。她一边走，一边轻轻偏头望向左侧的海港，神情平静放松。\n镜头从门外的中景开始，随着她走出门口平缓移动，从侧前方自然过渡到侧后方，再以接近人眼的高度跟随她的背影前进，逐渐展现海面、渔船和沿岸房屋。保持轻微而克制的手持起伏，让观众感觉正跟着她一起散步。人物步伐、身体重心、衣料和头发的运动符合真实物理规律。\n整体呈现温暖、慵懒、怀旧的夏日氛围。金黄色阳光，蓝绿色阴影，柔和高光，适度胶片颗粒，真实皮肤与衣物纹理，背景保留可辨认的生活细节。避免过度磨皮、夸张虚化、僵硬摆拍、慢动作、突然切镜、人物变脸、肢体畸形、背景扭曲。画面不添加字幕、水印或界面元素。",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/359ecb29-c007-4ed7-94fc-6c20d78e9a1d.webp",
+      "localThumb": "assets/thumbs/southern-old-fishing-harbor-summer-stroll.jpg",
+      "resultUrl": "https://img.museaigen.com/datasite/results/videos/c43da682-86bb-4dcf-81e8-be1975321d10.mp4",
+      "sourceUrl": "https://x.com/RockTheWind/status/2115990283431395718",
+      "urlEn": "https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll",
+      "urlZh": "https://www.museaigen.com/zh/gallery/southern-old-fishing-harbor-summer-stroll",
+      "updatedAt": "2026-12-13T12:55:16.580Z"
+    },
+    {
+      "slug": "tibetan-old-town-stone-path-black-yak",
+      "topicSlug": "documentary-landscapes",
+      "kind": "video",
+      "modelId": "muse-video",
+      "modelName": "Muse Video",
+      "modelUrlEn": "https://www.museaigen.com/models/muse-video",
+      "modelUrlZh": "https://www.museaigen.com/zh/models/muse-video",
+      "tagsZh": [
+        "电影感",
+        "生活实拍"
+      ],
+      "tagsEn": [
+        "Cinematic",
+        "Handheld"
+      ],
+      "ratio": "16:9",
+      "titleEn": "Tibetan Old Town Stone Path and Black Yak",
+      "titleZh": "藏区古镇石板路与黑牦牛",
+      "promptEn": "Tibetan old town ancient stone path and black yak: a stone-slab slope in a Tibetan Plateau ancient town built into the mountainside, flanked by weathered, time-worn Tibetan-style whitewashed single-story houses with dark wooden painted doors and windows; colorful wind-horse prayer flags hanging from the rooftops flutter gently in a light breeze. In the background, steep, towering snow-capped mountain peaks shrouded in overcast clouds. In the midground, a Tibetan villager wearing a traditional dark-brown chuba robe walks slowly away from the camera, deeper into the stone path, seen from behind; in the near foreground on the right, a sturdy, thick-coated black yak swishes its tail and wanders slowly. A slow handheld camera moves forward at a walking pace in a follow shot, with a natural breathing-like micro-shake. Authentic plateau overcast diffuse light, cool gray color grading, the air filled with real dust particles and diffuse reflection off the ancient stone slabs. 16:9 landscape, 10 seconds, single continuous take, strictly no gaudy highlights or AI plastic smoothness, hyper-realistic documentary texture.",
+      "promptZh": "藏区小镇古道与黑牦牛：藏区高原古镇依山而建的石板坡道，两侧是斑驳沧桑的藏式白墙平房与深色木质彩绘门窗，屋顶悬挂的彩色风马旗在微风中轻微飘动。远景是阴云笼罩下的险峻高耸雪山山峰。中景一名身穿传统深褐色藏袍的藏民缓步向石板路深处走去，背对镜头；近景右侧一头体型壮硕、毛色浓密的黑牦牛甩着尾巴慢步漫游。慢速手持摄影机缓步前移跟拍，带有自然呼吸感微颤。真实高原阴天漫射光，冷灰调色，空气中充满真实微尘与古道石板漫反射。16:9横屏，10秒，一镜到底，严禁艳丽俗气的高光与AI塑料平滑感，超写实纪录片质感。",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/05de0cbf-da07-4a75-9251-33507bbb8319.webp",
+      "localThumb": "assets/thumbs/tibetan-old-town-stone-path-black-yak.jpg",
+      "resultUrl": "https://img.museaigen.com/datasite/results/videos/1b3aba72-8c7b-4d42-879e-031ad5453b09.mp4",
+      "sourceUrl": "https://x.com/leaf_sanren/status/2115780679669858611",
+      "urlEn": "https://www.museaigen.com/gallery/tibetan-old-town-stone-path-black-yak",
+      "urlZh": "https://www.museaigen.com/zh/gallery/tibetan-old-town-stone-path-black-yak",
+      "updatedAt": "2026-12-13T12:54:47.717Z"
+    },
     {
       "slug": "girl-herding-buffalo-in-rain",
       "topicSlug": "cinematic-story-drama",
@@ -104,15 +269,15 @@
       "ratio": "16:9",
       "titleEn": "Girl Herding Buffalo in the Rain",
       "titleZh": "雨中牧牛少女",
-      "promptEn": "Style: cinematic realism, one continuous take, no cuts throughout, slow and steady camera movement. Soft diffused overcast light, fine drizzle, a thin veil of mist over the fields, fresh and warm color grading with a hint of 1990s southern-Chinese countryside nostalgia.\n\nShot script:\n(0–3s) Low-angle opening. On the left of the frame is an old stone-built irrigation ditch, its edges overgrown with moss and weeds, tiny raindrops clinging to the grass blades, the water inside flowing slowly, fine rain raising small ripples on the surface. The camera pushes forward slowly, hugging the ditch; in the distance, on the narrow path along the paddy ridges, a young girl leads a water buffalo, walking slowly toward the camera.\n(3–7s) Medium tracking shot, the camera slowly retreats in front of her. With one hand she holds up a large lotus leaf as an umbrella, with the other she holds the buffalo rope; her long black braid hangs over the front of her shoulder, swaying gently with each step. She hums softly as she walks, her lips opening and closing naturally, a smile at the corners of her mouth. Behind her the water buffalo follows unhurriedly, its black coat wet from the rain and faintly glistening, thin white breath puffing from its nostrils, a small brass bell on its neck swinging gently.\n(7–11s) The camera slowly arcs around to the side. The buffalo stops and lowers its head to graze; the girl pats its head, steps on the stones beside the ditch, lightly climbs onto its back, then slowly lies back, laying the lotus leaf across her chest, one leg naturally bent. The buffalo sets off again, ambling slowly forward.\n(11–15s) Close shot: she gazes up at the sky, fine rain falling softly on her face; she closes her eyes and smiles, then opens them and looks quietly at the soft grey-white clouds. The camera rises slowly into an overhead shot, climbing higher and higher: the girl lying on the buffalo's back gradually becomes a tiny dot in the endless green fields, the old ditch stretching like a thin thread into the distance and vanishing into the hazy rain mist.\n\nCharacter: a 16-year-old girl, delicate features, fair skin, clear eyes, an innocent smile. One long black braid tied with a red string. She wears a clean white cotton shirt and light-blue cotton trousers rolled up to her calves, with straw sandals. Neat, clean, natural and unpretentious, no heavy makeup.\n\nSetting: boundless green paddy fields, tender green seedlings planted in neat rows, crisscrossing field ridges, the distant horizon hidden in thin mist.\n\nAudio (if Muse supports audio generation): the girl's soft humming, the rustle of fine rain, the crisp tinkle of the buffalo bell, a few distant bird calls.\n\nMood: serene, cozy, leisurely, healing — like a stretch of summer time slowed down.\n\nAvoid: facial distortion, deformed fingers, twisted buffalo limbs, character clipping, stuttering motion, flickering frames, oversaturated colors, text and watermarks.",
-      "promptZh": "风格：电影级写实，一镜到底，全程不切镜头，运镜缓慢平稳。阴天柔和的散射光，细雨蒙蒙，田野上有一层淡淡的薄雾，色调清新温润，带一点90年代南方乡村的怀旧感。\n\n镜头脚本：\n（0–3秒）低机位开场。画面左侧是一条古旧的石砌水沟，沟沿长满青苔和杂草，草叶上挂着细小的雨珠，沟里的水缓缓流动，细雨落在水面泛起小小的涟漪。镜头贴着水沟慢慢向前推，远处田埂小路上，一个少女牵着一头水牛，慢慢走过来。\n（3–7秒）中景跟拍，镜头在她前方缓缓后退。她一手举着一片大荷叶当伞，一手牵着牛绳，乌黑的长辫子垂在肩前，随着步子轻轻摆动。她边走边轻声哼着歌，嘴唇自然开合，嘴角带着笑。身后的水牛慢悠悠跟着，黑色皮毛被雨打湿，泛着微光，鼻孔呼出淡淡的白气，脖子上的小铜铃轻轻晃动。\n（7–11秒）镜头缓缓绕到侧面。水牛停下来低头吃草，少女摸了摸牛头，踩着水沟边的石头，轻巧地爬上牛背，再慢慢仰面躺下，把荷叶搭在胸前，一条腿自然弯起。水牛又迈开步子，慢悠悠往前走。\n（11–15秒）近景，她仰望天空，细雨轻轻落在她的脸上，她闭上眼睛笑了，又睁开眼，安静地望着灰白柔和的云。镜头缓缓升高，变成俯拍，越升越高：躺在牛背上的少女，渐渐变成无边绿色田野中的一个小点，旧水沟像一条细线伸向远方，消失在朦胧的雨雾里。\n\n人物：16岁的少女，五官清秀，皮肤白净，眼神清澈，笑容纯真。一条乌黑的长辫子，用红头绳扎着。穿一件干净的白色棉布衬衫，浅蓝色棉布长裤挽到小腿，脚穿草鞋。整个人干干净净，自然质朴，不化浓妆。\n\n场景：无边无际的绿色稻田，秧苗嫩绿整齐，田埂纵横交错，远处的地平线隐在薄雾里。\n\n声音（如果 Muse 支持生成音频）：少女轻柔的哼唱、沙沙的细雨声、清脆的牛铃声、远处几声鸟叫。\n\n氛围：宁静、惬意、悠闲、治愈，像一段慢下来的夏日时光。\n\n避免：面部变形、手指畸形、水牛肢体扭曲、人物穿模、动作卡顿、画面闪烁、色彩过饱和、文字和水印。",
-      "coverUrl": "https://img.museaigen.com/datasite/covers/40c4c919-3cc5-42e4-869d-30f9437d1193.webp",
+      "promptEn": "Style: cinematic realism, one continuous take, no cuts throughout, slow and steady camera movement. Soft diffused overcast light, fine drizzle, a thin veil of mist over the fields, fresh and warm color grading with a hint of 1990s southern-Chinese countryside nostalgia.\r\n\r\nShot script:\r\n(0–3s) Low-angle opening. On the left of the frame is an old stone-built irrigation ditch, its edges overgrown with moss and weeds, tiny raindrops clinging to the grass blades, the water inside flowing slowly, fine rain raising small ripples on the surface. The camera pushes forward slowly, hugging the ditch; in the distance, on the narrow path along the paddy ridges, a young girl leads a water buffalo, walking slowly toward the camera.\r\n(3–7s) Medium tracking shot, the camera slowly retreats in front of her. With one hand she holds up a large lotus leaf as an umbrella, with the other she holds the buffalo rope; her long black braid hangs over the front of her shoulder, swaying gently with each step. She hums softly as she walks, her lips opening and closing naturally, a smile at the corners of her mouth. Behind her the water buffalo follows unhurriedly, its black coat wet from the rain and faintly glistening, thin white breath puffing from its nostrils, a small brass bell on its neck swinging gently.\r\n(7–11s) The camera slowly arcs around to the side. The buffalo stops and lowers its head to graze; the girl pats its head, steps on the stones beside the ditch, lightly climbs onto its back, then slowly lies back, laying the lotus leaf across her chest, one leg naturally bent. The buffalo sets off again, ambling slowly forward.\r\n(11–15s) Close shot: she gazes up at the sky, fine rain falling softly on her face; she closes her eyes and smiles, then opens them and looks quietly at the soft grey-white clouds. The camera rises slowly into an overhead shot, climbing higher and higher: the girl lying on the buffalo's back gradually becomes a tiny dot in the endless green fields, the old ditch stretching like a thin thread into the distance and vanishing into the hazy rain mist.\r\n\r\nCharacter: a 16-year-old girl, delicate features, fair skin, clear eyes, an innocent smile. One long black braid tied with a red string. She wears a clean white cotton shirt and light-blue cotton trousers rolled up to her calves, with straw sandals. Neat, clean, natural and unpretentious, no heavy makeup.\r\n\r\nSetting: boundless green paddy fields, tender green seedlings planted in neat rows, crisscrossing field ridges, the distant horizon hidden in thin mist.\r\n\r\nAudio (if Muse supports audio generation): the girl's soft humming, the rustle of fine rain, the crisp tinkle of the buffalo bell, a few distant bird calls.\r\n\r\nMood: serene, cozy, leisurely, healing — like a stretch of summer time slowed down.\r\n\r\nAvoid: facial distortion, deformed fingers, twisted buffalo limbs, character clipping, stuttering motion, flickering frames, oversaturated colors, text and watermarks.",
+      "promptZh": "风格：电影级写实，一镜到底，全程不切镜头，运镜缓慢平稳。阴天柔和的散射光，细雨蒙蒙，田野上有一层淡淡的薄雾，色调清新温润，带一点90年代南方乡村的怀旧感。\r\n\r\n镜头脚本：\r\n（0–3秒）低机位开场。画面左侧是一条古旧的石砌水沟，沟沿长满青苔和杂草，草叶上挂着细小的雨珠，沟里的水缓缓流动，细雨落在水面泛起小小的涟漪。镜头贴着水沟慢慢向前推，远处田埂小路上，一个少女牵着一头水牛，慢慢走过来。\r\n（3–7秒）中景跟拍，镜头在她前方缓缓后退。她一手举着一片大荷叶当伞，一手牵着牛绳，乌黑的长辫子垂在肩前，随着步子轻轻摆动。她边走边轻声哼着歌，嘴唇自然开合，嘴角带着笑。身后的水牛慢悠悠跟着，黑色皮毛被雨打湿，泛着微光，鼻孔呼出淡淡的白气，脖子上的小铜铃轻轻晃动。\r\n（7–11秒）镜头缓缓绕到侧面。水牛停下来低头吃草，少女摸了摸牛头，踩着水沟边的石头，轻巧地爬上牛背，再慢慢仰面躺下，把荷叶搭在胸前，一条腿自然弯起。水牛又迈开步子，慢悠悠往前走。\r\n（11–15秒）近景，她仰望天空，细雨轻轻落在她的脸上，她闭上眼睛笑了，又睁开眼，安静地望着灰白柔和的云。镜头缓缓升高，变成俯拍，越升越高：躺在牛背上的少女，渐渐变成无边绿色田野中的一个小点，旧水沟像一条细线伸向远方，消失在朦胧的雨雾里。\r\n\r\n人物：16岁的少女，五官清秀，皮肤白净，眼神清澈，笑容纯真。一条乌黑的长辫子，用红头绳扎着。穿一件干净的白色棉布衬衫，浅蓝色棉布长裤挽到小腿，脚穿草鞋。整个人干干净净，自然质朴，不化浓妆。\r\n\r\n场景：无边无际的绿色稻田，秧苗嫩绿整齐，田埂纵横交错，远处的地平线隐在薄雾里。\r\n\r\n声音（如果 Muse 支持生成音频）：少女轻柔的哼唱、沙沙的细雨声、清脆的牛铃声、远处几声鸟叫。\r\n\r\n氛围：宁静、惬意、悠闲、治愈，像一段慢下来的夏日时光。\r\n\r\n避免：面部变形、手指畸形、水牛肢体扭曲、人物穿模、动作卡顿、画面闪烁、色彩过饱和、文字和水印。",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/680d908f-79cd-4015-aca2-acfd5b524552.webp",
       "localThumb": "assets/thumbs/girl-herding-buffalo-in-rain.jpg",
       "resultUrl": "https://img.museaigen.com/datasite/results/videos/2492b841-dc6c-45fc-9312-b88575561594.mp4",
       "sourceUrl": "https://x.com/yangleiocx3/status/2106341712100532723",
       "urlEn": "https://www.museaigen.com/gallery/girl-herding-buffalo-in-rain",
       "urlZh": "https://www.museaigen.com/zh/gallery/girl-herding-buffalo-in-rain",
-      "updatedAt": "2026-12-13T12:54:14.364Z"
+      "updatedAt": "2026-12-13T13:18:35.459Z"
     },
     {
       "slug": "gallery-milk-tea-face-lock-selfie",

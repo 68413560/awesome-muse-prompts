@@ -8,7 +8,7 @@
 
 聚焦电影级叙事分镜、人物情绪张力与光影构图，涵盖悬疑、科幻、治愈等微电影短剧 AI 视频提示词。
 
-本专题共收录 **2** 条实测可用提示词，点击任意封面即可跳转官网播放高清效果并一键复刻。
+本专题共收录 **3** 条实测可用提示词，点击任意封面即可跳转官网播放高清效果并一键复刻。
 
 </div>
 
@@ -16,6 +16,20 @@
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/southern-old-fishing-harbor-summer-stroll"><img src="../assets/thumbs/southern-old-fishing-harbor-summer-stroll.jpg" alt="南方老渔港夏日漫步" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/southern-old-fishing-harbor-summer-stroll">南方老渔港夏日漫步</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>4:3</code> · <a href="https://x.com/RockTheWind/status/2115990283431395718">x.com</a></sub><br/><sub>#电影感 #海边 #日落</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/southern-old-fishing-harbor-summer-stroll"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>生成一段10秒的写实电影感视频，4:3画幅，正常速度，自然连贯的长镜头。
+场景是中国南方一座有人生活的老渔港，时间为夏日傍晚。低角度的金色夕阳照亮狭窄的水泥步道。旁边是斑驳褪色的蓝绿色墙面和旧木门，门口摆满盆栽，藤蔓与粉色小花沿墙生长，屋檐下挂着风铃。步道两侧是掉漆的蓝绿色与橙红色铁栏杆。右侧有一家陈旧的小卖部，摆着饮料、零食、塑料筐和椅子；左侧可以看到海水、停泊的渔船，以及远处密集的彩色低矮房屋。环境真实、略显杂乱，充满沿海小镇的生活气息。
+一位二十多岁的东亚女性，黑色长发，穿宽松的米白色棉麻衬衫，袖口随意挽起，搭配浅米色短裤和平底凉鞋。她从半开的蓝绿色旧木门中自然走出，沿着海边步道缓缓向前走，手臂随步伐轻轻摆动。海风不规则地吹动她的长发和衬衫，发丝偶尔掠过脸侧。她一边走，一边轻轻偏头望向左侧的海港，神情平静放松。
+镜头从门外的中景开始，随着她走出门口平缓移动，从侧前方自然过渡到侧后方，再以接近人眼的高度跟随她的背影前进，逐渐展现海面、渔船和沿岸房屋。保持轻微而克制的手持起伏，让观众感觉正跟着她一起散步。人物步伐、身体重心、衣料和头发的运动符合真实物理规律。
+整体呈现温暖、慵懒、怀旧的夏日氛围。金黄色阳光，蓝绿色阴影，柔和高光，适度胶片颗粒，真实皮肤与衣物纹理，背景保留可辨认的生活细节。避免过度磨皮、夸张虚化、僵硬摆拍、慢动作、突然切镜、人物变脸、肢体畸形、背景扭曲。画面不添加字幕、水印或界面元素。</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/girl-herding-buffalo-in-rain"><img src="../assets/thumbs/girl-herding-buffalo-in-rain.jpg" alt="雨中牧牛少女" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/girl-herding-buffalo-in-rain">雨中牧牛少女</a></strong><br/>
@@ -197,6 +211,5 @@
 排除静止背景、树影反复循环、树干弯曲、松树左右互换、行人突然转身抢镜。禁止慢动作定格、反复回放、连续闪白、旋转绕拍和无缘由的频繁变焦。保留自然的暗部和短暂的过曝。无字幕，无画幅黑边，无贴纸，无时间码、无水印、腹部隆起、孕妇、肚子凸出。</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>

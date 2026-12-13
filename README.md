@@ -4,7 +4,7 @@
 
 **English · [简体中文](./README_ZH.md)**
 
-[![Try Online](https://img.shields.io/badge/Try%20Online-museaigen.com-7c3aed?style=for-the-badge)](https://www.museaigen.com) [![Prompts](https://img.shields.io/badge/Prompts-67-ec4899?style=for-the-badge)](https://www.museaigen.com/gallery) [![Videos](https://img.shields.io/badge/Videos-61-0ea5e9?style=for-the-badge)](https://www.museaigen.com/gallery) [![Images](https://img.shields.io/badge/Images-6-f59e0b?style=for-the-badge)](https://www.museaigen.com/gallery) [![Topics](https://img.shields.io/badge/Topics-6-3b82f6?style=for-the-badge)](https://www.museaigen.com/gallery) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
+[![Try Online](https://img.shields.io/badge/Try%20Online-museaigen.com-7c3aed?style=for-the-badge)](https://www.museaigen.com) [![Prompts](https://img.shields.io/badge/Prompts-72-ec4899?style=for-the-badge)](https://www.museaigen.com/gallery) [![Videos](https://img.shields.io/badge/Videos-66-0ea5e9?style=for-the-badge)](https://www.museaigen.com/gallery) [![Images](https://img.shields.io/badge/Images-6-f59e0b?style=for-the-badge)](https://www.museaigen.com/gallery) [![Topics](https://img.shields.io/badge/Topics-7-3b82f6?style=for-the-badge)](https://www.museaigen.com/gallery) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
 
 A curated, open-source collection of **Muse Video & Muse Image** AI prompts.<br/>Click any cover thumbnail to watch the full HD result on our website and launch the prompt in one click.
 
@@ -14,7 +14,7 @@ A curated, open-source collection of **Muse Video & Muse Image** AI prompts.<br/
 
 ---
 
-## 🗂️ Topic Collections (6)
+## 🗂️ Topic Collections (7)
 
 <table>
   <tr>
@@ -24,19 +24,19 @@ A curated, open-source collection of **Muse Video & Muse Image** AI prompts.<br/
       <a href="./topics/80s-90s-retro-video.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/80s-90s-retro-video">🌐 Watch Online →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/topics/boyfriend-pov-video"><img src="assets/topics/boyfriend-pov-video.jpg" alt="Boyfriend POV Videos" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/boyfriend-pov-video">Boyfriend POV Videos</a></strong> &nbsp;<code>12 prompts</code><br/>
+      <a href="https://www.museaigen.com/gallery/topics/boyfriend-pov-video"><img src="assets/topics/boyfriend-pov-video.jpg" alt="Boyfriend POV Videos" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/boyfriend-pov-video">Boyfriend POV Videos</a></strong> &nbsp;<code>13 prompts</code><br/>
       <sub>First-person boyfriend POV AI video prompts featuring natural eye contact, cozy everyday dates, and realistic interactive moments.</sub><br/><br/>
       <a href="./topics/boyfriend-pov-video.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/boyfriend-pov-video">🌐 Watch Online →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video"><img src="assets/topics/selfie-vlog-video.jpg" alt="Selfie Vlog Videos" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video">Selfie Vlog Videos</a></strong> &nbsp;<code>18 prompts</code><br/>
+      <a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video"><img src="assets/topics/selfie-vlog-video.jpg" alt="Selfie Vlog Videos" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video">Selfie Vlog Videos</a></strong> &nbsp;<code>19 prompts</code><br/>
       <sub>Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting.</sub><br/><br/>
       <a href="./topics/selfie-vlog-video.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video">🌐 Watch Online →</a>
     </td>
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/topics/fashion-closeup-video"><img src="assets/topics/fashion-closeup-video.jpg" alt="Fashion Close-Up Videos" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/fashion-closeup-video">Fashion Close-Up Videos</a></strong> &nbsp;<code>7 prompts</code><br/>
+      <a href="https://www.museaigen.com/gallery/topics/fashion-closeup-video"><img src="assets/topics/fashion-closeup-video.jpg" alt="Fashion Close-Up Videos" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/fashion-closeup-video">Fashion Close-Up Videos</a></strong> &nbsp;<code>8 prompts</code><br/>
       <sub>Cinematic fashion and portrait close-up AI video prompts highlighting editorial lighting, night street atmosphere, and expressive macro camera work.</sub><br/><br/>
       <a href="./topics/fashion-closeup-video.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/fashion-closeup-video">🌐 Watch Online →</a>
     </td>
@@ -46,10 +46,19 @@ A curated, open-source collection of **Muse Video & Muse Image** AI prompts.<br/
       <a href="./topics/transitions-outfit-change.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/transitions-outfit-change">🌐 Watch Online →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/topics/cinematic-story-drama"><img src="assets/topics/cinematic-story-drama.jpg" alt="Cinematic Story &amp; Drama" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/cinematic-story-drama">Cinematic Story &amp; Drama</a></strong> &nbsp;<code>2 prompts</code><br/>
+      <a href="https://www.museaigen.com/gallery/topics/cinematic-story-drama"><img src="assets/topics/cinematic-story-drama.jpg" alt="Cinematic Story &amp; Drama" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/cinematic-story-drama">Cinematic Story &amp; Drama</a></strong> &nbsp;<code>3 prompts</code><br/>
       <sub>Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts.</sub><br/><br/>
       <a href="./topics/cinematic-story-drama.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/cinematic-story-drama">🌐 Watch Online →</a>
     </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/topics/documentary-landscapes"><img src="assets/topics/documentary-landscapes.jpg" alt="Documentary &amp; Landscapes" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/documentary-landscapes">Documentary &amp; Landscapes</a></strong> &nbsp;<code>1 prompts</code><br/>
+      <sub>AI prompts for aerial landscapes, city timelapses, natural wonders, and documentary-style cinematography with realistic lighting and atmospheric depth.</sub><br/><br/>
+      <a href="./topics/documentary-landscapes.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/documentary-landscapes">🌐 Watch Online →</a>
+    </td>
+    <td width="33.3%" valign="top"></td>
+    <td width="33.3%" valign="top"></td>
   </tr>
 </table>
 
@@ -132,12 +141,64 @@ Scene: Peeling earthen walls are decorated with old New Year prints and school c
 
 ---
 
-## 🎬 Boyfriend POV Videos (12)
+## 🎬 Boyfriend POV Videos (13)
 
 > First-person boyfriend POV AI video prompts featuring natural eye contact, cozy everyday dates, and realistic interactive moments.
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/boyfriend-pov-amusement-park-campus-date"><img src="./assets/thumbs/boyfriend-pov-amusement-park-campus-date.jpg" alt="Cool Girlfriend Amusement Park &amp; Campus Date" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/boyfriend-pov-amusement-park-campus-date">Cool Girlfriend Amusement Park &amp; Campus Date</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/lesbellachlec8/status/2131755703026991164">x.com</a></sub><br/><sub>#Boyfriend POV #Handheld #Portrait</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/boyfriend-pov-amusement-park-campus-date"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Character Consistency Control
+Both segments use the same character reference image, strictly preserving the female lead's facial bone structure, facial feature proportions, hairline, and body characteristics. The first-frame images control each scene, composition, character pose, and environmental lighting.
+
+A 22-year-old East Asian woman, slender and tall, with a cool, aloof appearance. A slightly long small oval face, soft jawline, pale gray-brown straight eyebrows slightly drawn together at the center, deep brown almond eyes, long separated eyelashes, subtle double eyelids, a straight slim nose bridge, and full natural nude-pink lips. Clear light makeup, fair natural flesh-toned skin, soft matte texture. Black center-parted long straight hair falling below the chest. A white square-neck fitted-waist dress with lightweight puff sleeves, fine lace, and ruffles. A quiet demeanor with a slight sense of distance, occasionally showing a touch of casual languor.
+
+Segment 1 | 8 seconds | Amusement Park Date
+Use the character reference image to bind the female lead's identity, and use the amusement park first-frame image as the starting frame.
+
+Scene: a real amusement park operating during the day, with a large vintage carousel, red-and-green decorations, gold carvings, warm yellow light bulbs, red fences, colorful balloons, and passing visitors. The environment is lively and natural.
+
+Camera: 9:16 vertical screen, the boyfriend holds the phone with one hand in front-facing wide-angle co-selfie mode, and the two walk slowly side by side. The boyfriend is at the right edge of the frame, only partially showing an olive-green short sleeve, shoulder, forearm, and a small portion of his side profile. The female lead occupies the left to center of the frame, in a medium close-up from the waist up. The phone is slightly above eye level, with a slight downward angle.
+
+0-2s: The girl lightly supports her cheek with one hand, fingers naturally resting outside her jaw, quietly looking at the phone screen. The two walk slowly forward, and the carousel gradually enters the background.
+
+2-5s: The female lead's gaze first moves to the left side of the frame, then her head turns naturally, and her eyes rest on a nearby amusement ride. She keeps the cheek-resting pose, lips slightly relaxed, black hair swaying gently with her steps. Background light bulbs, fences, and visitors continuously pass by.
+
+5-7s: Passing the edge of the carousel, sunlight briefly illuminates her hair and one side of her cheek. The girl squints slightly, her fingers slide from her cheek to her chin, and her attention remains on the surrounding environment.
+
+7-8s: Colorful balloons and a red awning appear in the background. The girl slowly brings her gaze back to the phone, returning to a near front-facing composition, with a natural and calm expression.
+
+Segment 2 | 9 seconds | Picking Her Up After Class on Campus
+Continue using the same character reference image, with the campus first-frame image as an independent starting frame. Continue the female lead's facial features, hairstyle, white dress, and makeup.
+
+Scene: a summer university campus with leafy plane trees, weeping willows, red-brick teaching buildings covered in green vines, bulletin boards, parked bicycles, and university students carrying backpacks.
+
+Camera: the boyfriend holds the phone in front-facing wide-angle co-selfie mode, and the two walk side by side. The boyfriend is at the right edge of the frame, partially showing a dark blue short sleeve and the shoulder strap of a black backpack. The female lead is slightly left of center, framed from the top of her head to above her thighs.
+
+0-2s: The girl naturally crosses her arms, holding several blue, white, and red textbooks against her chest, palms supporting the book spines. She looks forward, lightly presses her lips, and walks in step with the boyfriend.
+
+2-5s: The girl looks down at the books in her arms, slightly adjusts her arm position, then turns her head to look at classmates passing on the left side of the frame. Her long hair slides naturally with the head turn, and background students pass behind her.
+
+5-7s: Passing the boundary between tree shade and sunlight, dappled sunlight briefly sweeps across her cheek, white sleeve, and books. The girl squints slightly from the light, then relaxes again.
+
+7-9s: The girl briefly looks at the phone, then moves her gaze back to the front, keeps holding the books, and continues walking, ending with natural footsteps and slight camera shake.
+
+Realism and Photography Constraints
+Ordinary phone front-camera straight output, 24-26mm equivalent wide angle, 720P, 30fps. Real walking produces slight up-and-down bobbing, wrist drift, natural motion blur, and subtle exposure changes. The subject and background share the same environmental light source, color temperature, and exposure.
+
+Skin retains natural flesh tones, subtle pores, slight redness around the nostrils, shallow under-eye shadows, and soft diffuse reflection. Hair shadows retain subtle noise, and clothing has natural wrinkles and gravity feedback.
+
+Avoid face drift, facial feature reshaping, oily skin, over-whitening, separate facial fill light, mechanical blinking, creepy smiles, continuously staring at the camera, limb clipping, book deformation, digital push-pull, and a gimbal floating feel.
+
+Both segments are continuous one-take shots internally, with a direct hard cut at the 8th second. Throughout, there is no character dialogue, no automatic subtitles, and no music, only natural ambient background noise.</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/mall-pizza-girlfriend-vertical-pov"><img src="./assets/thumbs/mall-pizza-girlfriend-vertical-pov.jpg" alt="Mall Pizza Girlfriend Vertical POV" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/mall-pizza-girlfriend-vertical-pov">Mall Pizza Girlfriend Vertical POV</a></strong><br/>
@@ -242,6 +303,8 @@ Second-by-second action and camera movement:
 Preserve realistic skin texture, pores, fine peach fuzz and natural light and shadow; lenses show no harsh reflections or distortion; no excessive skin smoothing, no plastic look, no obvious frame drops, and no facial feature distortion.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/night-snow-street-blonde-hair-toss-follow-cam"><img src="./assets/thumbs/night-snow-street-blonde-hair-toss-follow-cam.jpg" alt="Night Snow Toss and Hair Flip" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/night-snow-street-blonde-hair-toss-follow-cam">Night Snow Toss and Hair Flip</a></strong><br/>
@@ -327,8 +390,6 @@ Hair color shifting, orange hair, neon yellow hair, large dark roots, black bang
 Verify F000 rear view and tilted framing, F028 turn-around position, F034–F040 snow burst height and hand landing spots, F083 near-snow soft white veil, F109 forward lean and F133 close-up, F186 black jacket rear view, F192 horizontal sweeping blonde hair, F204–F207 brief motion-softening beat, and F221–F281 closing eye contact. Compare occlusion speeds point by point, preserving natural hang time for snow dispersal and hair settling. For audio alignment, mux the original sound from 0.000s at 1.0x speed and trim the trailing ~0.05s of the ~9.45s audio track to match the 9.40s picture end.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/windy-rooftop-sunset-promise-pov"><img src="./assets/thumbs/windy-rooftop-sunset-promise-pov.jpg" alt="Windy Rooftop Sunset Promise POV" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/windy-rooftop-sunset-promise-pov">Windy Rooftop Sunset Promise POV</a></strong><br/>
@@ -349,29 +410,58 @@ Verify F000 rear view and tilted framing, F028 turn-around position, F034–F040
         <pre>Authentic iPhone candid lifestyle shot. Strict first-person perspective throughout: the camera is the boyfriend's eyes, the boyfriend himself never appears on screen, and only his hands or forearms may occasionally enter the edge of the frame. Subject: a young East Asian beauty, her long black hair tinted golden-red by the setting sun, wearing a long dress with a flowing hem. Setting: rooftop at dusk, the sun slowly sinking as the sky shifts from golden-red to purple. Action: 0-2s: Facing away from the camera, she opens her arms into the wind, hair and skirt billowing as the sunset rims her in gold, looking like a painting. 2-4s: The camera steps closer; she turns back, her backlit smiling face warm and radiant. 4-6s: Both forearms enter the frame from behind and gently wrap around her waist; she leans back slightly, resting right in front of the camera (in the boyfriend's embrace). 6-10s: Together they watch the sun dip below the horizon as the sky shifts colors; she whispers, &quot;Let's come watch again tomorrow,&quot; and the camera gives a gentle nod (agreeing). Dialogue: &quot;Let's come watch again tomorrow.&quot; Audio: rooftop wind and faint distant city voices. No subtitles, watermarks, or logos.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/living-room-doodle-pouty-cheeks-pov"><img src="./assets/thumbs/living-room-doodle-pouty-cheeks-pov.jpg" alt="Living Room Doodle Pouty Cheeks POV" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/gallery/living-room-doodle-pouty-cheeks-pov">Living Room Doodle Pouty Cheeks POV</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/7998l201/status/2107353193579462871">x.com</a></sub><br/><sub>#Boyfriend POV #Handheld #Hand Gestures</sub><br/>
-      <sub><a href="https://www.museaigen.com/gallery/living-room-doodle-pouty-cheeks-pov"><strong>▶ Watch HD & Try →</strong></a></sub>
-      <details>
-        <summary><sub>📋 View Prompt</sub></summary>
-        <pre>9:16 vertical short video, 720×1280 resolution, 10 seconds duration, with live ambient sound and character dialogue audio, realistic live-action texture. Strict first-person POV: the camera is the boyfriend's eyes, iPhone candid lifestyle style with natural slight handheld shake, occasional organic soft focus, and casual framing. Female lead Lin Wantang follows the character reference image: a stunning East Asian beauty with long black hair, delicate features, fair skin, gentle and sweet aura, and a great figure. The boyfriend never appears on screen; only his hand or forearm may occasionally appear at the edge of the frame. No subtitles, no watermarks, no overlaid text effects. The storyline is intimate and flirtatious yet tasteful, never crossing boundaries, explicit, or deliberately revealing. Scene: living room, she holds a drawing board and sketches earnestly, then solemnly holds the drawing up to the camera—on the paper is a stick figure with chubby bun-like cheeks. She explains earnestly: &quot;This is art—it captures your essence.&quot; The boyfriend bursts out laughing. She puffs out her cheeks: &quot;Keep laughing and my face is really going to look like this.&quot; Then she holds up the drawing while puffing her chubby cheeks in frame, fishing for praise. Afternoon sunlight, lighthearted and funny. Highlight: her puffed-up cheeks framed right alongside her &quot;masterpiece.&quot;</pre>
-      </details>
-    </td>
   </tr>
 </table>
 
-👉 **[View all 12 prompts in "Boyfriend POV Videos" (+6 more) →](./topics/boyfriend-pov-video.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/boyfriend-pov-video)**
+👉 **[View all 13 prompts in "Boyfriend POV Videos" (+7 more) →](./topics/boyfriend-pov-video.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/boyfriend-pov-video)**
 
 ---
 
-## 🎬 Selfie Vlog Videos (18)
+## 🎬 Selfie Vlog Videos (19)
 
 > Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting.
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/warm-sun-heart-toast-beat-sync"><img src="./assets/thumbs/warm-sun-heart-toast-beat-sync.jpg" alt="Warm Sun Heart Toast Beat Sync" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/warm-sun-heart-toast-beat-sync">Warm Sun Heart Toast Beat Sync</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/beizhi606/status/2113504588393566336">x.com</a></sub><br/><sub>#Portrait #Close-Up #Handheld</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/warm-sun-heart-toast-beat-sync"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Subject:
+The subject's facial features, hairstyle, makeup, outfit, and accessories must strictly follow the [reference image]. Keep the face, body shape, and clothing consistent in every shot; do not change the styling.
+
+Scene:
+The scene is a cozy home interior, with the subject sitting on the floor. On the left background is a full-length mirror reflecting white wardrobe doors, a wooden floor, and a black cat sitting on the floor; on the right are white sheer curtains and a window. Afternoon sunlight slants in, creating warm golden light and Venetian-blind-like striped light and shadow across the subject and the wall. The overall image has a warm, lazy Japanese-style atmosphere.
+
+Props:
+- A slice of white toast with a heart-shaped cutout in the center.
+- A cute hair clip shaped like a toast crust on top of the head (if the reference image already includes headwear, this item can be removed).
+
+Shot list and actions (10 seconds, 5 beat-synced shots):
+1. 0–1.5s, close-up: the subject holds the heart-cutout toast in their mouth, supports it with one hand, and looks directly into the camera through the frame with an innocent gaze; slightly low-angle shot.
+2. 1.5–4.3s, medium shot: the subject raises one hand to the top of the head; the other hand first places the fingers by the lips to blow a kiss, then reaches toward the camera making a cute gesture, while playfully winking one eye and tilting the head with a smile.
+3. 4.3–6.3s, close-up: the subject bites the heart toast again, slightly lowers the head from a side angle, looks up at the camera, with strands of hair naturally falling beside the face.
+4. 6.3–7.6s, medium shot: the subject lifts their hair with both hands, one hand supporting the back of the head while the other tucks loose strands by the ear; lazy expression, dreamy gaze toward the camera.
+5. 7.6–10s, medium close-up: the subject rests one hand on top of the head, bites the heart toast, and quietly gazes straight at the camera, ending with subtle breathing and gently moving hair strands.
+
+Camera movement:
+Handheld smartphone footage with a slight breathing shake, low camera angle, slightly upward from below. Every cut lands on the music beat, with crisp, clean transitions.
+
+Style:
+Douyin/Xiaohongshu-style moody beat-synced short video, realistic, high definition, warm-toned afternoon sunlight filter, soft light, translucent skin tone, natural sun flares and layered shadows, shallow depth of field.
+
+Audio:
+Rhythmic pop beat-synced music.
+
+Parameters:
+16:9 landscape, 10 seconds, 30fps, photorealistic.
+
+Negative prompt: face swap, clothing changes, toast deformation, heart shape disappearing, deformed fingers, extra limbs, flickering, lighting jumps, low resolution, watermark, subtitles.</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/gallery-milk-tea-face-lock-selfie"><img src="./assets/thumbs/gallery-milk-tea-face-lock-selfie.jpg" alt="Gallery &amp; Milk Tea Shop Face-Locked Selfie" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/gallery-milk-tea-face-lock-selfie">Gallery &amp; Milk Tea Shop Face-Locked Selfie</a></strong><br/>
@@ -541,6 +631,8 @@ At the final close-up, leave very little headroom above the crown; warm forest s
 Avoid short hair, chin-length ends, hard wig edges, highlights, ponytail, twin braids, thick blunt bangs, hair completely covering both eyes, sudden doubling of hair volume, hair ends growing into the arm. Avoid black top, printed dress, silver chest ornament, text on clothes, differently colored shoulder straps, long sleeves, shirt, loose long skirt, white pants, black pants, tight sports pants, floral fabric turning into shiny leather. Avoid extra hands, duplicated fingertips, drifting ties, disappearing waistband, wrist bending backward, fingers sticking to the fabric surface. Avoid bent tree trunks, tree shadows changing position, outside-forest scenery entering the forest interior, auto-leveling the horizon, black corners from rotating textures, horizontal letterboxing, split screen, jump cuts, slow motion, freeze-frame ending. Avoid waxy skin smoothing, protruding abdomen, pregnancy, belly bulge, subtitles, watermarks and UI icons.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/handheld-selfie-beige-trench-dress-waist-transition"><img src="./assets/thumbs/handheld-selfie-beige-trench-dress-waist-transition.jpg" alt="Handheld Selfie Beige Trench Dress Waist Transition" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/handheld-selfie-beige-trench-dress-waist-transition">Handheld Selfie Beige Trench Dress Waist Transition</a></strong><br/>
@@ -664,8 +756,6 @@ The final close-up leaves a very narrow margin above the head, and the warm-colo
 Avoid short hair, chin-length ends, hard wig edges, highlights, ponytail, twin braids, thick blunt bangs, strands covering both eyes as a whole sheet, sudden doubling of hair volume, hair ends growing into the arm. Avoid black top, printed trench coat, silver decorations on the chest, text on clothing, differently colored shoulder straps, long sleeves, shirt, loose long hem, black skirt, long trousers, tight leggings, skirt fabric turning into glossy leather. Avoid extra hands, duplicated fingertips, drifting dress buttons, disappearing belt loops, reversed wrists, fingers sticking to the fabric. Avoid curved stone street, distant buildings changing position, town-edge scenery passing into the street, auto-leveled horizon, black corners from rotating textures, horizontal black bars, split screen, hard cuts, slow motion, freeze-frame ending. Avoid waxy skin smoothing, sharpened white edges, fog covering the whole image, subtitles, watermarks, and UI icons.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/white-wall-selfie-extreme-close-up"><img src="./assets/thumbs/white-wall-selfie-extreme-close-up.jpg" alt="White-Wall Selfie Extreme Close-Up" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/white-wall-selfie-extreme-close-up">White-Wall Selfie Extreme Close-Up</a></strong><br/>
@@ -717,52 +807,97 @@ No text/UI/watermarks/logos/corner bugs/readable text/real UI; no human voice, n
 Keep only the sweet pop light-music BGM plus breathing and movement sounds; absolutely no generated human voice; no subtitles/text/watermarks/logos in frame; no readable text (meaning on-screen subtitle text, not vocal lines); no noise-free, uniformly sharp, HDR, studio-retouched or gimbal-smooth look. One continuous shot throughout, no sudden cuts; every action must connect through real body movement; fingers, wrists, elbows, shoulders and knees move according to human anatomy; hair has realistic physical swing and gravity; the camera stays steady — no sudden push-in, pull-out or rotation.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/night-car-selfie-closeup-expressions"><img src="./assets/thumbs/night-car-selfie-closeup-expressions.jpg" alt="Night Car Selfie Close-Up Expressions" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/gallery/night-car-selfie-closeup-expressions">Night Car Selfie Close-Up Expressions</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/Noahmving/status/2130952795058803118">x.com</a></sub><br/><sub>#Selfie Vlog #Close-Up #Night</sub><br/>
-      <sub><a href="https://www.museaigen.com/gallery/night-car-selfie-closeup-expressions"><strong>▶ Watch HD & Try →</strong></a></sub>
-      <details>
-        <summary><sub>📋 View Prompt</sub></summary>
-        <pre>Generate an exactly 12-second vertical live-action smartphone video, 9:16 aspect ratio, target resolution 1080x1920, 30 fps, 360 frames total, in one continuous take. Nighttime outdoor or car interior environment, an adult East Asian beautiful woman faces the camera with natural expression changes. She wears a light beige/gray fluffy button-up cardigan over a lace camisole, long straight black hair falling to her shoulders, a fine necklace and small earrings. The shot is a close-up, with her face occupying the main frame and staying clear throughout. Left and right refer to the viewer's screen direction. Time starts from the first frame.
-[Composition and Camera]
-Front-facing phone camera close-up, the face occupies about 70-75% of the frame, framing from a small amount of space above the top of the hair down to near the collarbone. At rest, the face midline is at about 48% of the frame width, and the eyes are about one-third down from the top edge. The camera is fixed directly in front at a very close distance, with a slight wide-angle front-facing phone camera perspective and only very subtle handheld drift. Focus remains on the eyes and lips, and the face stays clear throughout.
-[Character and Expression]
-She has a slightly small oval face, rounded cheeks, almond-shaped eyes with eyeliner, and full glossy lips. Long straight black hair is center-parted and falls naturally. Rich expression changes: from smiling to speaking, then laughing, then returning to calm. Her gaze is toward the lens, with a slight shyness and tenderness. Natural fine skin texture, light makeup.
-[Clothing and Body]
-Light beige/gray fluffy button-up cardigan over a lace camisole top. A fine necklace rests at the collarbone, with small earrings. Her hair sways naturally with slight head movements.
-[Background and Lighting]
-Nighttime environment, with blurred vehicles, streetlights, and tree silhouettes in the background, overall dark. Soft fill light in front falls on her face, creating natural facial light and shadow, with the background one stop darker than the subject.
-[Action Timeline]
-0.00–1.50s | Smiles at the camera, corners of the mouth lift showing teeth, tender gaze toward the lens, head slightly tilted.
-1.50–3.00s | Lips slightly open as she begins to speak, expression becomes more animated, eyes on the lens, slight head movement.
-3.00–4.50s | Continues speaking, smile remains at the corners of the mouth, gaze occasionally shifts lightly then returns to the lens, subtle hair movement.
-4.50–6.00s | Smile widens, more teeth showing, eyes slightly squint, happy expression.
-6.00–7.50s | Laughs, mouth opens wider, eyes squint, head slightly leans back or tilts to the side, natural expression.
-7.50–9.00s | Smile gradually fades, lips slightly parted, expression becomes a little more serious, gaze still toward the lens.
-9.00–10.50s | Returns to a smile, mouth corners lift slightly, tender gaze, head adjusts angle slightly.
-10.50–12.00s | Looks at the lens with a steady smile, natural and relaxed expression, clean ending, no abrupt pause.
-[Motion Quality and Continuity]
-Mouth opening and closing and expression changes are continuous and natural, with subtle coordination of the eyes and eyebrows. Head movements are very small, and the hair has slight inertial sway. Realistic skin texture, no excessive skin smoothing. Each expression transitions naturally, with no frame jumps.
-[Audio]
-Near-silent nighttime ambient sound, possibly very faint ambient background noise, no music.
-[Negative Prompt]
-Face shape drift, facial feature proportions jumping, unnatural mouth movements, both eyes tightly closed at the same time, stiff expression, hair suddenly changes color or disappears, outfit changes style, landscape orientation, camera cuts, large shaking, watermark, subtitles, visual effects, abrupt slow motion, motion looping, black screen at the beginning, black screen at the end, plastic skin texture.</pre>
-      </details>
-    </td>
   </tr>
 </table>
 
-👉 **[View all 18 prompts in "Selfie Vlog Videos" (+12 more) →](./topics/selfie-vlog-video.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/selfie-vlog-video)**
+👉 **[View all 19 prompts in "Selfie Vlog Videos" (+13 more) →](./topics/selfie-vlog-video.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/selfie-vlog-video)**
 
 ---
 
-## 🎬 Fashion Close-Up Videos (7)
+## 🎬 Fashion Close-Up Videos (8)
 
 > Cinematic fashion and portrait close-up AI video prompts highlighting editorial lighting, night street atmosphere, and expressive macro camera work.
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/subway-car-realistic-storyboard-short"><img src="./assets/thumbs/subway-car-realistic-storyboard-short.jpg" alt="Realistic Subway Car Storyboard Short" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/subway-car-realistic-storyboard-short">Realistic Subway Car Storyboard Short</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/beizhi606/status/2115301628387655983">x.com</a></sub><br/><sub>#Portrait #Handheld #Cinematic</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/subway-car-realistic-storyboard-short"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Character
+
+• Face: strictly follow the left-side headshot in the reference image. Facial features, face shape, hairstyle, and hair color must match the headshot, and every shot must keep the same face. In the original video, she has black-brown waist-length straight hair with blunt bangs.
+• Clothing and body: strictly follow the right-side three-view reference, including outfit style, colors, accessories, shoes, and body proportions. The outfit from the original video is only a fallback when no reference is available:
+• Light blue long-sleeve shirt tucked into the skirt;
+• Gray bodycon short skirt;
+• Sheer black tights and black pointed-toe stiletto heels;
+• Black lanyard with a work ID badge around the neck;
+• Black shoulder bag.
+
+• Consistency: the face and outfit must remain unchanged across all 5 shots.
+
+Scene
+
+• Inside a subway car with white interior walls and vertical metal grab poles.
+• Yellow-and-black warning strips beside the doors; exit and safety signage on the doors.
+• Other passengers in the car: some looking down at their phones, some seated, some standing, some with a red suitcase and a purple bag. The passengers are natural and unposed, and they do not look at the camera.
+
+Lighting: white fluorescent ceiling lights in the subway car, even and bright illumination, cool white tone, realistic.
+
+Camera: all shots are handheld smartphone footage, eye-level or slightly low angle, vertical portrait orientation.
+
+Storyboard
+Shot 1 | 0.00–1.97 s | Standing leaning by the door, with a passenger looking at a phone nearby
+
+• Camera: eye-level medium full shot; full body visible in the vertical frame. In the left foreground is a male passenger in a blue T-shirt looking down at his phone; the subject is center-right, leaning back against the train door.
+• 0.00–0.40: the subject leans back against the door, one leg bent with the sole braced backward against the door. Her right hand is raised to the side of her neck, touching her hair, looking at the camera.
+• 0.40–0.80: the raised foot returns to the floor and she stands with feet together, her right hand lowers to her chest.
+• 0.80–1.40: both hands hang naturally, her body leans against the door, head slightly lowered.
+• 1.40–1.97: her right hand rises to her ear and tucks her hair behind her ear, eyes looking down.
+
+Shot 2 | 1.97–3.37 s | Sitting on the seat with legs crossed, profile facing left
+
+• Camera: slightly high side-front angle, medium full shot. The subject is on the right side, seated on a subway seat; on the left is a male passenger wearing glasses and dark clothes, looking down at his phone, with another passenger standing nearby.
+• 1.97–2.60: hard cut in. The subject sits with legs crossed, black shoulder bag on her lap, both hands resting on the bag, head turned to screen left, profile facing the camera.
+• 2.60–3.37: pose unchanged, eyes looking front-left, hair hanging naturally behind her back, body remains mostly still.
+
+Shot 3 | 3.37–5.33 s | Standing holding the vertical pole, tucking hair
+
+• Camera: frontal eye-level medium shot, framed above the thighs. The subject stands in the middle of the aisle, a metal vertical pole on the left, with the deep subway interior and other passengers in the background. The camera slowly pushes in.
+• 3.37–3.90: hard cut in. The subject's right hand grips the pole, black bag on her left shoulder, looking at the camera.
+• 3.90–4.40: her left hand rises and tucks the hair at the side of her face behind her ear.
+• 4.40–5.33: her left hand stays by her ear holding her hair, her head tilts slightly to the right, looking at the camera, while her right hand keeps gripping the pole.
+
+Shot 4 | 5.33–7.27 s | Standing leaning against the partition, holding milk tea
+
+• Camera: eye-level full shot, shooting from the depth of the subway car. The subject is on the right, leaning back against the white partition beside the door; on the left is the long subway car interior with many passengers and suitcases.
+• 5.33–6.00: hard cut in. The subject stands leaning against the partition, legs together, left hand holding a cup of milk tea with a straw at her chest, right arm hanging at her side, black bag on the floor beside her or hanging from her arm, looking at the camera.
+• 6.00–7.27: pose mostly unchanged, her head turns slightly toward the car interior and then back to the camera, with slight handheld shake.
+
+Shot 5 | 7.27–8.73 s | Leaning against the wall with one leg bent, tucking hair then turning her head
+
+• Camera: eye-level medium full shot, closer to the subject than Shot 4. The subject is still leaning against the same white partition, with seated passengers and luggage in the left background.
+• 7.27–7.60: hard cut in. The subject leans back against the partition, one leg bent with the sole braced backward against the partition. Her right hand is raised to the side of her head, tucking her hair, left hand holding milk tea, head tilted as she looks at the camera.
+• 7.60–8.10: her right hand lowers and rests on her hip, still holding the bent-leg pose.
+• 8.10–8.73: the raised foot returns to the floor, legs together and standing straight. Her head turns to screen left, looking into the car interior, profile facing the camera.
+
+(Supplement) Shot 5 continuation | 8.73–10.00
+
+• 8.73–9.40: camera unchanged. The subject remains standing and slowly turns her head back to look at the camera.
+• 9.40–10.00: left hand holds the milk tea at her chest, right hand hangs naturally, body leans lightly against the partition, and the frame holds on this composition until the end.
+
+Style: realistic live-action texture, casual vertical smartphone handheld feel, high definition, natural everyday scene, slight handheld shake.
+
+Audio: keep the background music; cut points at 1.97, 3.37, 5.33, and 7.27 s land on the music beat.
+
+Parameters: 10.00 s, 9:16 vertical, 1080×1920, 30 fps.
+
+Negative prompt: face swap, facial distortion, hairstyle change, outfit color or style change, missing work badge, extra fingers, twisted limbs, abnormal leg proportions, passersby looking at the camera, deformed passerby faces, flickering, text watermark, background distortion, subway car structure errors.</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/snowfield-white-beret-slow-glance-back"><img src="./assets/thumbs/snowfield-white-beret-slow-glance-back.jpg" alt="Snowfield White Beret Slow Glance-Back" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/snowfield-white-beret-slow-glance-back">Snowfield White Beret Slow Glance-Back</a></strong><br/>
@@ -812,6 +947,8 @@ All time segments connect head-to-tail within the same coherent, smooth motion; 
 Negative prompt: face redraw, face swap, facial feature distortion, misaligned brows and eyes, cross-eyed, unfocused gaze, instant blinking, premature eye closure, frequent mechanical blinking, iris bulging out when eyelids close, glaring, exaggerated expression, open mouth speaking, teeth showing, pouting, mouth-corner twitching, chin distortion, freckles disappearing or jumping, skin-color flicker, wax-figure face, over-beautification and excessive skin smoothing, plastic feel, hair passing through skin or eyes, broken hair, violent whipping of the entire hair mass, hat shape distortion, bow disappearing, fur collar blurred into a mass, background building distortion, violent camera shake, abrupt push-pull zoom, frame jump, transitions, slow motion, ghosting, oversaturated filters, harsh shadows, watermark, subtitles, border.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/twilight-rack-focus-scarf-portrait-turn-away"><img src="./assets/thumbs/twilight-rack-focus-scarf-portrait-turn-away.jpg" alt="Twilight Rack-Focus Portrait Turning Away" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/twilight-rack-focus-scarf-portrait-turn-away">Twilight Rack-Focus Portrait Turning Away</a></strong><br/>
@@ -822,8 +959,6 @@ Negative prompt: face redraw, face swap, facial feature distortion, misaligned b
         <pre>Feed the reference image as the actual starting frame for image-to-video, locking subject silhouette, wardrobe, framing, exposure, background layers, and initial focus. Generate a 15.37-second photorealistic horizontal portrait video at 16:9, target resolution 2560×1440, target frame rate 60fps. The original clip has 922 frames, first frame 0, last frame 921; all timestamps below count from frame 0. The entire sequence continuously depicts the same young adult East Asian woman in the same twilight outdoor setting: starting with the background relatively clear and the subject heavily out of focus, racking focus onto her eyes, pushing gradually closer, and finally capturing her lowered gaze as she turns away toward the crowd.  Set high reference strength on the first frame and control camera movement per the timed segments below. If video reference is supported alongside the start frame, align the uploaded clip to 00.00s, anchor her identity from the sharp face around the 2-second mark, and anchor head-turn angles and facial proportions from the mid-to-late segments while keeping the PNG's original defocus on frame 0. If only image-to-video is supported, extend the face shape, brow-eye placement, and lip contours from the sharp-focus descriptions below. All frame directions are from the viewer's perspective, measured horizontally from the left edge and vertically from the top edge; coordinates, ratios, and timestamps below serve solely as framing and motion instructions.  ## First Frame  Let frame 0 inherit the reference image's horizontal composition completely. The top of her head is slightly cropped by the upper edge, with shoulders and upper chest extending to the bottom edge. Her blurred face sits slightly left of center, nasal bridge around 40% frame width and eye-line around 20% frame height. Long black hair occupies a large dark mass on the left half of the frame, falling past her temple, outer cheek, and front chest. Only skin tone, dark eye-socket patches, and a warm-red lip shape remain on her face, with natural optical bokeh softening all edges. She faces the camera with slightly parted lips and relaxed shoulders. Below sits a grey-taupe coat and thick scarf, with the light cream edge near the right shoulder slanting diagonally downward-left across her chest. A thin dark strap presses over her front right shoulder, cut off by the bottom border. On the left edge, metal railings and the winter-dressed crowd behind her to the right appear far more legible than her face. A thin band of grey-pink twilight sky shows between the right-rear silhouettes. Open directly with this exact focus relationship, preserving the soft foreground bokeh over her face, distant metallic railing glints, and dense dark silhouettes.  In frame 0, the upper-left holds a dark rigid platform edge, straight bars, and bent pipework, while the railing below consists of narrow round vertical metal posts and curved horizontal rails. In the right half of the frame, people stand facing away in dark coats, light puffers, or pale grey-beige wool sweaters. Most prominent is a sightseer in a light beige long coat in the right-rear raising one arm to hold a phone beside their head. Beside them stands a figure in a grey-brown knit beanie and thick light coat, with a near-black silhouette at the far right. Railings, foreground subject, and distant crowd occupy clearly separated depth layers. Low blue-grey clouds stretch across the upper-middle sky with a narrow, flat pale grey-pink bright band along their underside in low post-sunset light.  The left railing occupies only a narrow border strip, its vertical lines running from about one-fifth from the top down to the lower-middle frame. The blue-grey sky appears mainly in the upper-right corner and outside her hair, with the bright horizon band interrupted by the crowd and protagonist. Multiple heads of varied heights form an uneven dark silhouette line on the right-rear. The light-coated onlooker's hem nears the right edge, with arms, torso, and coat folds sharing the same low ambient illumination. Keep the crowd at distance behind the protagonist, maintaining true foreground-background occlusion.  ## Subject, Hair &amp; Makeup, and Wardrobe  Once focus arrives, reveal the same soft oval-leaning face. Smooth forehead; dark brown-black, fine natural eyebrows with gentle peaks. Deep brown irises in slightly elongated eyes with thin upper-lid creases and calm outer corners. Lower lids and inner corners carry a hint of soft pink, with moist specular reflections on the eyes. Through most frontal segments she looks toward the lens with a quiet, focused gaze that shifts subtly with her head angle. The nasal bridge has soft dimensional shading, a small round highlight at the tip, and natural shadow along the nostrils and philtrum. Lips are low-saturation warm rose with gentle peaks, fine vertical texture, a slightly fuller lower lip, and restrained sheen. Mouth motion stays minimal—relaxing, briefly pressing lightly together, and parting naturally. Cheeks keep real skin texture and tonal gradients across forehead, eye area, cheeks, and nose tip. Up close, lash-root darkness, pink inner corners, and lip highlights read clearly while her expression remains composed.  Lock her inter-eye brow distance, cheekbone width, nose-to-upper-lip span, jawline curve, and natural subtle facial asymmetry. When her lips part, her jaw follows almost imperceptibly, teeth barely hinted at if visible at all. As the face nears the lens, reveal skin detail proportionally to framing scale while keeping fine-line density natural. Turning into a three-quarter angle progressively narrows the visible span from far brow and eye to the far cheek edge while the near cheek shows a continuous curve. Eyelashes move organically with the real eyelids, with a thin watery highlight along the lower lid rim.  Hair is near-black and long with a near-center part and fine irregular roots, softly waved with realistic weight. Frontally, most hair drapes over the left side of the frame, covering the left coat lapel and extending out of frame below the chest. Strands on the right tuck behind the side of the head and rest beside the shoulder, with an occasional short curl hovering along the outer contour. Maintain consistent length, part, and volume. Wind moves strands of varying thickness; several stray wisps drift from the left across her eyes, clinging diagonally across her nasal bridge or brushing above her lips, staying anchored to the hair mass and swaying like slow breathing. Strands soften as they leave the focal plane, sharpen as they touch her skin, and cast faint thin shadows on her nose or cheek. When she turns, the heavy hair swings half a beat behind her head before settling down her back.  The coat is low-saturation grey-taupe thick wool with slightly broad shoulders, wide creased lapels, a soft matte nap, and an occasional glimpse of dark inner layer at the neck. The scarf is two-toned in light camel and creamy off-white, thick and plush, wrapped high around her neck up below her chin. Its outermost cream-white wide border slants diagonally from lower-left toward the right shoulder. Another section of the camel scarf drapes over the front right shoulder, showing off-white four-petal flowers, round-petal florals, and geometric corner motifs that bend naturally with the fabric at consistent spacing and orientation. In frontal medium close-ups, keep a narrow dark bag strap dropping down the right side. As framing pushes closer, coat lapels, strap, and scarf tails gradually exit the frame, leaving only the thick camel ridge and part of one pale flower below; when turning away, preserve a stretch of that same cream edge and camel floral pattern in the lower-left.  ## Lighting, Color, and Lens Texture  Keep the twilight crowd in dimmer cool blue-grey ambient light while preserving soft, slightly warm near-axis illumination on the protagonist's face coming from slightly upper-left near the camera. It lights her forehead, nasal bridge, nose tip, and lit cheekbone before grading naturally into shadow at the hairline, eye sockets, and side of the neck. Eye catchlights stay small and crisp without blowing out skin highlights. Keep overall exposure subdued to retain dark-hair depth and wool coat fibers. Against the cool sky and dark crowd, her skin stays warm beige-brown with subtle peach, and lips hold soft warm red. Sky reads dark blue-grey with a pale grey-pink horizon band; coat is grey-taupe; scarf border is creamy white. Occasional small round white bokeh orbs appear in the distance, with warm reflections tucked into the left railings and frame corners. Turning away naturally removes the lit cheek from light, darkening her silhouette through orientation and occlusion while keeping sky and crowd exposure seamless throughout.  Camera eye-line sits roughly level with her eyes, preserving medium-telephoto portrait compression. The first half leaves ample horizontal background space where the winter crowd blurs into varied dark patches and the left railing dissolves into soft metallic glints. Once focus slides from the background onto her eyes, depth of field narrows steadily: in close-ups both eyes stay detailed with the near eye sharper, while the far eye, nose tip, lower lip, and front shoulder fall off softly with depth. Strands pressed against her forehead and nose bridge sharpen briefly while tips lifting away blur again. Allow slight handheld drift and subtle focus breathing during the push-in, with scarf-to-face proportions shifting naturally with distance. White bokeh orbs on the right appear and vanish naturally behind passersby. Overall rendering shows authentic low-light motion blur, gentle highlights, and shadow grain with believable parallax.  Keep the horizon nearly level, letting vertical drift match genuine handheld breathing. As the lens closes in straight ahead, facial enlargement and background edges sliding out occur in sync, keeping side hair, pre-auricular skin, scarf front, and lower lapels in their distinct depth planes. Once the environment blurs, preserve the gaps between dark coat silhouettes and the receding perspective of railing glints. Foreground sharpness locks onto visible eyelids, pupil rims, and near hair wisps while fabric softness renders through gentle local shading. Maintain tonal separation between black hair and black clothing, with faint broken glints along side strands.  ## 00.00–01.30s | Holding on the Out-of-Focus Face  Hold nearly still at the reference image's framing and exposure. The protagonist already stands before the lens, facing roughly straight ahead. For slightly over the first second, maintain heavy foreground defocus, her blurred face anchoring visual weight in the center-left. Render face, hair, and scarf as soft contours of varied scale with lip color still locatable. At the start, the cool-grey curved metal railing on the left and the raised arm of the onlooker in the right-rear remain clear, with clean separation between light coats and black silhouettes and only tiny weight shifts in the crowd. Keep composition steady with minimal vertical drift so the pale sky band, onlookers' heads and shoulders, and her blurred face shift slightly in relation to one another. Individual hair motion stays unresolvable in bokeh, pupils and lashes hidden in soft blur, warm skin tones floating over sharper background railings. Let viewers read the setting and distance before focus lands on her.  ## 01.30–02.50s | Focus Arriving at Both Eyes  Around 01.30s, first let the vertical metal railing lines and crowd coat edges rapidly lose sharpness; for a few frames both foreground and background read soft. Around 01.43s, forehead and eye sockets begin separating; around 01.50s, eyes and nasal bridge resolve; by 01.65–01.67s, crisp steady focus locks onto pupils, upper eyelids, and cheek edges. Maintain the same face size and stance through the rack focus so the shift appears purely as emerging texture. As her face clarifies from blur, her lips remain softly parted, black hair drapes across the left half, and fine wisps brush her cheek beside the nose. The scarf tucks under her chin as its pale florals become legible. The sky band, grey-coated onlooker, and metal guardrail recede into low-contrast bokeh. Around 02.30s, wind picks up slightly around her forehead and cheek, laying a fine strand across her nasal bridge while keeping full shoulders and lower coat lapels in frame.  Around 01.87s, eye centers sit near 34% and 46% frame width with eye-line around 21% height; her chin bottom sits near mid-height, cleanly separating black hair from the light scarf. Then the camera eases slightly wider, reducing screen distance between her eyes to ~8–9% frame width by ~03.85s while opening a touch more space outside both shoulders. Use inter-eye screen spacing to pace this slight easing so coat lapels and wrapped scarf get a clean display before the push-in.  ## 02.50–05.00s | Holding Medium Close-Up and Subtle Expression  Around 02.50s, make one brief, tiny lateral framing correction while keeping her center-left, revealing a near-black rectangle and antique-gold edge glint in the upper-left corner. Her eyes stay near the upper quarter of frame height, gaze close to the lens. Around 02.75–03.10s, her lower lip lifts gently, mouth corners relax, and the lip seam closes into a barely perceptible press, holding that quiet stillness for a short beat. Around 90% frame width in the right-rear, a small round white bokeh orb (~2% frame width) appears amidst grey-beige backs and dark coats. Fine strands brush diagonally over her nose tip and left cheek before lifting in the wind, one or two trailing down onto the scarf. After ~04.25s, her lips slowly part again with only minimal fore-and-aft head motion. Framing spans from upper chest to slightly cropped crown, keeping shoulders, wide lapels, scarf tail, and right shoulder strap legible.  Around 03.85s, her eyes sit near 39% and 48% frame width, nose tip slightly below center between them, and Cupid's bow around 40% height. The scarf's outermost folded rim slants across her chest to meet the right shoulder curve. Leave occasional crowd movement in the bokeh so the white orb flickers naturally behind occlusion. Keep her shoulders steady; drive the slight lip press purely from the lower mid-face while brows, eyelids, and neck remain relaxed.  ## 05.00–07.20s | First Push-In Close  Starting around 05.00s, begin the first clear push-in. Open with several tiny handheld micro-corrections near 05.00, 05.17, and 05.32s—nudging the face slightly up or sideways—before settling into a smooth forward glide. Her head grows steadily in frame, tightening around 05.75s from chest-up medium close-up to a head-and-shoulders close-up with eyes still in the upper half. Her gaze holds on the lens, lips slightly parted, upper lip edge catching clearer light. Facing roughly straight ahead, her forehead nears the top edge while the scarf's cream fold and floral motif crop along the bottom and the right strap slips out of frame. Left-rear railings slide out past the edge while right-rear onlookers dissolve into tonal blurs; a pale warm orb briefly appears near the right edge before a brighter white bokeh passes. Wind lifts a forehead wisp first, then between ~06.60–07.20s fine hairs sweep across forehead and brow ridge before drifting down near the nasal bridge—hair flutter and camera push-in moving at independent speeds.  Around 05.75s, eye-line lowers to ~27% frame height and inter-eye spacing grows to ~14% frame width, leaving breathing room on both sides with left-side black hair framing her cheek. By ~07.20s, inter-eye spacing reaches ~19%, nose tip centering naturally while the scarf fills thicker along the bottom. Pace the middle smoothly so the approach feels cohesive and preserves true perspective.  ## 07.20–09.25s | Pushing Further Into Facial Close-Up  After 07.20s, gradually crop out shoulders and chest until the face anchors the center. Fine surface texture resolves first on eyes and nasal bridge, lips soften slightly, and the thick scarf remains mostly at bottom-right and bottom edge. A leading hair strand crosses above the nose tip and lightly grazes beneath one eye, warm skin glowing through the gaps. Eye and nose contours enlarge smoothly with proximity while the top edge crops progressively into her forehead. Both eyes remain locked on the lens, slightly pinkish at the rims, tiny catchlights shifting with micro-rotations of her head, accompanied only by even breathing and subtle jaw relaxation. Keep natural lulls between gusts so stray hairs brush across briefly while the main hair stays draped by her shoulders and neck. By ~09.25s, the scarf forms a horizontal lower border, the background reduces to darkened layered blur, and her visible face height spans nearly the entire frame.  At this mark, both eyes sit around 29% and 50% frame width with eye-line near 30% height. Loose waved edges of dark hair frame the left, with a deeper shadow layer of hair behind her right cheek contour. Stray hairs over the nasal bridge form two or three close dark lines, clinging back to the nose skin when gusts ease and lifting when wind rises. Express the push-in through widening eye spacing while keeping the gap between scarf florals and chin strictly proportional.  ## 09.25–11.35s | Frontal Shifting Into Three-Quarter Profile  Have her nose tip and Cupid's bow turn slowly toward the left side of the frame, gradually exposing a wider lit plane on her right cheek and briefly revealing her right ear edge through the hair. The shot transitions smoothly from a frontal portrait into a tight three-quarter profile. Progress the head turn gradually over these two seconds: nose orientation shifts first, jaw follows, while both pupils counter-rotate slightly to keep looking back toward the lens. Keep the nasal bridge and tip consistent in three-dimensional volume, the near eye slightly larger and the far eye foreshortened naturally. Warm highlights on nose tip, cheek, and lower lip redistribute as she turns, while shadow-side strands curl beside her jaw. Her gaze remains calm, lips parted just a sliver. Background layers shift gently with camera movement, leaving a faint warm edge on the far left and narrowing the right-side sky and crowd into a slim dark blue-grey silhouette.  ## 11.35–13.65s | Holding on the Extreme Close-Up Backward Glance  Hold in tight facial framing as her face turns left and both eyes still look back from their corners toward the lens. The near eye sits just right of center, far eye left of center, eye-line around 30% frame height, and inter-eye spacing within ~20% frame width. Upper forehead and right-side hair extend beyond the frame borders, skin and black hair forming clean tonal contrast. The small nose-tip highlight, natural lower-lid texture, fine brows, and fine lip lines are clearly legible, along with fine facial peach fuzz and soft highlight roll-off on the cheek. A long curved hair strand arches from the left across her nasal bridge, its tip trembling gently in the breeze; a thicker curved lock on the near right cheek hooks back near her chin. Half of one pale scarf flower peeks out at lower-right with plush wool texture. Keep her gaze mostly steady and her lips showing subtle breath motion, holding this quiet pause with dark surroundings and gentle drift until her eyelids begin to lower.  Around 11.72s, verify framing by landmarks: far eye at ~35% width, near eye at ~55%, nose tip at ~40%, and Cupid's bow around three-quarters frame height. A small crisp catchlight sits in the near eye with outer sclera staying shaded; mid-face keeps a pinpoint glow on the nose tip while fading softly into side hair toward the right edge.  ## 13.65–14.40s | Closing Eyes, Dropping Gaze, Turning Away  Around 13.65s, her eyelids begin lowering slowly. By ~13.90s, her gaze drops away toward the lower-left, nearly leaving the lens. Around 14.00s, both eyes close naturally and her chin tucks lightly into the scarf. Her face turns from three-quarter into a sharper left-facing profile, nose tip and lips cutting a brief crisp silhouette on the left. Around 14.15–14.25s, the turn accelerates as long hair from the right sweeps forward across her ear and half her cheek. Her shoulders and neck follow next, lifting the same scarf across her jawline as her body turns away from the camera. By ~14.40s, only a sliver of profile shows behind hair strands, key light leaves her forehead and eyes, and the warm lit area shrinks. Use mild directional motion blur from the turn so the lag between hair, shoulders, and coat feels natural, while the dark crowd and bright horizon band rotate back into view.  ## 14.40–15.37s | Settling on the Rear View  Her profile finishes disappearing behind black hair. Around 14.65–14.80s, black hair whips rightward with the momentum of her turn before settling softly down the back of her coat. Her shoulder line rotates from angled side to full rear view, brightening the pale scarf border at lower-left while leaving a corner of grey-taupe coat at lower-right. After ~14.90s, she faces completely away from the lens, the back of her head centered slightly right with a slim band of twilight blue-grey sky above her crown and a few fine stray hairs rising from the right crown edge. Long black wavy hair cascades down her back while the distant crowd fills both sides again: tall defocused dark silhouettes on the left, clustered shadows and one pale coat in the right-rear. The thin pale horizon line stays flat, glimpsed intermittently behind her crown and side silhouettes. Hold this rear stance facing the sightseers through the final frame, with residual sway in the hair ends and near-still shoulders and background.  ## Continuity and Audio  Treat the starting frame, racked face, medium close-up, extreme close-up, and rear view as one person, one continuous span of time, and one optical motion. Prioritize matching the original clip's focus sequence, gaze placement, scarf diagonal, and turn timing. Every hair occlusion obeys true depth order; pupils, catchlights, nose tip, lips, and skin texture move rigidly with the three-dimensional head. Maintain identical fabric weave, sky band, and background orientation. After turning, anchor continuity with shoulder arc, back-of-head scale, and hair-tip placement</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/close-up-elongated-face-deadpan-stare"><img src="./assets/thumbs/close-up-elongated-face-deadpan-stare.jpg" alt="Close-Up Elongated Face Deadpan Tilt Stare" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/close-up-elongated-face-deadpan-stare">Close-Up Elongated Face Deadpan Tilt Stare</a></strong><br/>
@@ -900,20 +1035,10 @@ Beauty-filter slim-face template, delicate pointed chin, short philtrum, small u
         <pre>Create a 10-second, 9:16 vertical realistic nighttime street portrait video, generated entirely from text. No outfit transformation. CHARACTER — LOCKED: One adult East Asian woman, approximately 25 years old, with a softly tapered oval face, dark almond-shaped eyes, defined eyeliner, rosy cheeks and glossy muted-red lips. Long, voluminous chestnut-brown hair with a loose side part and fine strands blowing across her forehead and cheeks. She wears a gray high-neck halter top beneath an oversized black knit cardigan, loosely draped below one shoulder, and a short black skirt. A long dark necklace with a pale oval pendant rests over the gray top. Small earrings complete the look. Preserve her face, hair, outfit, jewelry and natural body proportions throughout. LOCATION: An empty paved road at night, with white lane markings and broad crossing stripes. Warm yellow streetlights recede into the distance. The surrounding landscape is mostly dark, with scattered distant lights and a faint blue-lit structure. Keep the road layout and streetlight positions coherent as the camera moves. LIGHT AND PHONE TEXTURE: A small frontal phone light brightly illuminates her face and upper body against the dark road. Warm streetlights add amber highlights to her hair. Noticeable beauty-filter smoothing, softly processed skin, occasional overexposure during close approaches, low-light color noise and compressed shadows. Brief focus drift and movement blur occur during quick turns. Preserve the casual social-media phone aesthetic. CAMERA: An off-screen operator films with a handheld phone, moving backward or forward a few steps to follow her. Slight wide-angle perspective, irregular framing and small camera tilts. No gimbal-smooth tracking, cinematic orbit or slow motion. 0.00–1.00s — QUICK CLOSE APPROACH: Begin with a slightly blurred upper-body portrait as the camera and woman approach each other. Her face briefly becomes too bright and close, then the operator pulls back and the exposure settles. Wind lifts strands across her forehead. She looks directly into the lens with a composed expression. 1.00–3.60s — ARMS FOLDED, SMILE DEVELOPS: Settle into a waist-up portrait. She loosely folds her arms across the black cardigan, keeping her shoulders relaxed. She gently tilts her head, holds eye contact and gradually forms a small closed-mouth smile. The camera retreats slightly to reveal more of her outfit and the crossing stripes. Her hair continues blowing toward one side. 3.60–3.77s — TURN INTO THE CUT: She releases her folded arms and begins turning away. Her hair sweeps across the frame, producing brief movement blur. HARD CUT at approximately 3.77s, matching the turning movement. 3.77–5.60s — PLAYFUL APPROACH: In a slightly wider view along the same road, she turns back toward the camera and takes two small steps closer. She bends forward a little at the waist, looks up into the lens and gives a bright, natural smile. The operator adjusts distance imperfectly, creating a brief close portrait and soft focus breathing. Her pendant swings slightly with the movement. 5.60–6.40s — TURN AND HAIR SWEEP: She pivots into a side-back view, briefly lifting one hand toward her windblown hair. The camera follows with a short handheld pan. Her hair moves across her shoulder, briefly obscuring part of her cheek. Keep the outfit unchanged and the movement continuous. 6.40–8.20s — RETURN TO FRONT: She turns back toward the lens, lowers her hand and loosely folds her arms again. Wind pushes a broad section of hair across her forehead and one side of her face. She keeps looking through the loose strands toward the camera. Her expression settles from a broad smile to a smaller, confident smile. 8.20–10.00s — FINAL PORTRAIT: Hold a waist-up frontal view with arms folded and one shoulder relaxed beneath the cardigan. She makes one small head tilt and a natural blink. Her hair and necklace retain subtle movement. The camera drifts a little closer, then settles. End on the live image without a freeze-frame or fade. AUDIO — STRICTLY NO MUSIC: No background music, instrumental score, rhythmic beat, singing or musical effects. Only light wind, distant road ambience, soft footsteps and faint clothing rustle. No dialogue, laughter or lip-sync. NEGATIVE CONSTRAINTS: No wardrobe changes, identity drift, changing hair length, missing necklace, extra limbs, malformed hands, floating feet, exaggerated body proportions, pristine studio lighting, perfectly stabilized camera movement, constant sharp focus, additional people, moving traffic near the subject, dissolves, captions, logos or watermarks.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/auto-show-flash-close-up-fashion-portrait"><img src="./assets/thumbs/auto-show-flash-close-up-fashion-portrait.jpg" alt="Fashion Event Flash Extreme Close-Up" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/gallery/auto-show-flash-close-up-fashion-portrait">Fashion Event Flash Extreme Close-Up</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/leaf_sanren/status/2105645639703183753">x.com</a></sub><br/><sub>#Fashion #Close-Up #Portrait</sub><br/>
-      <sub><a href="https://www.museaigen.com/gallery/auto-show-flash-close-up-fashion-portrait"><strong>▶ Watch HD & Try →</strong></a></sub>
-      <details>
-        <summary><sub>📋 View Prompt</sub></summary>
-        <pre>Generate this video: Create a 15-second, 9:16 vertical, ultra-HD 4K, 30fps cinematic realistic fashion portrait short film. The subject is a young Asian woman around 20–25 years old with a high-fashion editorial face—cool and aloof yet carrying a hint of youthful vulnerability. Her features are refined without looking artificially flawless: smooth facial contours, natural nose bridge, full lips, and expressive, soulful eyes—evoking the presence of an auto-show model or fashion-event muse captured up close in her face by a photographer. No influencer look, no exaggerated cosmetic-surgery features, no plastic skin, no heavy skin smoothing, no overly thick false lashes, no harsh artificial highlights, and no anime aesthetic. Her skin must look authentic: clearly visible pores, subtle skin texture, slight makeup creasing, faint blemish marks, very shallow acne scars, fine under-eye lines, natural contour variation around the nostrils and cheeks, lip lines, and a few stray baby hairs and wispy hair edges. Makeup is refined yet imperfect editorial light makeup: foundation sits nicely without looking airbrushed, clean eye makeup, natural real lashes, and a subtle sheen on the lips. Hair is straight black or dark brown long hair with natural baby hairs and slight effortless messiness, never overly styled. Setting and Atmosphere: Set in an upscale fashion event, auto-show exhibition zone, or luxury brand launch portrait environment, with the background kept softly out of focus and without highlighting specific brands or text. The background may feature soft exhibition hall lighting, subtle out-of-focus neon reflections, blurred crowds, or blurred car body highlights and metallic surfaces—creating an elevated, restrained, fashionable atmosphere. No captions, no stickers, no watermarks, no readable text, no exaggerated VFX, and no unnatural lens flares. Lighting Requirements: Lighting must follow real-world physics, as if photographed up close on-site by a real photographer. Key light is soft yet directional facial key lighting coming from slightly above and to the front-side, sculpting natural light-and-shadow depth across the face. Fill light is very subtle, retaining shadows to enhance facial dimensionality. Ambient cool rim light or auto-show surface reflections may gently graze the contours of her face for added depth. Allow 2 to 3 brief camera flashes throughout the clip; each flash must feel like authentic on-site event photography—flashing briefly at isolated moments to momentarily sharpen facial highlights, brighten eye catchlights, and enhance skin sheen, without continuous strobing or illogical flashing. When a flash fires, it should look like a photographer snapping a candid frame: a quick bright pulse that immediately subsides, with realistic contrast ratio so the face never blows out and skin detail stays intact. Camera and Cinematography (Top-Tier Camera Movement): Filmed entirely in extreme close-up portrait framing, the camera orbits tightly around her face to emphasize eyes, nose bridge, lips, cheeks, hair strands, and skin texture. Camera language is refined, fluid, and restrained, evoking high-end fashion campaigns and backstage editorial photography. No wild shaking, no dizzying motion, no exaggerated AI camera sweeps, and no sudden pull-backs. Movement must feel organic, like a skilled photographer operating a gimbal or steady handheld rig: 0–3s: Opens in an extreme close-up from a front-side angle, focus locked on her eyes and nose bridge; she raises her eyes slightly toward the lens with natural breathing and softly relaxed lips. The camera performs an ultra-subtle slow push-in combined with a very gentle lateral glide, showcasing cheek texture, under-eye lines, and stray hairs. This opening beat immediately conveys editorial poise and realism. 3–6s: The camera glides smoothly along her face from her eyes down to the nose tip and near the lips in an ultra-steady micro-arc orbit, examining her features up close. Her gaze shifts subtly without theatrical acting—glancing gently toward the edge of the frame before slowly returning to the lens. The first brief camera flash can fire here, intensifying skin texture and lip highlights. 6–9s: Still at extreme close-up range, the camera shifts slowly from front-left to front-right, highlighting cheek skin texture, nostril detail, lower-eyelid creases, eyelashes, and pupil reflections. She lightly brushes a bit of hair aside, or a stray strand falls naturally along her cheek. The camera retains subtle organic breathing float rather than feeling mechanical. 9–12s: The camera dips slightly downward to emphasize her lips, jawline, and cheek before rising gently back to her eyes. Her expression remains cool, composed, and slightly aloof—like an auto-show model caught in candid close-up—blinking softly once in a while with minimal relaxation at the mouth corners. The second brief camera flash fires here—natural, instantaneous, like a real shutter snap—returning immediately to ambient light, leaving crisper catchlights in her eyes for an editorial magazine feel. 12–15s: The camera executes a graceful, ultra-close micro-arc closing move, subtly orbiting and pushing in to settle on an exquisite composition framing her eyes, nose bridge, and half of her lips. In the final second, she lifts her eyes calmly straight into the lens with a clean, composed, magnetic gaze. A third very subtle flash or ambient highlight graze may occur near the end, staying completely natural and understated. Ends on an iconic, cover-worthy extreme close-up frame. Visual Style: Overall look is authentic cinematic fashion portraiture, close-up commercial photography, candid auto-show model close-up, high-fashion magazine editorial, natural skin texture, and non-studio real-world presence—featuring genuine optical bokeh, natural depth of field, tactile skin detail, subtle live-event energy, and restrained sophistication. Not an influencer selfie, not a livestream aesthetic, not overly smoothed K-beauty retouching, and not a low-quality AI face. Key Emphases: The face must look real and never artificial; skin must not be overly perfected and must retain minor blemishes; facial proportions must stay locked without warping; eyes must not drift and lips must not move erratically; hair strands and baby hairs must look authentic; flashes must follow real event-photography logic; lighting must stay realistic without random flickering; camera motion must be elevated, smooth, cinematic, and editorial. The entire piece centers on showcasing a realistic high-fashion face up close—no narrative plot and no large physical actions. Negative Constraints (recommended to include): Negative prompt: cartoon look, CG look, plastic skin, over-smoothing, heavy beauty filter, distorted features, misaligned eyes, waxy skin, overexposure, illogical flash strobing, facial jitter, low resolution, low-quality hair strands, exaggerated filters, influencer-surgery face, overly heavy false lashes, heavy makeup, shaky camera, limb distortion, cluttered background, readable text, subtitles, stickers, watermarks.</pre>
-      </details>
-    </td>
   </tr>
 </table>
 
-👉 **[View all 7 prompts in "Fashion Close-Up Videos" (+1 more) →](./topics/fashion-closeup-video.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/fashion-closeup-video)**
+👉 **[View all 8 prompts in "Fashion Close-Up Videos" (+2 more) →](./topics/fashion-closeup-video.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/fashion-closeup-video)**
 
 ---
 
@@ -973,12 +1098,26 @@ Negative prompt: face swap, outfit change, character changes after the transitio
 
 ---
 
-## 🎬 Cinematic Story & Drama (2)
+## 🎬 Cinematic Story & Drama (3)
 
 > Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts.
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll"><img src="./assets/thumbs/southern-old-fishing-harbor-summer-stroll.jpg" alt="Summer Stroll at an Old Southern Fishing Harbor" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll">Summer Stroll at an Old Southern Fishing Harbor</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>4:3</code> · <a href="https://x.com/RockTheWind/status/2115990283431395718">x.com</a></sub><br/><sub>#Cinematic #Coast #Sunset</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Generate a 10-second realistic cinematic video, 4:3 aspect ratio, real-time speed, natural continuous long take.
+The scene is a lived-in old fishing harbor in southern China on a summer evening. Low-angle golden sunset light illuminates a narrow concrete walkway. Beside it are mottled, faded blue-green walls and an old wooden door; potted plants fill the doorway, vines and small pink flowers grow along the wall, and wind chimes hang under the eaves. Peeling blue-green and orange-red metal railings line both sides of the walkway. On the right is an old corner shop stocked with drinks, snacks, plastic crates, and chairs; on the left, seawater, moored fishing boats, and densely packed colorful low-rise houses in the distance are visible. The environment is realistic and slightly cluttered, full of the lived-in atmosphere of a coastal town.
+A woman in her twenties, East Asian, with long black hair, wears a loose off-white cotton-linen shirt with the sleeves casually rolled up, light beige shorts, and flat sandals. She walks out naturally from a half-open old blue-green wooden door and strolls slowly forward along the seaside walkway, her arms swinging gently with each step. The sea breeze irregularly moves her long hair and shirt, with strands occasionally brushing across the side of her face. As she walks, she tilts her head slightly to look left toward the harbor, with a calm, relaxed expression.
+The camera begins with a medium shot outside the door, moves smoothly as she steps out, naturally transitioning from a front-side angle to a rear-side angle, then follows her from behind at near eye level, gradually revealing the sea, fishing boats, and houses along the shore. Maintain a subtle, restrained handheld rise and fall so viewers feel they are walking along with her. Her gait, body weight, and the movement of fabric and hair obey realistic physics.
+The overall mood is warm, languid, and nostalgic summer. Golden sunlight, blue-green shadows, soft highlights, moderate film grain, realistic skin and clothing textures, with recognizable lived-in details preserved in the background. Avoid over-smoothed skin, exaggerated bokeh, stiff posed acting, slow motion, sudden cuts, face morphing, limb deformities, and background warping. Do not add subtitles, watermarks, or UI elements to the frame.</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/girl-herding-buffalo-in-rain"><img src="./assets/thumbs/girl-herding-buffalo-in-rain.jpg" alt="Girl Herding Buffalo in the Rain" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/girl-herding-buffalo-in-rain">Girl Herding Buffalo in the Rain</a></strong><br/>
@@ -1160,11 +1299,35 @@ Avoid face-shape drift, pupil-size jumps, diverging eye lines, and excessive bea
 Exclude a static background, looping tree shadows, bending trunks, the pine swapping sides, and the passerby suddenly turning to steal the shot. No slow-motion freeze, repeated playback, consecutive white flashes, orbiting shots, or frequent unmotivated zooming. Preserve natural shadows and brief overexposure. No subtitles, no letterboxing, no stickers, no timecode, no watermark, no bulging abdomen, no pregnancy, no protruding belly.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>
 
 👉 **[Topic Markdown Page →](./topics/cinematic-story-drama.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/cinematic-story-drama)**
+
+---
+
+## 🎬 Documentary & Landscapes (1)
+
+> AI prompts for aerial landscapes, city timelapses, natural wonders, and documentary-style cinematography with realistic lighting and atmospheric depth.
+
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/tibetan-old-town-stone-path-black-yak"><img src="./assets/thumbs/tibetan-old-town-stone-path-black-yak.jpg" alt="Tibetan Old Town Stone Path and Black Yak" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/tibetan-old-town-stone-path-black-yak">Tibetan Old Town Stone Path and Black Yak</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/leaf_sanren/status/2115780679669858611">x.com</a></sub><br/><sub>#Cinematic #Handheld</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/tibetan-old-town-stone-path-black-yak"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Tibetan old town ancient stone path and black yak: a stone-slab slope in a Tibetan Plateau ancient town built into the mountainside, flanked by weathered, time-worn Tibetan-style whitewashed single-story houses with dark wooden painted doors and windows; colorful wind-horse prayer flags hanging from the rooftops flutter gently in a light breeze. In the background, steep, towering snow-capped mountain peaks shrouded in overcast clouds. In the midground, a Tibetan villager wearing a traditional dark-brown chuba robe walks slowly away from the camera, deeper into the stone path, seen from behind; in the near foreground on the right, a sturdy, thick-coated black yak swishes its tail and wanders slowly. A slow handheld camera moves forward at a walking pace in a follow shot, with a natural breathing-like micro-shake. Authentic plateau overcast diffuse light, cool gray color grading, the air filled with real dust particles and diffuse reflection off the ancient stone slabs. 16:9 landscape, 10 seconds, single continuous take, strictly no gaudy highlights or AI plastic smoothness, hyper-realistic documentary texture.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top"></td>
+    <td width="33.3%" valign="top"></td>
+  </tr>
+</table>
+
+👉 **[Topic Markdown Page →](./topics/documentary-landscapes.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/documentary-landscapes)**
 
 ---
 

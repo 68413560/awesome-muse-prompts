@@ -8,7 +8,7 @@
 
 Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts.
 
-**2** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
+**3** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
 
 </div>
 
@@ -16,6 +16,20 @@ Film-grade AI prompts focused on dramatic storytelling, expressive character act
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll"><img src="../assets/thumbs/southern-old-fishing-harbor-summer-stroll.jpg" alt="Summer Stroll at an Old Southern Fishing Harbor" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll">Summer Stroll at an Old Southern Fishing Harbor</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>4:3</code> · <a href="https://x.com/RockTheWind/status/2115990283431395718">x.com</a></sub><br/><sub>#Cinematic #Coast #Sunset</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Generate a 10-second realistic cinematic video, 4:3 aspect ratio, real-time speed, natural continuous long take.
+The scene is a lived-in old fishing harbor in southern China on a summer evening. Low-angle golden sunset light illuminates a narrow concrete walkway. Beside it are mottled, faded blue-green walls and an old wooden door; potted plants fill the doorway, vines and small pink flowers grow along the wall, and wind chimes hang under the eaves. Peeling blue-green and orange-red metal railings line both sides of the walkway. On the right is an old corner shop stocked with drinks, snacks, plastic crates, and chairs; on the left, seawater, moored fishing boats, and densely packed colorful low-rise houses in the distance are visible. The environment is realistic and slightly cluttered, full of the lived-in atmosphere of a coastal town.
+A woman in her twenties, East Asian, with long black hair, wears a loose off-white cotton-linen shirt with the sleeves casually rolled up, light beige shorts, and flat sandals. She walks out naturally from a half-open old blue-green wooden door and strolls slowly forward along the seaside walkway, her arms swinging gently with each step. The sea breeze irregularly moves her long hair and shirt, with strands occasionally brushing across the side of her face. As she walks, she tilts her head slightly to look left toward the harbor, with a calm, relaxed expression.
+The camera begins with a medium shot outside the door, moves smoothly as she steps out, naturally transitioning from a front-side angle to a rear-side angle, then follows her from behind at near eye level, gradually revealing the sea, fishing boats, and houses along the shore. Maintain a subtle, restrained handheld rise and fall so viewers feel they are walking along with her. Her gait, body weight, and the movement of fabric and hair obey realistic physics.
+The overall mood is warm, languid, and nostalgic summer. Golden sunlight, blue-green shadows, soft highlights, moderate film grain, realistic skin and clothing textures, with recognizable lived-in details preserved in the background. Avoid over-smoothed skin, exaggerated bokeh, stiff posed acting, slow motion, sudden cuts, face morphing, limb deformities, and background warping. Do not add subtitles, watermarks, or UI elements to the frame.</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/girl-herding-buffalo-in-rain"><img src="../assets/thumbs/girl-herding-buffalo-in-rain.jpg" alt="Girl Herding Buffalo in the Rain" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/girl-herding-buffalo-in-rain">Girl Herding Buffalo in the Rain</a></strong><br/>
@@ -197,6 +211,5 @@ Avoid face-shape drift, pupil-size jumps, diverging eye lines, and excessive bea
 Exclude a static background, looping tree shadows, bending trunks, the pine swapping sides, and the passerby suddenly turning to steal the shot. No slow-motion freeze, repeated playback, consecutive white flashes, orbiting shots, or frequent unmotivated zooming. Preserve natural shadows and brief overexposure. No subtitles, no letterboxing, no stickers, no timecode, no watermark, no bulging abdomen, no pregnancy, no protruding belly.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>
