@@ -4,7 +4,7 @@
 
 **English · [简体中文](./README_ZH.md)**
 
-[![Try Online](https://img.shields.io/badge/Try%20Online-museaigen.com-7c3aed?style=for-the-badge)](https://www.museaigen.com) [![Prompts](https://img.shields.io/badge/Prompts-72-ec4899?style=for-the-badge)](https://www.museaigen.com/gallery) [![Videos](https://img.shields.io/badge/Videos-66-0ea5e9?style=for-the-badge)](https://www.museaigen.com/gallery) [![Images](https://img.shields.io/badge/Images-6-f59e0b?style=for-the-badge)](https://www.museaigen.com/gallery) [![Topics](https://img.shields.io/badge/Topics-7-3b82f6?style=for-the-badge)](https://www.museaigen.com/gallery) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
+[![Try Online](https://img.shields.io/badge/Try%20Online-museaigen.com-7c3aed?style=for-the-badge)](https://www.museaigen.com) [![Prompts](https://img.shields.io/badge/Prompts-77-ec4899?style=for-the-badge)](https://www.museaigen.com/gallery) [![Videos](https://img.shields.io/badge/Videos-71-0ea5e9?style=for-the-badge)](https://www.museaigen.com/gallery) [![Images](https://img.shields.io/badge/Images-6-f59e0b?style=for-the-badge)](https://www.museaigen.com/gallery) [![Topics](https://img.shields.io/badge/Topics-7-3b82f6?style=for-the-badge)](https://www.museaigen.com/gallery) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
 
 A curated, open-source collection of **Muse Video & Muse Image** AI prompts.<br/>Click any cover thumbnail to watch the full HD result on our website and launch the prompt in one click.
 
@@ -29,7 +29,7 @@ A curated, open-source collection of **Muse Video & Muse Image** AI prompts.<br/
       <a href="./topics/boyfriend-pov-video.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/boyfriend-pov-video">🌐 Watch Online →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video"><img src="assets/topics/selfie-vlog-video.jpg" alt="Selfie Vlog Videos" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video">Selfie Vlog Videos</a></strong> &nbsp;<code>19 prompts</code><br/>
+      <a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video"><img src="assets/topics/selfie-vlog-video.jpg" alt="Selfie Vlog Videos" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video">Selfie Vlog Videos</a></strong> &nbsp;<code>20 prompts</code><br/>
       <sub>Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting.</sub><br/><br/>
       <a href="./topics/selfie-vlog-video.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video">🌐 Watch Online →</a>
     </td>
@@ -41,7 +41,7 @@ A curated, open-source collection of **Muse Video & Muse Image** AI prompts.<br/
       <a href="./topics/fashion-closeup-video.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/fashion-closeup-video">🌐 Watch Online →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/topics/transitions-outfit-change"><img src="assets/topics/transitions-outfit-change.jpg" alt="Transitions &amp; Outfit Changes" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/transitions-outfit-change">Transitions &amp; Outfit Changes</a></strong> &nbsp;<code>1 prompts</code><br/>
+      <a href="https://www.museaigen.com/gallery/topics/transitions-outfit-change"><img src="assets/topics/transitions-outfit-change.jpg" alt="Transitions &amp; Outfit Changes" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/transitions-outfit-change">Transitions &amp; Outfit Changes</a></strong> &nbsp;<code>3 prompts</code><br/>
       <sub>Creative AI prompts for seamless one-take transitions, instant outfit changes, and portal-style scene morphs built for high-retention short videos.</sub><br/><br/>
       <a href="./topics/transitions-outfit-change.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/transitions-outfit-change">🌐 Watch Online →</a>
     </td>
@@ -53,7 +53,7 @@ A curated, open-source collection of **Muse Video & Muse Image** AI prompts.<br/
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/topics/documentary-landscapes"><img src="assets/topics/documentary-landscapes.jpg" alt="Documentary &amp; Landscapes" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/documentary-landscapes">Documentary &amp; Landscapes</a></strong> &nbsp;<code>1 prompts</code><br/>
+      <a href="https://www.museaigen.com/gallery/topics/documentary-landscapes"><img src="assets/topics/documentary-landscapes.jpg" alt="Documentary &amp; Landscapes" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/documentary-landscapes">Documentary &amp; Landscapes</a></strong> &nbsp;<code>3 prompts</code><br/>
       <sub>AI prompts for aerial landscapes, city timelapses, natural wonders, and documentary-style cinematography with realistic lighting and atmospheric depth.</sub><br/><br/>
       <a href="./topics/documentary-landscapes.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/documentary-landscapes">🌐 Watch Online →</a>
     </td>
@@ -417,12 +417,104 @@ Verify F000 rear view and tilted framing, F028 turn-around position, F034–F040
 
 ---
 
-## 🎬 Selfie Vlog Videos (19)
+## 🎬 Selfie Vlog Videos (20)
 
 > Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting.
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/night-street-selfie-handheld-move"><img src="./assets/thumbs/night-street-selfie-handheld-move.jpg" alt="Night Street Selfie Handheld Move" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/night-street-selfie-handheld-move">Night Street Selfie Handheld Move</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/Allin1828/status/2131948975980687410">x.com</a></sub><br/><sub>#Selfie Vlog #Handheld #Fashion</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/night-street-selfie-handheld-move"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Generate a 10.00 s real-person phone selfie video, 9:16 vertical, 30 fps, native 540x960, one continuous shot. Night street between lit signs and shops. An adult young woman holds the phone with one hand and rests the other on the front waistband of her black-and-white tweed set dress. Dark brown near-black bob, chin-length ends, thin long bangs at eye corners; main back layer falls below chest. Black-and-white tweed suit dress with short tweed cap sleeves, hem above knee, all tweed; keep black-white tweed, double stitching, waistband, metal buckle. Motion is driven by the phone arm. She stands at the street edge, turns slightly; camera comes close, then moves away with the arm; signs, pale walls, lightboxes, dark street sweep behind.
+
+Timeline. 0.00-0.34 opening in motion: first frame gives only a brief glance. Subject left, brows, nose, half of red lips near left edge, part of face cropped. Near tweed shoulder and chest fill lower middle; behind is bright near-white sign light; colored signs slant across top; street signs only a soft color patch. Short hair parts from forehead, one strand down cheek, more behind neck. First frame already has hand-turn blur. Within 2-3 frames face exits left, tweed top sweeps center. Sign shadows tilt with phone rotation; near tweed shoulder moves faster than distant black lines.
+
+0.34-0.81 shoulder-chest whip to arm: distance suddenly close. Crew neck and shoulder line cross edge first; then bare upper arm sweeps diagonally, hem flashes, body turns. Tweed cotton briefly fills a corner with area and curved edge; camera feels just past clothing. Backlit arm side has light brown, thin bright rim toward street. Background lights, whites, sign colors pull into diagonal bands. By end black-white first comes close in large area, viewpoint low near waist and hips. Downward whip accelerates continuously; shoulder, then arm, then skirt pass lens in same direction.
+
+0.81-1.42 skirt enters closest: black-white skirt presses in from top and side, area exceeds skin. Keep washed varied small-block tweed; near hem curve visible, far weave blurs with shake. Near arm crosses lower half; hand and skirt rapidly close. Background only narrow warm sign color and light leak past elbow or hem. Subject stays; phone aim changes from upper body to front skirt side. Allow a brief hard-to-read moment: first feel sudden closeness, then recognize from folds and back of hand.
+
+1.42-2.06 action lands on hand and fabric: large tweed skirt in upper half, forearm gentle arc lower half. Phone lowers around; double topstitch at hem tilts; back of hand enters from frame edge, near waistband side clearer than far. Palm faces fabric, little-finger side relaxed, fingers point toward front pocket. As palm nears skirt, skirt and hand briefly near same speed; knuckle lines visible in motion. Leave this time lag so hand is seen resting. Phone still moves; soft edge smear remains.
+
+2.06-2.74 fingers spread, folds show between fingers: very close detail. Palm heel presses above fabric; fingers naturally parted, lay diagonally near front skirt and waistband; fingertips translucent pale nude pink, slightly beyond pads, tiny highlights under light. Bent knuckles; shallow contact shadow on skirt. One finger hides a short weave line; next finger shows same line continuing below. Tweed top and bob mostly out of frame; composition centered on hand, tweed skirt, small waist side. Washed areas do not move with fingers; fingers do not sink into seams.
+
+2.74-3.48 pull out from fabric, waist enters: distance slowly grows; hand shrinks from full-frame detail to waistband edge. Fingertips retract slightly along fabric; palm heel still at same hip, naturally supporting slightly loose waistband. Skirt retreats to one side; flat abdomen and waistline become clear; tweed top hem appears at other end. Body lies diagonal across frame; light forms soft bright plane along waist; flat light variation at abdomen center. As phone leaves close hand angle, first the waistband and hem become complete, then the torso above; reveal order must be clear.
+
+3.48-4.24 from near waist see street direction: frame settles into readable angle. Upper body end left, tweed skirt end right, waistline between, belt line near vertical on right. Gravity remains real street vertical; phone roll changes. Hand rests lightly on waistband, knuckles bent, back of hand slightly outside buckle. Behind first a small clear glass patch, then dark sign, then street lights blurred by speed. Warm lights and dark storefronts enter from other side. Keep subject steadier than background; viewer should first recognize the same waist, then notice street sliding elsewhere.
+
+4.24-4.97 hold readable horizontal waist beat: keep vertical output; torso nearly runs horizontally across frame. Tweed top hem cuts upper body left, black-white waistband points right, flat abdomen between. Waist buckle is a small cool metal point; belt and front fold still readable. Hand occupies small area beside waistband. Background shifts from signs to street; soft street lights appear at edges; rear light panel has warm yellow. Camera arc slows slightly; abdomen stays flat with breathing while background still slides. Hold this clear position so the two fast whips have spacing.
+
+4.97-5.71 waist front to side waist: phone continues around; subject turns shoulders and hips slightly. Front waist width narrows in frame; waistline shifts toward contour; side waistband tweed more visible. Tweed top and skirt still belong to same body; soft shadow below top hem on skin; side waistband lifts slightly. Resting hand moves behind contour with the view. White lights, light strips, dark street, light panels briefly layer; distant dark rectangular shop outline may appear. They slide behind her; waist stays center frame.
+
+5.71-6.57 side waist brings back tweed shoulder: waist contour is most side-on here; lift starts from same side. First a small tweed hem, then side seam and rounded cap sleeve enlarge; skirt recedes to other edge. Phone rolls; a warm-lit straight edge slants through background; light panel beside street brighter. Straight edge appears in upper frame, leaving a light gap between it and body edge. Near arm reaches toward lens, foreshortened upper arm slightly wide, grazes frame. Back bob layer appears along neck; ends lag shoulder turn; front tweed brightness still readable.
+
+6.57-7.43 find face again from low angle: same phone arc lifts; near upper arm foreground, then shoulder, neck side, jaw return. Around 7 s only part of face at edge; features enter, low angle, body side-on, gaze shifts from front toward phone. Quiet expression, lips naturally parted, fine hair moving at cheek. Pale vertical light edge gradually becomes vertical; background and face reorient briefly. Dark bob lies at nape, one strand hangs behind ear; cuff has real folded thickness. First face return must search for lens: contour first, brief eye contact after.
+
+7.43-8.23 wrist passes vertical: subject and phone still in same rotation. Just-corrected face tips toward frame right; tweed shoulder and extended arm push from lower left; cheek comes closer from mid-close. Bob roots follow scalp; chin-length ends lag at nape; face strand pulled toward mouth then slips past. Lips stay soft red; natural small highlight on nose bridge. Background light lines and street edge flip; lights quickly separate behind. Opposite side-tilt must be strong enough to feel phone arcing beside body; a little speed remains after face returns.
+
+8.23-9.04 shoulder and face cross, distance keeps shortening: allow near side-tilt composition. Tweed sleeve and shoulder occupy one side; eyes, nose tip, lips approach other; edge may crop part of forehead. She turns with phone; angle between gaze and lens narrows; street-side cheek brighter than before; streetlights and dark shops sweep quickly behind. Keep real selfie near-far perspective: nose slightly forward, ear partly hidden by bob. Lips only move with breath. Use wrist recovery inertia into next segment; start return in close-up.
+
+9.04-9.66 pull back to vertical, strands cross gaze: camera rights quickly from side tilt; face grows larger; features sweep right half to center. Sign flashes bright area behind; black sign shadow sweeps edge; phone exposure cannot fully tame street highlights. Roots follow head turn; thin bangs slide diagonally; one strand crosses eye; faint hair shadow on nose side. Mild edge smear between cheek and background; brows and eyes become readable near stop. Collar and near tweed shoulder flash at bottom edge as visual reminder of the tweed top.
+
+9.66-10.00 final six frames: small displacement remains; face returns to near upright close-up, head slightly tilted. Eyes look toward lens through loose strands; near cheek lit by street; soft red lips parted; ends and shoulder bob mostly below bottom edge. Tweed top only collar and one shoulder corner remain; background is pale area and darker street contour. Final frame may keep slight soft focus while eyes and lip shape stay readable. End at 10.00 on this glance; no extra freeze, posed hold, or fade-out.
+
+Character, clothing, action. Identity in small cues: slightly oval face, soft cheek lines, natural chin; brows near hair color; upper eyelids slightly shadowed by hair and lashes; whites natural pale gray-white in side light; realistic subtle shading beside nose; lips warm red, center lit, corners deeper; mouth level, brows relaxed. First face slightly soft; final close still same person by eye corners, nose tip, cupid bow. Micro-expression when gaze catches phone: head turns first, eyes follow, mouth stays quiet.
+
+Hair: unstyled dark-brown bob, natural part, short broken strands at temples, main back length below chest. In street shadow nearly black; when turning toward street, lit hair surface faint brown. Part runs back along scalp; ear-front layer curves along jaw; back layer crosses shoulder toward nape. When close, ends may leave frame, but short continuous strands remain visible at neck. Slight thickness asymmetry: one side slips behind neck with turn, one falls at collar. Loose tips with small length variation let light through.
+
+Hair gravity follows street vertical. When phone rolls to horizontal waist, ends still fall down; when low side face returns, back short hair enters naturally hanging. When shoulders just turn, strands near fabric move first; outer strands lag, make a shallow arc, then fall. Bangs split into small strands around brows and nose; eyes remain visible through gaps. At end, two or three fine hairs move slightly more than main bundle. No obvious wind; motion comes from turning and lowering head; do not flip short hair upward.
+
+Black-white tweed set, normal silhouette. Crew neck above collarbone, narrow self-color ribbed collar; cap sleeves just cover shoulder tip; arms visible below cuffs. Hem near lower ribs; fabric thick; even white at body. Treat chest as clean cotton panel; no silver ornament, graphics, text, contrast piping. Cuffs lift one side when bent, cling on other; small folds at underarm and side waist. Folds close when shoulder lifts, open when relaxed. Visible stitching same color as fabric; weave visible only at closest distance.
+
+Tweed has weight at all angles. Street-side shoulder brightest; chest large area soft white; side away from street slightly darker but still white. Inner hem fold has narrow soft gray shadow; clear small step where fabric meets waist skin. Background has broad street light panels, wider, softer, farther; foreground garment flatter, edges follow body. Even if they overlap in one frame, separate by edge, speed, focus. During opening sweep, keep at least a visible shoulder line between top and sign light.
+
+Skirt: worn cotton twill feel, soft mid-blue cast in worn areas. Front near hem gray-white; folded edges deep black; weave line no exaggerated contrast. Close-up first irregular faded patches, then two roughly parallel stitch lines turning along hem and ending at fastening. Waistband thickness shown by bright top line and dark lower line; belt anchors slightly raised. Front has natural relaxed folds; metal buckle only tiny highlight at right angle. Fingers land along natural fabric edge; skirt stays worn state; weave turns with body.
+
+Hand performance is smallest, most specific action. Arm comes down body side, wrist slightly bent, fingers close then spread when touching skirt. Part of palm hidden in contact; mainly back of hand, knuckles, nails seen. Outer fingertips touch first; small gap between index and middle; thumb near waistband. Palm heel presses fabric slightly; farther areas keep curve. On pullout, fingers gather slightly into light rest on waistband; front-to-side move lets body edge occlude hand.
+
+Phone arm is separate action line. Near face, extended upper arm reaches from tweed cuff into foreground, wider near edge; lower arm and phone mostly off-camera. Lowering to skirt, phone elbow tucks, lens closest to body. Then elbow opens; camera pulls back and around waist side; on face return shoulder turns, arm still under same tweed sleeve. Only one hand adjusts waistband on camera; other hand off-camera operates phone.
+
+Space, light, phone imaging. Build a bright lived-in night street. One full wall of black-grid lights at subject side; street is defocused signs and bright night sky. Next to street, warm pale light panel with golden light and local parallel vertical ribs. Neon street goes deeper with road, colored signs, light poles, darker street ground, distant dark shop silhouettes. Show only parts swept by selfie lens. Near light lines cross frame faster; back street and farther light panels move slower. Keep relative positions of lights, light lines, street so different views within half-circle connect.
+
+Start with bright glass behind dark hair; head near left edge; sign light leaves visible bright area above head. As phone descends, street and side light colors sweep from top toward edges; hand and skirt fill view. Pull back to waist: signs reappear beside waistline, darker street enters, lights pass behind waist. Phone rises to face: light lines pass near shoulders, signs flash from another corner. Background elements enter and exit through edges. Sign intersections remain rigid crossed bars even in close shake.
+
+Lighting: mostly scattered street light; warm light panel reflects pale yellow onto backlit side. Hand on skirt: fingertips, back of hand, skirt near leg receive same directional light; small contact shadow. Pull back to waist: light transitions along natural waist curve; lit area shows skin, shadows warm gray. Side waist: brightest area narrows; street behind stays soft bright backdrop. Face return: brightness lifts from cheek and nose bridge to near under-eye. Hair strands cast very light shadow. Person and light share same neon street.
+
+White balance like ordinary phone auto mode. Lights clear on bright surfaces; light wall warm; depths slightly gray; skirt keeps blue cast in brightest worn areas. Skin shifts slightly between street and street side over several frames. Brightest areas: street and street-side lights; darkest: signs, eyelashes, inner hair bundles, distant shops. Place tweed top between these extremes; it is bright, but folded double white cloth at cuff still visible. Small highlight clipping at street is natural; when phone turns to street side, dark sign colors and soft highlights must separate again.
+
+Image quality like real phone recording while turning at street. Medium wide-angle; framing changes strongly with arm extension. Close to skirt, frame cannot fit full hand length; pulled back shows both waist sides; near face, nose tip, near cheek, extended arm get moderate perspective enlargement. Distant street lights soften but remain recognizable street scene. Brief defocus during fast motion allowed; mild compressed softness at edges. In slower areas, tweed lines and nail contours sharpen first; rear shops keep recognizable shapes. Allocate clarity to object currently in front of lens.
+
+Each blur follows wrist direction. Downward whip: clothing edges and skin edges smear along same diagonal. Horizontal sweep across street: sign and street edges trail different lengths by distance. At clearest waist, trails shorten; two waistband stitch lines separate again within a few frames. Face return speeds up then slows; bangs, brows, eyes move continuously from blur to readable. Center and corners do not blur equally; followed surface can stay relatively stable while edge scenery is displaced.
+
+Phone path and connections. Simulate arm curve with distance changes. Segment 1: from high selfie position down to waistband, moving inward while descending, minimum distance at end. Segment 2: pull back from skirt, little height change, gaze moves along front waist to side waist, street depth returns. Segment 3: lift from waist side to face, wrist overrotates so face tips to other side, then eases back. All transitions happen in motion. Body motion much smaller than camera: slight shoulder turn, hips follow, head looks back; feet support action. Viewer feels person close, phone arcs beside her.
+
+Always compose roll by phone screen. Mid-section torso end points left, waistband end right; street signs and shop signs tilt with frame. Key direction change after face return: head entered from left, passes near vertical, tips toward screen right. Tweed shoulder stays other side; final near-face returns near upright. Vertical frame filled corner to corner; rotation comes from real camera orientation; each corner filled by newly entering scenery. Viewer can keep phone upright and still feel wrist turned.
+
+Body and background displace differently. Opening close: after shoulder sweeps out, distant green still visible briefly. Hand touches skirt: foreground back of hand, midground fabric, far layer only thin light line; small camera move changes composition clearly. Pull back: full waist, street around it; keep center briefly near abdomen, signs and street stream behind. Face return: near arm grows at edge first, then face enters, then eyes dominate. Foreground-background change must be more visible than artificial zoom.
+
+Visible occlusion relationships for each frame-edge graze. Opening: collar still present while near shoulder line already visible; collar exits, shoulder line leads to upper arm, carries viewpoint lower; near back of hand crosses hem, skirt remains between fingers, telling where earlier black-white came from. Pull back: same waistband changes from detail to full narrow strip; side turn: previously clear buckle hidden by body angle, side seam continues line. Lift: waistline exits, hem remains, hem leads to side body and shoulder, then face appears after shoulder. Continuous local occlusions connect one space; even blurry areas match action before and after.
+
+Use contour changes to show space. Front waist: both side contours readable against different backgrounds; one side brighter near street, other darker near street side. Move to side: near contour sharpens, far contour hides; waistline changes from thin front line to shallow edge mark, then disappears at profile. Waistband flatter front, overlapping front and back at side; hem arc shortens from long front segment to short side edge. Show viewpoint change in these shapes; keep natural body thickness; waist and same-side shoulder front-back relation always believable.
+
+Audio and action rhythm. Background sound from first frame. Use a classic fresh summer BGM track throughout, bright, catchy, moving, cool and touching. Align fresh peaks around 0.86, 1.75, 2.64, 3.53, 4.43, 5.32, 6.23, 7.10, 8.01, 8.90, 9.79 s. Opening downward whip crosses first melody; by finger-spread several beats have passed. After 2 s, clear phrase lands when full waist composition enters. After 2.5 s, subdivisions continue; side waist turn and later face return have forward rhythm. If post-scoring, use same reference segment from start to end; align head and tail.
+
+Subject reacts minimally to rhythm. Opening movement is faster than one full beat, as if phone already whipped before first strong beat. Mid pullback can span two or three beats, still one smooth arc; fingers relax naturally. Later rhythm feels denser; visual response is faster background sweep during side tilt and two small hair swings. Last accent near end as gaze meets phone; keep remaining frames before stopping. Mouth keeps natural micro-motion. Sync sound and subject through action timing; no added speech, lip-sync, or transition SFX.
+
+Small changes between key frames. Distinguish opening and ending face composition. Opening face is not geometric center; viewer catches left-edge lip color and hair before signs and downward tweed sweep take attention. Ending face is closer, dominant; signs become an edge direction line. Even with loose strands, eyes and lips should be clearer than background. Same skin base, hair part in corresponding place; eyes miss lens in first pass, meet lens in last. Let this glance complete section; expression stays casual, not exaggerated.
+
+Arrange white, blue, skin color handoff. After tweed shoulder first sweep, skin arm briefly becomes largest warm shape, then covered by fine-textured skirt. Back of hand presses over black-white, splitting same blue tweed into small patches between fingers. Pullout: black-white shrinks from full frame to clear waistband shape; tweed top re-enters from opposite end, viewer sees full outfit. In side rise frames, white appears near hair ends; dark hair contour becomes clear. Color handoff follows real body and fabric edges; keep moments where only one or two colors are readable.
+
+Treat off-screen body parts as continuing motion. Face exits: bangs fall back along initial turn direction; off-screen back hair slides across shoulder blade. When face re-enters, strand that covered half eye has shifted slightly; another side tilt lets fine hairs cross eye again. Hand from close skirt to midground follows same continuity: fingers once spread on hem now bend at waistband edge, hidden after side waist. Keep natural distance between last seen and next appearance; every re-entry has action motivation.
+
+End close-up: very narrow headroom, warm light panel still visible above forehead. Face slightly to one side; other side bob and shoulder form longer contour. Thin bangs split before near eye; eyelid shows through gaps; gaze glances aside then returns toward lens. Lips below nose diagonal, color clear, lip line fine. White collar follows turned shoulder toward bottom edge; other side fabric cropped. Street brightness recedes beside subject at last moment; face light softer than previous frames. Keep tiny lash-light shimmer. Keep natural hand-held shake of extended phone; final impression is a just-turned person glancing back.
+
+Negative prompt: avoid ultra-short hair, male short hair, wig hard edge, highlights, ponytail, twin braids, thick blunt bangs, hair fully covering both eyes, bulging abdomen, pregnant, protruding belly. Avoid black top, printed top, silver chest ornament, text on clothes, contrast-color straps, long sleeves, shirt, loose long hem, white skirt, black skirt, tight sport skirt, dress turning into shiny leather. Avoid extra hands, duplicated fingertips, drifting waist buckle, disappearing belt, broken wrist, fingers glued to fabric. Avoid bent signs, moving street, street scenery entering shop side, auto-leveled horizon, black corners from rotating texture, horizontal black bars, split screen, jump cuts, slow motion, fade-out ending. Avoid waxy skin smoothing, sharpened white edges, full-frame fog, subtitles, watermarks, UI icons.</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/warm-sun-heart-toast-beat-sync"><img src="./assets/thumbs/warm-sun-heart-toast-beat-sync.jpg" alt="Warm Sun Heart Toast Beat Sync" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/warm-sun-heart-toast-beat-sync">Warm Sun Heart Toast Beat Sync</a></strong><br/>
@@ -508,6 +600,8 @@ No face drift, facial feature reshaping, oily shiny skin, porcelain-white skin s
 Match the two segments with a hard cut at a similar frontal framing. No on-camera speaking, no subtitles, and no music throughout; only ambient location sound. Voiceover and background music are added in post.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/handheld-forest-selfie-waist-orbit"><img src="./assets/thumbs/handheld-forest-selfie-waist-orbit.jpg" alt="Handheld Forest Selfie Waist Orbit" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/handheld-forest-selfie-waist-orbit">Handheld Forest Selfie Waist Orbit</a></strong><br/>
@@ -631,8 +725,6 @@ At the final close-up, leave very little headroom above the crown; warm forest s
 Avoid short hair, chin-length ends, hard wig edges, highlights, ponytail, twin braids, thick blunt bangs, hair completely covering both eyes, sudden doubling of hair volume, hair ends growing into the arm. Avoid black top, printed dress, silver chest ornament, text on clothes, differently colored shoulder straps, long sleeves, shirt, loose long skirt, white pants, black pants, tight sports pants, floral fabric turning into shiny leather. Avoid extra hands, duplicated fingertips, drifting ties, disappearing waistband, wrist bending backward, fingers sticking to the fabric surface. Avoid bent tree trunks, tree shadows changing position, outside-forest scenery entering the forest interior, auto-leveling the horizon, black corners from rotating textures, horizontal letterboxing, split screen, jump cuts, slow motion, freeze-frame ending. Avoid waxy skin smoothing, protruding abdomen, pregnancy, belly bulge, subtitles, watermarks and UI icons.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/handheld-selfie-beige-trench-dress-waist-transition"><img src="./assets/thumbs/handheld-selfie-beige-trench-dress-waist-transition.jpg" alt="Handheld Selfie Beige Trench Dress Waist Transition" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/handheld-selfie-beige-trench-dress-waist-transition">Handheld Selfie Beige Trench Dress Waist Transition</a></strong><br/>
@@ -766,51 +858,10 @@ Avoid short hair, chin-length ends, hard wig edges, highlights, ponytail, twin b
         <pre>Subject: the female lead is the white-wall selfie girl character reference; lock facial features, hairstyle, outfit, and accessories for consistency. Scene: an indoor white-wall selfie setting with a fixed white wall; the reference image is only for the character's appearance and does not lock the first frame. Music: create an original female-vocal R&amp;B-pop track with a clear beat and flirtatious tension, around 100-108 BPM, low bass plus short electronic drum hits; camera pick-ups/set-downs and sudden face push-ins land on the beat. Layer clothing rustle, hair brushing, close-range breathing, soft laughter, and indoor room tone. Camera and editing logic (key): not a single smooth one-take. The character shoots a front-facing phone selfie and the camera is always handheld by her, but with a clear sense of camera interaction and switching-the phone can suddenly be lowered (the frame briefly drops to a medium close-up of chest/waist/abdomen/thighs, with a slight compositional jolt), then suddenly be raised again right up to her face; there can also be hard cuts or quick jump cuts between an extreme face close-up and a slightly farther medium close-up. Every time she raises the phone, the viewer should feel extremely close to her. No gimbal throughout; random handheld shake. No dialogue, no lip sync. Visual beats: 1) Opening medium close-up: from waist/abdomen to upper body; a white short-sleeve ribbed deep U-neck top lets the inner layer edge and natural neck/chest lines show faintly with her breathing; she shifts her weight left and right and swings her hands, and the phone may first be held low to capture her body movement. 2) Sudden raise to face: the front camera instantly fills the frame with eyes, nose tip, and lips; refined makeup (pink-coral lips, subtle eyeliner, stray hairs sticking to cheeks) fills the image; her expression shifts between shy and flirtatious-first lowering her eyes and pressing her lips together, then raising her eyes to lock onto the lens, tilting her head slightly, blinking lightly, with a faint almost-smile. 3) Lower again or pull back slightly: back to above the chest, brushing hair and turning her head; on the next beat she suddenly raises the phone to her face again to catch expression changes. One extremely close lower-face/lip close-up can be inserted. 4) Ending holds on a face-hugging close-up, with ambiguous eye contact and breathing rising and falling. Hard image-quality constraints: realistic phone front-camera video with a Douyin influencer beauty filter, not a clean, rigid high-definition master. The beauty filter softly brightens the skin tone, but there are still tiny random grain and a small amount of chroma noise in the midtones; when raising/lowering the phone and pushing into the face, clear motion smear and brief defocus appear; focus breathing, rolling shutter, exposure/white-balance pumping, denoise smearing, and platform compression blocks are all retained. Facial features are recognizable but not sharp everywhere. 720p; no text watermark, no noise-free look, no all-sharp look, no HDR, no studio retouching, no gimbal smoothing.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/warm-light-kneeling-selfie-video"><img src="./assets/thumbs/warm-light-kneeling-selfie-video.jpg" alt="Warm-Light Kneeling Selfie Video" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/gallery/warm-light-kneeling-selfie-video">Warm-Light Kneeling Selfie Video</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/Juntaohello/status/2131191480119390258">x.com</a></sub><br/><sub>#Selfie Vlog #Handheld #Close-Up</sub><br/>
-      <sub><a href="https://www.museaigen.com/gallery/warm-light-kneeling-selfie-video"><strong>▶ Watch HD & Try →</strong></a></sub>
-      <details>
-        <summary><sub>📋 View Prompt</sub></summary>
-        <pre>Reference image: Image 1 is [young woman]. Preserve the facial features, refined makeup (coral-pink lips, light eyeliner), flyaway strands and overall appearance from the reference. Same adult woman throughout — no face swapping at any point.
-
-Character appearance and makeup:
-Adult East Asian woman, soft oval face, horizontally elongated almond eyes with natural aegyo-sal, shallow narrow double eyelids, outer eye corners slightly downturned, naturally soft brows, straight narrow nose bridge, thin light coral-pink lips, rounded chin. Voluminous fluffy brown long hair, thick and layered, ends naturally curled, a few loose strands falling beside her cheeks. Light, refined makeup: thin base, faint blush, light eyeliner, light coral-pink lip color.
-
-Skin texture:
-Keep real skin texture: fine pores visible on the nose wings and cheeks; skin with natural sheen and small texture; highlights land on the nose bridge and cheekbones; shadows transition softly. No over-smoothing, no plastic skin, no influencer filter, no wax-figure look, no HDR sharpening.
-
-Outfit:
-Grey-brown fitted top, body-hugging cut, exposing the shoulder and neck lines; black short skirt. The outfit stays unchanged throughout — no deformation, no clipping.
-
-Initial position and spatial relationship: indoor wooden floor, light-colored walls, warm soft lighting. She kneels on the wooden floor — both knees on the ground, thighs kneeling, lower legs and feet tucked naturally behind her; the foot pose follows real human physics, with ankles, insteps and toes connecting naturally, no twisting, no backward bending. High-angle selfie perspective, shot handheld on a phone in a genuine front-camera selfie view; the frame starts as a medium close-up from the chest up, and the camera drifts slightly with her handheld motion. Warm overhead light from above and slightly in front lights her face — forehead, nose bridge and cheekbones catch the light; soft downward shadows fall beneath the nose and in the eye sockets; the top of her hair and the loose strands at her cheeks are traced with a warm rim light. Background: light wall and wooden floor, soft light-to-dark contrast, shadows on the face slightly warm. Ambient sound: subtle real-room room tone; keep her light breathing, hair friction and the faint sound of fingers brushing her hair in the foreground.
-
-Shot 1: Kneeling lean-in (1 camera setup · approx. 3s).
-- [Setup A · phone front-camera first-person POV + high-angle selfie]: She holds the kneeling pose and leans her upper body naturally toward the camera, one hand supporting her body and the other resting naturally; the frame slowly moves from a chest-up medium close-up toward her face, with slight motion smear and one brief defocus before it locks back on; warm light forms small highlights on the tip of her nose and her cheekbones; her expression starts with lowered eyes and pressed lips, lips gently closed, a faint smile, hair falling naturally with her body movement.
-
-Shot 2: Hand raised, fingers through hair (1 camera setup · approx. 4s).
-- [Setup A · tight face close-up + slight handheld sway]: Same continuous selfie setup; she slowly lifts one hand from its supporting position, moving naturally along her body, the arm rising until her hand reaches the top of her head; her fingers slide gently into her hair, spreading to push the loose strands at her cheek fully aside, hair lifting lightly with the motion, the crown of her head glowing warm under the light; her head tilts slightly to one side, her gaze following the lens — the eyeballs move first, the eyelids follow half a beat later, then one soft blink; a faint, almost-there smile forms at the corners of her mouth, her gaze shifting between soft and alluring; a small warm glint reflects in her pupils, focus breathes slightly, exposure pumps subtly as her face moves. Her weight shifts naturally as the arm rises; shoulders, waist and knees move in line with human biomechanics.
-
-Shot 3: Settling (1 camera setup · approx. 1.5s).
-- [Setup A · phone slightly steadier + handheld settling back]: She slowly adjusts the position of her arm, her body edging gently toward the camera, then settling naturally; her gaze stays engaged with the lens; tiny changes at the corners of her mouth; a few strands sway faintly with the motion; her chest rises and falls slightly with her breathing; the movement is clearly visible and must not be skipped, bringing brief motion smear and rolling-shutter jelly effect.
-
-Shot 4: Gentle smile to finish (1 camera setup · approx. 1.5s).
-- [Setup A · front-camera tight face close-up + final lean-in]: On the next beat she leans lightly toward the camera again, her lower face and lips coming slightly closer to the lens, then settling back into a tight face close-up; warm light leaves a small highlight on her cupid's bow; she looks into the lens, her expression resting at a gentle half-smile that never opens up: lips gently closed, mouth corners only slightly raised, no teeth, no big laugh, no squinting, no tongue out; at the end she tilts her head a little more, a subtle tilt, the smile restrained, and the shot comes to a natural stop on her tilted-head gaze into the lens, holding the final pose.
-
-Authentic phone front-camera video texture, not a clean, sterile HD master. Beauty processing softly brightens the skin tone, but midtones and shadows keep fine random grain and a little chroma noise; clear motion smear and brief defocus appear during the kneeling lean-in, the hand-to-hair raise and the hair sweep; focus breathing, rolling shutter, exposure and white-balance pumping, noise-reduction smearing and platform compression blocks are all preserved. Facial features are recognizable but not sharp everywhere. 720p, 9:16 vertical, 10 seconds, 24fps.
-
-Remove the original background audio and replace it with sweet pop light-music BGM: piano plus an upbeat rhythm, Bubble Pop style, fading in at the start and fading out over the last 1 second, volume 0.8, moderate level, never overpowering the mood of the image. Keep her light breathing and hair-friction sounds in the foreground. No vocals in this segment — only breathing and BGM; absolutely no speech, mumbling, unintelligible voices or gibberish syllables, no dialogue, no lip-sync.
-
-No text/UI/watermarks/logos/corner bugs/readable text/real UI; no human voice, no lips opening to talk, no meaningless syllables; no face swapping, no drifting facial proportions, no hairstyle change, no outfit change, no body-proportion change, no deformed fingers, no arm clipping, no twisted feet, no body teleporting, no skipped frames, no flicker, no plastic skin, no over-smoothing, no cartoonization, no sudden background change, no slow motion, no toothy grin, no tongue out.
-
-Keep only the sweet pop light-music BGM plus breathing and movement sounds; absolutely no generated human voice; no subtitles/text/watermarks/logos in frame; no readable text (meaning on-screen subtitle text, not vocal lines); no noise-free, uniformly sharp, HDR, studio-retouched or gimbal-smooth look. One continuous shot throughout, no sudden cuts; every action must connect through real body movement; fingers, wrists, elbows, shoulders and knees move according to human anatomy; hair has realistic physical swing and gravity; the camera stays steady — no sudden push-in, pull-out or rotation.</pre>
-      </details>
-    </td>
   </tr>
 </table>
 
-👉 **[View all 19 prompts in "Selfie Vlog Videos" (+13 more) →](./topics/selfie-vlog-video.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/selfie-vlog-video)**
+👉 **[View all 20 prompts in "Selfie Vlog Videos" (+14 more) →](./topics/selfie-vlog-video.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/selfie-vlog-video)**
 
 ---
 
@@ -1042,12 +1093,73 @@ Beauty-filter slim-face template, delicate pointed chin, short philtrum, small u
 
 ---
 
-## 🎬 Transitions & Outfit Changes (1)
+## 🎬 Transitions & Outfit Changes (3)
 
 > Creative AI prompts for seamless one-take transitions, instant outfit changes, and portal-style scene morphs built for high-retention short videos.
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/hair-flip-outfit-change-seaside-red-dress"><img src="./assets/thumbs/hair-flip-outfit-change-seaside-red-dress.jpg" alt="Hair-Flip Outfit Change: Seaside Red Dress" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/hair-flip-outfit-change-seaside-red-dress">Hair-Flip Outfit Change: Seaside Red Dress</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/7998l201/status/2105961956196917350">x.com</a></sub><br/><sub>#Cinematic #Film #Coast</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/hair-flip-outfit-change-seaside-red-dress"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Vertical 9:16, 10 sec, one-take outfit-change short.
+
+Subject: young adult East Asian woman, refined standard features, clear eyes and brows; neat loose bun, bare face, fair delicate skin.
+
+0–2.5s: cream-colored Instagram-style wall background. She kneels sideways, leaning forward, in pajamas, neat bun, no makeup, clean atmosphere.
+
+2.5–4s: she flips her head quickly; black long hair instantly falls loose, smooth and gentle. From neat to lazy stunning, mood peaks.
+
+4–6s: hair fully down, makeup shifts to refined bold makeup, striking gaze, full presence.
+
+6–7s: outfit complete—she changes into a red sequin halter gown with silver chains; scene cuts to seaside.
+
+7–10s (slow motion): seaside half-body portrait, thick long hair messy and flowing in sea breeze; soft focus, film photography, panning; pale low-saturation palette, dark reddish haze; strong perspective, light leaks, faded look, high-noise film grain; seagulls flying in distance. Lazy dreamy mood, highlighting beauty and messy-hair aesthetics, hazy aesthetics, premium feel, concept-art style.
+
+Overall: filtered look, slow-motion ending; same person before and after outfit change, facial features unchanged; no facial distortion, no body-proportion change, no deformed fingers, no subtitles or watermarks.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/red-lit-kitchen-makeover-transition"><img src="./assets/thumbs/red-lit-kitchen-makeover-transition.jpg" alt="Red-Lit Kitchen Makeover Transition" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/red-lit-kitchen-makeover-transition">Red-Lit Kitchen Makeover Transition</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/hellsing00fl/status/2117459617051713837">x.com</a></sub><br/><sub>#Portrait #Handheld #Fashion</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/red-lit-kitchen-makeover-transition"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Create a 10-second 9:16 vertical realistic phone-video makeover transition. Connect two scenes with one concealed hard cut at ~3.90s. No reference image needed.
+
+CORE: An adult woman in casual kitchen clothes approaches a glass sliding door and grips its vertical frame. Use the door frame's brief motion blur and her forward movement to hide a hard cut. After the cut, reveal the same woman in an elaborate evening outfit in the same kitchen at night under saturated red light. No gradual morph, dissolve, flash transition, or magic particles.
+
+IDENTITY: One adult East Asian woman, ~26, oval face, dark almond eyes, small straight nose, full lips. Preserve facial structure and body proportions across the change.
+
+FIXED KITCHEN: Compact modern kitchen with light-gray stone-patterned walls, dark-framed double window centered above a sink, curved metal faucet, pale countertops, dark-brown lower cabinets. A glass sliding door separates camera from kitchen; its narrow vertical metal frame crosses the foreground in the opening. Preserve room geometry across the cut. Daylight and styling intentionally switch to a nighttime red-lit look.
+
+SCENE 1 — 0.00–3.90s: DAYTIME DOMESTIC LOOK. Long straight dark-brown hair loose, small pale-yellow clip near one temple; minimal makeup. Cream floral long-sleeve pajama set with matching loose trousers, pale beige apron, light slippers. Holds a bright-red silicone spatula in right hand. Camera: handheld phone outside sliding glass door, initially nearly full-body. Bright window backlight, ordinary indoor exposure, slight shake and mild phone compression.
+0.00–0.80s: stands by counter, partly facing camera; small upward flick of red spatula, then lowers it to her side; keep it in hand.
+0.80–1.80s: turns, short step screen-right, notices camera outside glass door; turns head back to lens; expression shifts from distracted to mildly questioning.
+1.80–2.70s: approaches glass door, spatula low in right hand; framing changes naturally from full-body to waist-up. Leans slightly forward, briefly opens mouth in surprise, no speech.
+2.70–3.90s: free left hand rises and grips vertical door frame near face height; slides panel a short distance while glancing down. Metal frame passes close to lens with reflections and brief natural motion blur. End on small forward dip of head and upper body.
+
+CONCEALED HARD CUT AT ~3.90s: Match central screen position and downward head angle. Instantly replace casual styling and daylight with evening look and red-lit kitchen. Apron, pajamas, hair clip, spatula disappear after cut.
+
+SCENE 2 — 3.90–10.00s: RED-LIT EVENING REVEAL. Same woman now has very long straight chestnut-brown hair, airy center-parted face-framing bangs, lifted crown volume. Polished makeup: defined eyeliner, long lashes, rosy cheeks, soft contour, muted berry-pink lips. Fitted strapless mauve-brown patterned corset-style top with a decorative row of small metallic pendants along upper edge; dark bronze-brown draped skirt at waist. Long sparkling chandelier earrings and dark cord necklace with crescent metal pendant.
+LIGHT/TEXTURE: Window behind her dark. Strong red ambient light washes upper walls, ceiling, countertop edges. Soft neutral frontal phone light keeps face and outfit clear against red. Noticeable beauty-filter smoothing, luminous facial highlights, slightly soft hair detail, compressed dark areas. Dramatic social-media makeover with handheld phone realism.
+3.90–5.20s: start with head slightly lowered, matching previous motion; slowly raise chin, look directly into lens; arms relaxed at sides. Long hair settles over front of both shoulders as she sets a composed expression.
+5.20–6.70s: small shoulder sway, subtle weight shift foot to foot; restrained smile; dangling earrings move gently and settle.
+6.70–8.20s: slight head tilt, direct eye contact; loose face-framing strands move across cheek. Handheld camera drifts closer from waist-up toward upper-body portrait.
+8.20–10.00s: turns shoulders a few degrees into three-quarter pose, angles face back to lens; finish with confident small smile, natural breathing, slight residual hair movement. No additional cut, freeze-frame, or fade.
+
+AUDIO — NO MUSIC: No background music, soundtrack, beat, singing, or musical transition sting. Only quiet room ambience, soft slipper footsteps, faint clothing rustle, light glass-door sliding, subtle jewelry movement. No dialogue, exclamations, laughter, or lip-sync. No artificial transformation whoosh.
+
+CONTINUITY: Exactly one makeover cut. Keep identity and kitchen layout consistent. Door interaction needs believable hand contact and sliding. After cut, keep same evening outfit, necklace, earrings, hair, and red lighting to the end.
+
+NEGATIVE: No music, extra cuts, slow costume morphing, flashing transition, face replacement, extra hands, warped fingers, duplicated spatula, residual apron after reveal, changing kitchen geometry, floating jewelry, exaggerated dancing, plastic facial anatomy, subtitles, logos, or watermarks.</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/overpass-whip-pan-transition-street-style"><img src="./assets/thumbs/overpass-whip-pan-transition-street-style.jpg" alt="Whip-Pan Transition Street Style Under the Overpass" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/overpass-whip-pan-transition-street-style">Whip-Pan Transition Street Style Under the Overpass</a></strong><br/>
@@ -1089,8 +1201,6 @@ Parameters:
 Negative prompt: face swap, outfit change, character changes after the transition, delayed whip pan, deformed limbs, messy fingers, extra arms, distorted background buildings, flickering, hard cuts, low resolution, watermark, subtitles.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>
 
@@ -1306,12 +1416,39 @@ Exclude a static background, looping tree shadows, bending trunks, the pine swap
 
 ---
 
-## 🎬 Documentary & Landscapes (1)
+## 🎬 Documentary & Landscapes (3)
 
 > AI prompts for aerial landscapes, city timelapses, natural wonders, and documentary-style cinematography with realistic lighting and atmospheric depth.
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/african-elder-documentary-portrait"><img src="./assets/thumbs/african-elder-documentary-portrait.jpg" alt="African Elder Documentary Portrait Close-Up" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/african-elder-documentary-portrait">African Elder Documentary Portrait Close-Up</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/leaf_sanren/status/2116033102573347229/photo/2">x.com</a></sub><br/><sub>#Portrait #Cinematic #Film</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/african-elder-documentary-portrait"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>African humanities documentary photography: BBC/National Geographic-grade African documentary film. 85mm cinematic portrait prime lens, shallow depth of field. Close-up of a weathered elderly Ethiopian Black man's head; ultra-detailed skin texture, deep calm gaze, grizzled stubble, profound age wrinkles, with very subtle natural breathing and eye micro-movements. Background: slightly blurred traditional open-air African spice market and passersby under harsh sun. Side backlight outlines the facial contour, deep restrained shadows, low-saturation film grade, authentic film grain. 16:9 landscape, 10 seconds, locked-off camera with slight micro-shake, one continuous take; strictly no AI over-smoothing or plastic sheen, retain raw gritty documentary texture.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/late-autumn-ginkgo-avenue-cycling"><img src="./assets/thumbs/late-autumn-ginkgo-avenue-cycling.jpg" alt="Late-Autumn Ginkgo Avenue Ride" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/late-autumn-ginkgo-avenue-cycling">Late-Autumn Ginkgo Avenue Ride</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>4:3</code> · <a href="https://x.com/RockTheWind/status/2116498014072398283">x.com</a></sub><br/><sub>#Cinematic #Handheld #Sunset</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/late-autumn-ginkgo-avenue-cycling"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Generate a 10-second realistic cinematic video, 4:3 aspect ratio, normal speed, one natural continuous long take.
+Set on a ginkgo-lined avenue in the old town of a quiet Jiangnan city in China, late autumn, late afternoon near sunset. Low-angle golden sunlight passes through tall dense ginkgo trees on both sides, lighting the slightly worn gray asphalt road. The street is surrounded by golden ginkgo foliage; fallen leaves lie unevenly on the ground, some piled along the curb and gutters. Both sides have low old residential buildings, faded beige walls, old iron gates, small grocery shops and street cafes. Wooden chairs, green plants, plastic crates and a few parked bicycles sit outside shop doors. In the distance, residents stroll slowly and an elderly person pushes a cart. The environment is real and slightly cluttered, full of everyday life in a small autumn town, not a staged empty photo set.
+A woman in her twenties, East Asian, with natural long black hair, wears an oversized cream-white knit sweater, light brown trousers, white flat canvas shoes and a small brown canvas crossbody bag. She rides a vintage cream-white city bicycle with a slender metal frame, brown leather saddle and a small front wicker basket holding a simple bunch of pale purple daisies.
+She enters the ginkgo avenue naturally from the right near the curb, hands lightly on the handlebars, riding at a realistic steady pace. Her legs alternately pedal naturally, wheels turn normally, and her body makes slight balance shifts with the ride. Irregular autumn wind moves her long hair, sweater hem and crossbody strap. As she crosses a leaf-covered stretch, the front wheel gently kicks up a few golden ginkgo leaves, which flip briefly in the air and fall naturally back to the ground. She tilts her head slightly to look at the sunset-lit ginkgo trees on the left, calm and relaxed, then looks ahead again.
+The camera starts in a medium shot from the right side of the road, at near eye level, smoothly following her ride. It moves at a natural pace with the bicycle: first from front-side showing her face, hands and basket, then slowly to the side, then naturally to the rear-side, finally following her deeper into the ginkgo avenue. As the camera moves, golden canopies on both sides gradually open up; distant residential buildings, street shops and dappled sunlight enter the frame naturally. The whole shot keeps a slight restrained handheld float, as if a photographer is riding another bicycle alongside. One continuous shot throughout, no cuts, no sudden change of direction.
+Overall warm, bright, healing, slightly nostalgic late-autumn mood. Golden ginkgo leaves, cream-white knitwear, warm brown street details, soft natural highlights and realistic shadows. Moderate film grain, realistic skin, clothing, metal frame and fallen-leaf textures. Background keeps clearly recognizable details of residents' life. Leaves sway slightly in the wind; falling-leaf motion follows real gravity and wind direction; bicycle wheels, pedals, chain and leg motion obey real physics.
+Ambient sound: gentle autumn wind, realistic bicycle tires rolling over asphalt and fallen leaves, subtle chain rotation, and distant indistinct street-life sounds. No dialogue, no background music.
+Avoid over-smoothed skin, exaggerated blur, oversaturation, stiff posing, slow motion, sudden cuts, face morphing, limb deformation, bicycle wheel distortion, pedal-leg mismatch, handlebar position changes, background warping, large amounts of floating leaves, and the person or bicycle passing through objects. No subtitles, watermarks or UI elements.</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/tibetan-old-town-stone-path-black-yak"><img src="./assets/thumbs/tibetan-old-town-stone-path-black-yak.jpg" alt="Tibetan Old Town Stone Path and Black Yak" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/tibetan-old-town-stone-path-black-yak">Tibetan Old Town Stone Path and Black Yak</a></strong><br/>
@@ -1322,8 +1459,6 @@ Exclude a static background, looping tree shadows, bending trunks, the pine swap
         <pre>Tibetan old town ancient stone path and black yak: a stone-slab slope in a Tibetan Plateau ancient town built into the mountainside, flanked by weathered, time-worn Tibetan-style whitewashed single-story houses with dark wooden painted doors and windows; colorful wind-horse prayer flags hanging from the rooftops flutter gently in a light breeze. In the background, steep, towering snow-capped mountain peaks shrouded in overcast clouds. In the midground, a Tibetan villager wearing a traditional dark-brown chuba robe walks slowly away from the camera, deeper into the stone path, seen from behind; in the near foreground on the right, a sturdy, thick-coated black yak swishes its tail and wanders slowly. A slow handheld camera moves forward at a walking pace in a follow shot, with a natural breathing-like micro-shake. Authentic plateau overcast diffuse light, cool gray color grading, the air filled with real dust particles and diffuse reflection off the ancient stone slabs. 16:9 landscape, 10 seconds, single continuous take, strictly no gaudy highlights or AI plastic smoothness, hyper-realistic documentary texture.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>
 
