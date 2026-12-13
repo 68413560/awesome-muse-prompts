@@ -6,9 +6,9 @@
 
 [![Try Online](https://img.shields.io/badge/Try%20Online-museaigen.com-7c3aed?style=for-the-badge)](https://www.museaigen.com) [![Prompts](https://img.shields.io/badge/Prompts-62-ec4899?style=for-the-badge)](https://www.museaigen.com/gallery) [![Videos](https://img.shields.io/badge/Videos-56-0ea5e9?style=for-the-badge)](https://www.museaigen.com/gallery) [![Images](https://img.shields.io/badge/Images-6-f59e0b?style=for-the-badge)](https://www.museaigen.com/gallery) [![Topics](https://img.shields.io/badge/Topics-4-3b82f6?style=for-the-badge)](https://www.museaigen.com/gallery) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
 
-A curated, open-source collection of **Muse Video & Muse Image** prompts (plus MAGI-2, GPT Image 2.6, and Nano Banana Pro).<br/>Click any cover thumbnail to watch the full HD result on our website and launch the prompt in one click.
+A curated, open-source collection of **Muse Video & Muse Image** AI prompts.<br/>Click any cover thumbnail to watch the full HD result on our website and launch the prompt in one click.
 
-**[🌐 Live Prompt Gallery →](https://www.museaigen.com/gallery)** &nbsp;·&nbsp; **[⚡ Explore 8 Models →](https://www.museaigen.com/models)** &nbsp;·&nbsp; **[🚀 Try Online →](https://www.museaigen.com)**
+**[🌐 Live Prompt Gallery →](https://www.museaigen.com/gallery)** &nbsp;·&nbsp; **[⚡ Explore Muse Models →](https://www.museaigen.com/models)** &nbsp;·&nbsp; **[🚀 Try Online →](https://www.museaigen.com)**
 
 </div>
 

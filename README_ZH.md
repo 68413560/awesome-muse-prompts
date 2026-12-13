@@ -6,9 +6,9 @@
 
 [![Try Online](https://img.shields.io/badge/Try%20Online-museaigen.com-7c3aed?style=for-the-badge)](https://www.museaigen.com/zh) [![Prompts](https://img.shields.io/badge/Prompts-62-ec4899?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![Videos](https://img.shields.io/badge/Videos-56-0ea5e9?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![Images](https://img.shields.io/badge/Images-6-f59e0b?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![Topics](https://img.shields.io/badge/Topics-4-3b82f6?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
 
-精选 **Muse Video / Muse Image**（及 MAGI-2、GPT Image 2.6、Nano Banana Pro）高质量 AI 视频与图片提示词开源库。<br/>每张封面点击即可跳转官网观看高清原片并一键复刻同款提示词。
+精选 **Muse Video / Muse Image** 高质量 AI 视频与图片提示词开源库。<br/>每张封面点击即可跳转官网观看高清原片并一键复刻同款提示词。
 
-**[🌐 在线提示词库 →](https://www.museaigen.com/zh/gallery)** &nbsp;·&nbsp; **[⚡ 浏览 8 大模型 →](https://www.museaigen.com/zh/models)** &nbsp;·&nbsp; **[🚀 立即在线生成 →](https://www.museaigen.com/zh)**
+**[🌐 在线提示词库 →](https://www.museaigen.com/zh/gallery)** &nbsp;·&nbsp; **[⚡ 查看 Muse 模型 →](https://www.museaigen.com/zh/models)** &nbsp;·&nbsp; **[🚀 立即在线生成 →](https://www.museaigen.com/zh)**
 
 </div>
 
