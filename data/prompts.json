@@ -1,7 +1,7 @@
 {
   "siteUrl": "https://www.museaigen.com",
   "repoUrl": "https://github.com/museaigen/awesome-muse-prompts",
-  "generatedAt": "2026-12-14T08:40:00.462Z",
+  "generatedAt": "2026-12-14T09:12:05.692Z",
   "counts": {
     "topics": 9,
     "prompts": 90,
@@ -58,30 +58,6 @@
       "urlZh": "https://www.museaigen.com/zh/gallery/topics/fashion-closeup-video"
     },
     {
-      "slug": "ancient-chinese-aesthetics",
-      "titleEn": "Ancient Chinese & Oriental Aesthetics",
-      "titleZh": "古风与东方美学",
-      "descriptionEn": "Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement.",
-      "descriptionZh": "精选汉服、仙侠、武侠与历史国风 AI 提示词案例，涵盖衣袂飘动、水墨意境与东方光影运镜，一键复制生成唯美国风大片。",
-      "coverUrl": "https://img.museaigen.com/datasite/covers/8274e4df-cbd2-42af-bf8b-0f6df7d17744.webp",
-      "localCover": "assets/topics/ancient-chinese-aesthetics.jpg",
-      "count": 1,
-      "urlEn": "https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics",
-      "urlZh": "https://www.museaigen.com/zh/gallery/topics/ancient-chinese-aesthetics"
-    },
-    {
-      "slug": "dance-choreography",
-      "titleEn": "Dance & Choreography",
-      "titleZh": "舞蹈与动作表演",
-      "descriptionEn": "AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking.",
-      "descriptionZh": "整理 AI 舞蹈编排、舞台跟拍与武打动作类提示词，强调肢体连贯性、节奏卡点与稳定运镜，适合短视频创作。",
-      "coverUrl": "https://img.museaigen.com/datasite/covers/bd61c5dd-a332-4deb-ac6b-97457d5c01b5.webp",
-      "localCover": "assets/topics/dance-choreography.jpg",
-      "count": 2,
-      "urlEn": "https://www.museaigen.com/gallery/topics/dance-choreography",
-      "urlZh": "https://www.museaigen.com/zh/gallery/topics/dance-choreography"
-    },
-    {
       "slug": "transitions-outfit-change",
       "titleEn": "Transitions & Outfit Changes",
       "titleZh": "转场与变装特效",
@@ -106,6 +82,18 @@
       "urlZh": "https://www.museaigen.com/zh/gallery/topics/cinematic-story-drama"
     },
     {
+      "slug": "dance-choreography",
+      "titleEn": "Dance & Choreography",
+      "titleZh": "舞蹈与动作表演",
+      "descriptionEn": "AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking.",
+      "descriptionZh": "整理 AI 舞蹈编排、舞台跟拍与武打动作类提示词，强调肢体连贯性、节奏卡点与稳定运镜，适合短视频创作。",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/54453368-d7de-4362-9d62-d0df80243468.webp",
+      "localCover": "assets/topics/dance-choreography.jpg",
+      "count": 2,
+      "urlEn": "https://www.museaigen.com/gallery/topics/dance-choreography",
+      "urlZh": "https://www.museaigen.com/zh/gallery/topics/dance-choreography"
+    },
+    {
       "slug": "documentary-landscapes",
       "titleEn": "Documentary & Landscapes",
       "titleZh": "纪实与自然风光",
@@ -116,6 +104,18 @@
       "count": 3,
       "urlEn": "https://www.museaigen.com/gallery/topics/documentary-landscapes",
       "urlZh": "https://www.museaigen.com/zh/gallery/topics/documentary-landscapes"
+    },
+    {
+      "slug": "ancient-chinese-aesthetics",
+      "titleEn": "Ancient Chinese & Oriental Aesthetics",
+      "titleZh": "古风与东方美学",
+      "descriptionEn": "Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement.",
+      "descriptionZh": "精选汉服、仙侠、武侠与历史国风 AI 提示词案例，涵盖衣袂飘动、水墨意境与东方光影运镜，一键复制生成唯美国风大片。",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/8274e4df-cbd2-42af-bf8b-0f6df7d17744.webp",
+      "localCover": "assets/topics/ancient-chinese-aesthetics.jpg",
+      "count": 1,
+      "urlEn": "https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics",
+      "urlZh": "https://www.museaigen.com/zh/gallery/topics/ancient-chinese-aesthetics"
     }
   ],
   "prompts": [

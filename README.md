@@ -59,18 +59,6 @@ A curated, open-source collection of **Muse Video & Muse Image** AI prompts.<br/
       <a href="./topics/fashion-closeup-video.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/fashion-closeup-video">🌐 Watch Online →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics"><img src="assets/topics/ancient-chinese-aesthetics.jpg" alt="Ancient Chinese &amp; Oriental Aesthetics" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics">Ancient Chinese &amp; Oriental Aesthetics</a></strong> &nbsp;<code>1 prompts</code><br/>
-      <sub>Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement.</sub><br/><br/>
-      <a href="./topics/ancient-chinese-aesthetics.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics">🌐 Watch Online →</a>
-    </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/topics/dance-choreography"><img src="assets/topics/dance-choreography.jpg" alt="Dance &amp; Choreography" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/dance-choreography">Dance &amp; Choreography</a></strong> &nbsp;<code>2 prompts</code><br/>
-      <sub>AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking.</sub><br/><br/>
-      <a href="./topics/dance-choreography.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/dance-choreography">🌐 Watch Online →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/topics/transitions-outfit-change"><img src="assets/topics/transitions-outfit-change.jpg" alt="Transitions &amp; Outfit Changes" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/transitions-outfit-change">Transitions &amp; Outfit Changes</a></strong> &nbsp;<code>3 prompts</code><br/>
       <sub>Creative AI prompts for seamless one-take transitions, instant outfit changes, and portal-style scene morphs built for high-retention short videos.</sub><br/><br/>
       <a href="./topics/transitions-outfit-change.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/transitions-outfit-change">🌐 Watch Online →</a>
@@ -80,10 +68,22 @@ A curated, open-source collection of **Muse Video & Muse Image** AI prompts.<br/
       <sub>Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts.</sub><br/><br/>
       <a href="./topics/cinematic-story-drama.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/cinematic-story-drama">🌐 Watch Online →</a>
     </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/topics/dance-choreography"><img src="assets/topics/dance-choreography.jpg" alt="Dance &amp; Choreography" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/dance-choreography">Dance &amp; Choreography</a></strong> &nbsp;<code>2 prompts</code><br/>
+      <sub>AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking.</sub><br/><br/>
+      <a href="./topics/dance-choreography.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/dance-choreography">🌐 Watch Online →</a>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/topics/documentary-landscapes"><img src="assets/topics/documentary-landscapes.jpg" alt="Documentary &amp; Landscapes" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/documentary-landscapes">Documentary &amp; Landscapes</a></strong> &nbsp;<code>3 prompts</code><br/>
       <sub>AI prompts for aerial landscapes, city timelapses, natural wonders, and documentary-style cinematography with realistic lighting and atmospheric depth.</sub><br/><br/>
       <a href="./topics/documentary-landscapes.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/documentary-landscapes">🌐 Watch Online →</a>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics"><img src="assets/topics/ancient-chinese-aesthetics.jpg" alt="Ancient Chinese &amp; Oriental Aesthetics" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics">Ancient Chinese &amp; Oriental Aesthetics</a></strong> &nbsp;<code>1 prompts</code><br/>
+      <sub>Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement.</sub><br/><br/>
+      <a href="./topics/ancient-chinese-aesthetics.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics">🌐 Watch Online →</a>
     </td>
   </tr>
 </table>
@@ -960,149 +960,6 @@ Beauty-filter slim-face template, delicate pointed chin, short philtrum, small u
 
 ---
 
-## 🎬 Ancient Chinese & Oriental Aesthetics (1)
-
-> Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement.
-
-<table>
-  <tr>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman"><img src="./assets/thumbs/nine-tailed-white-fox-red-clad-swordswoman.jpg" alt="Nine-Tailed White Fox Bows to Red-Clad Swordswoman" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman">Nine-Tailed White Fox Bows to Red-Clad Swordswoman</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/Soutine_sayno/status/2132235849907519899">x.com</a></sub><br/><sub>#Cinematic #Oriental Aesthetics #Ancient Mythology</sub><br/>
-      <sub><a href="https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman"><strong>▶ Watch HD & Try →</strong></a></sub>
-      <details>
-        <summary><sub>📋 View Prompt</sub></summary>
-        <pre>Duration: 10s | Aspect ratio: 9:16 vertical | Resolution: 1080×1920 | Frame rate: 24fps | Count: 1 | Shots: 1 continuous one-take | Camera: Low-angle, mostly static wide shot behind the woman with only a very slight slow push-in | Style: Ancient Chinese mythology, realistic epic cinema | Motion: Medium-high, emphasizing the deity beast's physical displacement | Character consistency: High | Stability: High | Audio-video sync: On | BGM: On | SFX: On | Smart prompt rewrite: Off | Subtitles: Off | Narration: Off.
-
-Opening Frame: Vertical shot. Bottom-left: a steep cliff ledge jutting above a sea of clouds; a tiny red-clad swordswoman stands at the edge in pure back view (~8% of frame height, lower-left quarter). Left of the cliff: a gnarled ancient pine stretching toward the upper-left. Midground &amp; background: layered Chinese sandstone peak forests rising from vast flowing clouds, with a thin waterfall cascading down a distant mountain. High in the distant mist between two peaks, a pair of narrow amber-gold eyes and hints of silver-white fur emerge; the rest of the body is hidden behind clouds and mountains. Warm sunlight from upper-right; blue-gray mountain shadows, warm white clouds; her deep red robe is the sole strong color focal point.
-
-Ending Frame: A colossal nine-tailed white fox's face fills over the top two-thirds of the sky: sleek, sharp fox bone structure, narrow deep amber-gold eyes gazing down, a delicate matte dark-gold forehead mark, long nose bridge, dense silver-white fur, and a black nose tip hovering just above and ahead of the woman without touching. She remains tiny on the bottom-left cliff edge, ancient pine on the left, her red cloak lifted high to the left by the wind.
-
-Core Rules:
-1. Only one fox face and one pair of eyes throughout. The faint eyes in the opening mist are the fox's own eyes, continuously scaling up and moving forward as the face emerges—no second pair of eyes, no double-face dissolve, no ghosting, duplication, or misalignment. Only one matte dark-gold forehead mark—no glowing or bright golden flames.
-2. No cuts, jump cuts, sudden shot-size changes, or scene switches. Camera-to-woman distance stays nearly constant; she stays tiny (7%–10% frame height) on the bottom-left cliff. Cliff and left pine must remain in frame from start to finish. Scale change comes solely from the fox approaching, never from zooming in on the woman. Ending composition matches the ending frame above.
-3. Her cloak and hair move continuously in the wind: long red cloak lifted high to the left, billowing and rippling; high black ponytail and red hair ribbon streaming; hem and sleeves fluttering. Wind intensifies as the fox nears, peaking at 7–9s. Her feet stay planted on the cliff edge—posture upright, no stepping back, turning, or walking.
-
-Synopsis: Atop a sheer cliff, a heroic red-clad swordswoman faces a vast sea of clouds and towering peaks alone. Between two distant peaks hides a mountain-sized ancient nine-tailed white fox. It slowly emerges from the mist, stepping a massive forepaw into the clouds, crossing the peaks, and lowering its colossal head toward her. As it approaches, its true scale fills the sky. She never retreats, cloak and hair whipping in the mountain wind. Emphasize extreme scale contrast, megalophobic visual pressure, and the sacred awe of an ancient deity descending.
-
-Visual Style: Ancient Chinese mythology, authentic cinema photography, film-grade creature VFX. Deep Chinese sandstone peak forest (Zhangjiajie-inspired), gnarled pine, sheer cliff, vertical waterfall, vast cloud sea. Natural warm sunlight from upper-right; rich tonal layers of blue-gray rock shadows, silver-white fur, and warm white clouds. Realistic atmospheric perspective, volumetric clouds, fine rock textures, real animal fur, physically accurate light and shadow. Deep red attire as the sole strong color accent. Avoid oversaturation, oversharpening, plastic textures, or cheap game VFX.
-
-Timeline:
-0–1s | Deity Hidden in Clouds: Start strictly from the opening frame. Steep flanking peaks dominate; thick clouds drift through valleys. Deep in distant mist, only a pair of narrow amber-gold eyes and faint silver-white fur appear—the fox's only eyes, already open and gazing at the woman. Back to camera, her ponytail, ribbon, and cloak whip left in the wind. Foreground pine sways slightly; distant waterfall falls naturally.
-1–4s | Colossal Beast Treads Clouds: The hidden nine-tailed white fox moves forward. The same face and eyes emerge and enlarge continuously—no second face. A massive white forepaw lifts slowly from the clouds, strides forward, and lands heavily in the valley cloud sea. Scapula, joints, chest, and weight shift realistically with immense mass, inertia, and muscle motion. Impact parts the clouds naturally to both sides. Nose bridge, ears, forehead, and thick chest mane gradually appear, body still partially obscured by peaks. Her cloak and ribbon keep whipping left.
-4–7s | Lord of Ten Thousand Peaks: Finishing the heavy step, the fox leans forward, massive shoulders rising over distant peaks. Neck extends, head lowers slowly, face drawing closer. Thick chest fur sways with natural lag; huge fox tails loom faintly in distant clouds (no need to show fully). The fox blocks more sky and peaks. Mountains, cliff, pine, and woman stay fixed; occlusion changes via the beast's real movement. Its bulk blocks sunlight, casting a broad soft shadow across the valley—like a living mountain walking forward. Wind strengthens; her cloak billows harder.
-7–9s | Blotting Out the Sky: The fox lowers its colossal head further. Eyes, nose bridge, whiskers, and facial fur sharpen as the huge face fills the sky; ears, body, and tails extend naturally out of frame. Amber eyes gaze down steadily. Airflow peaks—her red cloak lifts high and streams wide to the left, ponytail and ribbon flying. She stays tiny and planted on the cliff, never retreating; cliff and pine remain in frame.
-9–10s | The Deity Bows: Arrive naturally at the ending frame. The massive fox face fills the sky, dark nose tip hovering above and ahead of the woman with clear air space, no contact. Movement stops. Amber eyes gaze quietly. Subtle whisker twitch, fur sway, and red cloak flutter remain. Ends on the awe-inspiring silent stare between colossal white fox and tiny red-clad woman, cliff at bottom-left, pine on left.
-
-Creature Consistency: Strictly consistent fox face: sleek sharp bone structure, narrow deep golden eyes, delicate matte dark-gold forehead mark, long nose bridge, dense silver-white fur. Real iris texture, sharp pupils, natural eye reflections. Fur has undercoat, guard hairs, natural clumps, and deep internal shadows. Eyes open throughout; majestic, ancient, calm expression. Clean eyelids, lashes, nose tip, and facial fur. Nine huge tails trail naturally behind, partly hidden by mountains and clouds.
-
-Character Consistency: Ancient Chinese red-clad swordswoman, tall and heroic. High black ponytail, red hair ribbon, deep red cinched robe, black waist sash, long red cloak. Pure back view throughout, never showing her face. Upright posture, squared shoulders, feet planted on the cliff edge. No turning, walking, retreating, or kneeling. Stays tiny as a scale reference. Cloak, ponytail, ribbon, and hem whipping in the wind are her only motions.
-
-Camera: Single continuous take, no cuts. Camera stays in a slightly low-angle wide shot directly behind the woman, nearly static with only a very slight push-in; her size stays nearly constant. Scale shift comes from the beast stepping, advancing, and bowing. Keep foreground cliff, pine, and woman stable. Strictly depict the physical process of passing clouds, crossing peaks, occluding the background, and leaning down.
-
-Audio &amp; Music: Original 10s epic ancient Chinese mythological film score—grand, awe-inspiring, solemn, sacred. Instruments: large symphony orchestra, deep brass, French horns, heavy strings, ancient Chinese ritual drums, colossal ancient bronze bell, large wordless mixed choir, ethereal sacred soprano. Wide spatial reverb, deep sub-bass, rich orchestral layers.
-0–1s: Deep subterranean rumble, ancient wordless male choir, and low strings enter; a massive bronze bell echoes across the peaks.
-1–4s: On paw impact, ritual drums, sub-bass hits, and deep brass erupt; large wordless choir enters.
-4–7s: French horns play a solemn grand main theme; heavy strings swell; mixed choir rises.
-7–9s: Full orchestral climax with powerful brass, soaring strings, sacred choir, and ethereal soprano.
-9–10s: Beast halts; percussion drops out; orchestra and choir hold a grand sustained chord as a deep bronze bell lingers.
-Ambient SFX: mountain wind, pine branches, waterfall, flapping cloak, heavy footsteps, natural breathing. Clear, full BGM supported by ambient SFX. No dialogue, narration, lyrics, modern pop, EDM, or monster roars. Keep epic wordless choir.
-
-Negative Prompt: No four eyes, duplicate eyes, double-face dissolve, eye afterimages, extra heads/limbs, face morphing, body distortion, melting fur. No cuts, jump cuts, sudden shot-size changes, scene switches, fast zoom-in, woman growing into foreground, cliff vanishing, pine leaving frame. No glowing forehead mark, bright golden flame mark, glowing eyes, magic particles, lightning, explosions, excessive glow. No snowflakes, snow, ice crystals, lash particles, tears, snow on nose, nostril mist, steam jets. No pet fox, Samoyed, white wolf, cartoon animals. No tails suddenly growing, splitting, merging, or thrashing. No showing face, turning, walking, retreating, kneeling, outfit changes, static cloak. No deforming peaks or melting rocks. No static image scaling, cross-fades, teleportation, or popping in. No camera shake, flicker, subtitles, text, logos, or watermarks.
-
-Pacing: 1s: viewers sense a presence deep in the peaks. 3s: a massive forepaw breaks the cloud sea. 6s: the beast's impossible scale sinks in. 9s: the deity's face fills the entire sky—while the tiny red-clad woman, cloak and hair whipping in the wind, never takes a step back.</pre>
-      </details>
-    </td>
-    <td width="33.3%" valign="top"></td>
-    <td width="33.3%" valign="top"></td>
-  </tr>
-</table>
-
-👉 **[Topic Markdown Page →](./topics/ancient-chinese-aesthetics.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics)**
-
----
-
-## 🎬 Dance & Choreography (2)
-
-> AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking.
-
-<table>
-  <tr>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/blonde-updo-sequin-dress-kpop-dance"><img src="./assets/thumbs/blonde-updo-sequin-dress-kpop-dance.jpg" alt="Blonde Updo Sequin Dress K-Pop High-Energy Dance" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/gallery/blonde-updo-sequin-dress-kpop-dance">Blonde Updo Sequin Dress K-Pop High-Energy Dance</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/fffli0208/status/2132001320924303666">x.com</a></sub><br/><sub>#Portrait #Dance #Action</sub><br/>
-      <sub><a href="https://www.museaigen.com/gallery/blonde-updo-sequin-dress-kpop-dance"><strong>▶ Watch HD & Try →</strong></a></sub>
-      <details>
-        <summary><sub>📋 View Prompt</sub></summary>
-        <pre>9:16 vertical, 10s, 24FPS, 138 BPM. Static eye-level smartphone camera, maintaining the first frame's half-body framing with one-fifth headroom, continuous single take.
-
-Strictly lock the subject, facial features, light blonde updo, black sequin slip dress, figure, and background from the first frame.
-
-0–1.5s: Right hand pushes forward palm-out, holding its position in space as the upper body snaps left, creating a sharp isolation hit; eyes locked on camera.
-
-1.5–3s: Right hand drops, left forearm crosses in front of the body, chest and shoulders twist sharply right, then smoothly return to center.
-
-3–5s: Shoulders roll in opposite circular motions, arms relaxed at sides, head turns lightly with the shoulder line, revealing a charming faint smile.
-
-5–6.5s: Right arm bends horizontally, elbow snaps up while the wrist stays level, then extends diagonally upward.
-
-6.5–8s: Upper body bends fluidly left, left arm elongates to the side, right arm pulls in naturally, snapping upright using core strength.
-
-8–10s: Left shoulder drops, left forearm flicks outward, right fingers gather for a quick diagonal-front tap, flowing into a chest-shoulder twist, dancing continuously to the final frame.
-
-138 BPM throughout; sexy, cool, and energetic, alternating crisp hits with fluid extensions. Dynamic movements, each sequence performed once without looping previous moves.
-
-Feet planted, pelvis stable, upper-body choreography only. Maintain natural blinking, gaze shifts, realistic skin texture, natural sequin reflections with movement, and stable straps and neckline.
-
-No repetitive waving, repeated shrugs, looping arm circles, looping body waves, footwork, slow motion, robotic stiffness, wardrobe malfunctions, face morphing, outfit changes, or camera movement.
-
-No music, sound effects, dialogue, lip-syncing, subtitles, or watermarks.</pre>
-      </details>
-    </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/vietnamese-drum-beat-upper-body-dance"><img src="./assets/thumbs/vietnamese-drum-beat-upper-body-dance.jpg" alt="Vietnamese Drum Beat Upper-Body Dance" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/gallery/vietnamese-drum-beat-upper-body-dance">Vietnamese Drum Beat Upper-Body Dance</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/fffli0208/status/2132031520202465382">x.com</a></sub><br/><sub>#Portrait #Dance #Action</sub><br/>
-      <sub><a href="https://www.museaigen.com/gallery/vietnamese-drum-beat-upper-body-dance"><strong>▶ Watch HD & Try →</strong></a></sub>
-      <details>
-        <summary><sub>📋 View Prompt</sub></summary>
-        <pre>9:16 vertical, 10s, 24FPS, 140 BPM. Static eye-level smartphone camera, maintaining the first-frame half-body framing with one-fifth headroom, continuous single take.
-
-Strictly lock first-frame subject, facial features, long dark brown hair, white ruffled lace top, washed blue jeans, naturally slender build, and background.
-
-0–1.5s: Right shoulder pops forward, left shoulder pulls back; right arm snaps diagonally forward with a quick upper-arm burst and immediate release, eyes locked on camera.
-
-1.5–3s: Right arm flexes and extends once, left arm follows half a beat behind for a fast syncopated effect; chest and back hold a tight drum groove.
-
-3–5s: Arms drop naturally; ribcage glides rapidly side to side with level shoulders, stopping crisply on each heavy beat as long hair swings lightly with inertia.
-
-5–6.5s: Left hand sweeps sharply from in front of the right shoulder to the left, right hand stays low; upper body twists open with a delayed head turn back to camera.
-
-6.5–8s: Elbows pull tight back, ribcage pops open then relaxes naturally; right palm heel pushes diagonally forward while the left arm extends downward.
-
-8–10s: Arms whip rapidly apart front and back, upper body bouncing continuously to rapid beats; expression shifts from cool to bright and confident, dancing energetically to the final frame.
-
-Maintain 140 BPM Vietnamese drum beat tempo throughout—sensual, fiery, and dynamic, with explosive movement, crisp downbeat hits, fast off-beat releases, and zero tempo drag.
-
-Feet planted, pelvis stable, upper-body dance only. Continuous base groove with constantly varied arm choreography—no looping full dance phrases.
-
-Preserve realistic skin texture, natural blinking, hair-swing inertia, and natural lace-ruffle motion. Secure neckline; top never slips, remains opaque, with no exposed navel.
-
-No repetitive hand circling, repeated shrugging, robotic twitching, slow motion, footwork, wardrobe malfunctions, face/outfit/body morphing, or camera movement.
-
-No music, sound effects, dialogue, speaking mouth movements, subtitles, or watermarks.</pre>
-      </details>
-    </td>
-    <td width="33.3%" valign="top"></td>
-  </tr>
-</table>
-
-👉 **[Topic Markdown Page →](./topics/dance-choreography.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/dance-choreography)**
-
----
-
 ## 🎬 Transitions & Outfit Changes (3)
 
 > Creative AI prompts for seamless one-take transitions, instant outfit changes, and portal-style scene morphs built for high-retention short videos.
@@ -1489,6 +1346,86 @@ Exclude a static background, looping tree shadows, bending trunks, the pine swap
 
 ---
 
+## 🎬 Dance & Choreography (2)
+
+> AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking.
+
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/blonde-updo-sequin-dress-kpop-dance"><img src="./assets/thumbs/blonde-updo-sequin-dress-kpop-dance.jpg" alt="Blonde Updo Sequin Dress K-Pop High-Energy Dance" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/blonde-updo-sequin-dress-kpop-dance">Blonde Updo Sequin Dress K-Pop High-Energy Dance</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/fffli0208/status/2132001320924303666">x.com</a></sub><br/><sub>#Portrait #Dance #Action</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/blonde-updo-sequin-dress-kpop-dance"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>9:16 vertical, 10s, 24FPS, 138 BPM. Static eye-level smartphone camera, maintaining the first frame's half-body framing with one-fifth headroom, continuous single take.
+
+Strictly lock the subject, facial features, light blonde updo, black sequin slip dress, figure, and background from the first frame.
+
+0–1.5s: Right hand pushes forward palm-out, holding its position in space as the upper body snaps left, creating a sharp isolation hit; eyes locked on camera.
+
+1.5–3s: Right hand drops, left forearm crosses in front of the body, chest and shoulders twist sharply right, then smoothly return to center.
+
+3–5s: Shoulders roll in opposite circular motions, arms relaxed at sides, head turns lightly with the shoulder line, revealing a charming faint smile.
+
+5–6.5s: Right arm bends horizontally, elbow snaps up while the wrist stays level, then extends diagonally upward.
+
+6.5–8s: Upper body bends fluidly left, left arm elongates to the side, right arm pulls in naturally, snapping upright using core strength.
+
+8–10s: Left shoulder drops, left forearm flicks outward, right fingers gather for a quick diagonal-front tap, flowing into a chest-shoulder twist, dancing continuously to the final frame.
+
+138 BPM throughout; sexy, cool, and energetic, alternating crisp hits with fluid extensions. Dynamic movements, each sequence performed once without looping previous moves.
+
+Feet planted, pelvis stable, upper-body choreography only. Maintain natural blinking, gaze shifts, realistic skin texture, natural sequin reflections with movement, and stable straps and neckline.
+
+No repetitive waving, repeated shrugs, looping arm circles, looping body waves, footwork, slow motion, robotic stiffness, wardrobe malfunctions, face morphing, outfit changes, or camera movement.
+
+No music, sound effects, dialogue, lip-syncing, subtitles, or watermarks.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/vietnamese-drum-beat-upper-body-dance"><img src="./assets/thumbs/vietnamese-drum-beat-upper-body-dance.jpg" alt="Vietnamese Drum Beat Upper-Body Dance" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/vietnamese-drum-beat-upper-body-dance">Vietnamese Drum Beat Upper-Body Dance</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/fffli0208/status/2132031520202465382">x.com</a></sub><br/><sub>#Portrait #Dance #Action</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/vietnamese-drum-beat-upper-body-dance"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>9:16 vertical, 10s, 24FPS, 140 BPM. Static eye-level smartphone camera, maintaining the first-frame half-body framing with one-fifth headroom, continuous single take.
+
+Strictly lock first-frame subject, facial features, long dark brown hair, white ruffled lace top, washed blue jeans, naturally slender build, and background.
+
+0–1.5s: Right shoulder pops forward, left shoulder pulls back; right arm snaps diagonally forward with a quick upper-arm burst and immediate release, eyes locked on camera.
+
+1.5–3s: Right arm flexes and extends once, left arm follows half a beat behind for a fast syncopated effect; chest and back hold a tight drum groove.
+
+3–5s: Arms drop naturally; ribcage glides rapidly side to side with level shoulders, stopping crisply on each heavy beat as long hair swings lightly with inertia.
+
+5–6.5s: Left hand sweeps sharply from in front of the right shoulder to the left, right hand stays low; upper body twists open with a delayed head turn back to camera.
+
+6.5–8s: Elbows pull tight back, ribcage pops open then relaxes naturally; right palm heel pushes diagonally forward while the left arm extends downward.
+
+8–10s: Arms whip rapidly apart front and back, upper body bouncing continuously to rapid beats; expression shifts from cool to bright and confident, dancing energetically to the final frame.
+
+Maintain 140 BPM Vietnamese drum beat tempo throughout—sensual, fiery, and dynamic, with explosive movement, crisp downbeat hits, fast off-beat releases, and zero tempo drag.
+
+Feet planted, pelvis stable, upper-body dance only. Continuous base groove with constantly varied arm choreography—no looping full dance phrases.
+
+Preserve realistic skin texture, natural blinking, hair-swing inertia, and natural lace-ruffle motion. Secure neckline; top never slips, remains opaque, with no exposed navel.
+
+No repetitive hand circling, repeated shrugging, robotic twitching, slow motion, footwork, wardrobe malfunctions, face/outfit/body morphing, or camera movement.
+
+No music, sound effects, dialogue, speaking mouth movements, subtitles, or watermarks.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top"></td>
+  </tr>
+</table>
+
+👉 **[Topic Markdown Page →](./topics/dance-choreography.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/dance-choreography)**
+
+---
+
 ## 🎬 Documentary & Landscapes (3)
 
 > AI prompts for aerial landscapes, city timelapses, natural wonders, and documentary-style cinematography with realistic lighting and atmospheric depth.
@@ -1536,6 +1473,69 @@ Avoid over-smoothed skin, exaggerated blur, oversaturation, stiff posing, slow m
 </table>
 
 👉 **[Topic Markdown Page →](./topics/documentary-landscapes.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/documentary-landscapes)**
+
+---
+
+## 🎬 Ancient Chinese & Oriental Aesthetics (1)
+
+> Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement.
+
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman"><img src="./assets/thumbs/nine-tailed-white-fox-red-clad-swordswoman.jpg" alt="Nine-Tailed White Fox Bows to Red-Clad Swordswoman" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman">Nine-Tailed White Fox Bows to Red-Clad Swordswoman</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/Soutine_sayno/status/2132235849907519899">x.com</a></sub><br/><sub>#Cinematic #Oriental Aesthetics #Ancient Mythology</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Duration: 10s | Aspect ratio: 9:16 vertical | Resolution: 1080×1920 | Frame rate: 24fps | Count: 1 | Shots: 1 continuous one-take | Camera: Low-angle, mostly static wide shot behind the woman with only a very slight slow push-in | Style: Ancient Chinese mythology, realistic epic cinema | Motion: Medium-high, emphasizing the deity beast's physical displacement | Character consistency: High | Stability: High | Audio-video sync: On | BGM: On | SFX: On | Smart prompt rewrite: Off | Subtitles: Off | Narration: Off.
+
+Opening Frame: Vertical shot. Bottom-left: a steep cliff ledge jutting above a sea of clouds; a tiny red-clad swordswoman stands at the edge in pure back view (~8% of frame height, lower-left quarter). Left of the cliff: a gnarled ancient pine stretching toward the upper-left. Midground &amp; background: layered Chinese sandstone peak forests rising from vast flowing clouds, with a thin waterfall cascading down a distant mountain. High in the distant mist between two peaks, a pair of narrow amber-gold eyes and hints of silver-white fur emerge; the rest of the body is hidden behind clouds and mountains. Warm sunlight from upper-right; blue-gray mountain shadows, warm white clouds; her deep red robe is the sole strong color focal point.
+
+Ending Frame: A colossal nine-tailed white fox's face fills over the top two-thirds of the sky: sleek, sharp fox bone structure, narrow deep amber-gold eyes gazing down, a delicate matte dark-gold forehead mark, long nose bridge, dense silver-white fur, and a black nose tip hovering just above and ahead of the woman without touching. She remains tiny on the bottom-left cliff edge, ancient pine on the left, her red cloak lifted high to the left by the wind.
+
+Core Rules:
+1. Only one fox face and one pair of eyes throughout. The faint eyes in the opening mist are the fox's own eyes, continuously scaling up and moving forward as the face emerges—no second pair of eyes, no double-face dissolve, no ghosting, duplication, or misalignment. Only one matte dark-gold forehead mark—no glowing or bright golden flames.
+2. No cuts, jump cuts, sudden shot-size changes, or scene switches. Camera-to-woman distance stays nearly constant; she stays tiny (7%–10% frame height) on the bottom-left cliff. Cliff and left pine must remain in frame from start to finish. Scale change comes solely from the fox approaching, never from zooming in on the woman. Ending composition matches the ending frame above.
+3. Her cloak and hair move continuously in the wind: long red cloak lifted high to the left, billowing and rippling; high black ponytail and red hair ribbon streaming; hem and sleeves fluttering. Wind intensifies as the fox nears, peaking at 7–9s. Her feet stay planted on the cliff edge—posture upright, no stepping back, turning, or walking.
+
+Synopsis: Atop a sheer cliff, a heroic red-clad swordswoman faces a vast sea of clouds and towering peaks alone. Between two distant peaks hides a mountain-sized ancient nine-tailed white fox. It slowly emerges from the mist, stepping a massive forepaw into the clouds, crossing the peaks, and lowering its colossal head toward her. As it approaches, its true scale fills the sky. She never retreats, cloak and hair whipping in the mountain wind. Emphasize extreme scale contrast, megalophobic visual pressure, and the sacred awe of an ancient deity descending.
+
+Visual Style: Ancient Chinese mythology, authentic cinema photography, film-grade creature VFX. Deep Chinese sandstone peak forest (Zhangjiajie-inspired), gnarled pine, sheer cliff, vertical waterfall, vast cloud sea. Natural warm sunlight from upper-right; rich tonal layers of blue-gray rock shadows, silver-white fur, and warm white clouds. Realistic atmospheric perspective, volumetric clouds, fine rock textures, real animal fur, physically accurate light and shadow. Deep red attire as the sole strong color accent. Avoid oversaturation, oversharpening, plastic textures, or cheap game VFX.
+
+Timeline:
+0–1s | Deity Hidden in Clouds: Start strictly from the opening frame. Steep flanking peaks dominate; thick clouds drift through valleys. Deep in distant mist, only a pair of narrow amber-gold eyes and faint silver-white fur appear—the fox's only eyes, already open and gazing at the woman. Back to camera, her ponytail, ribbon, and cloak whip left in the wind. Foreground pine sways slightly; distant waterfall falls naturally.
+1–4s | Colossal Beast Treads Clouds: The hidden nine-tailed white fox moves forward. The same face and eyes emerge and enlarge continuously—no second face. A massive white forepaw lifts slowly from the clouds, strides forward, and lands heavily in the valley cloud sea. Scapula, joints, chest, and weight shift realistically with immense mass, inertia, and muscle motion. Impact parts the clouds naturally to both sides. Nose bridge, ears, forehead, and thick chest mane gradually appear, body still partially obscured by peaks. Her cloak and ribbon keep whipping left.
+4–7s | Lord of Ten Thousand Peaks: Finishing the heavy step, the fox leans forward, massive shoulders rising over distant peaks. Neck extends, head lowers slowly, face drawing closer. Thick chest fur sways with natural lag; huge fox tails loom faintly in distant clouds (no need to show fully). The fox blocks more sky and peaks. Mountains, cliff, pine, and woman stay fixed; occlusion changes via the beast's real movement. Its bulk blocks sunlight, casting a broad soft shadow across the valley—like a living mountain walking forward. Wind strengthens; her cloak billows harder.
+7–9s | Blotting Out the Sky: The fox lowers its colossal head further. Eyes, nose bridge, whiskers, and facial fur sharpen as the huge face fills the sky; ears, body, and tails extend naturally out of frame. Amber eyes gaze down steadily. Airflow peaks—her red cloak lifts high and streams wide to the left, ponytail and ribbon flying. She stays tiny and planted on the cliff, never retreating; cliff and pine remain in frame.
+9–10s | The Deity Bows: Arrive naturally at the ending frame. The massive fox face fills the sky, dark nose tip hovering above and ahead of the woman with clear air space, no contact. Movement stops. Amber eyes gaze quietly. Subtle whisker twitch, fur sway, and red cloak flutter remain. Ends on the awe-inspiring silent stare between colossal white fox and tiny red-clad woman, cliff at bottom-left, pine on left.
+
+Creature Consistency: Strictly consistent fox face: sleek sharp bone structure, narrow deep golden eyes, delicate matte dark-gold forehead mark, long nose bridge, dense silver-white fur. Real iris texture, sharp pupils, natural eye reflections. Fur has undercoat, guard hairs, natural clumps, and deep internal shadows. Eyes open throughout; majestic, ancient, calm expression. Clean eyelids, lashes, nose tip, and facial fur. Nine huge tails trail naturally behind, partly hidden by mountains and clouds.
+
+Character Consistency: Ancient Chinese red-clad swordswoman, tall and heroic. High black ponytail, red hair ribbon, deep red cinched robe, black waist sash, long red cloak. Pure back view throughout, never showing her face. Upright posture, squared shoulders, feet planted on the cliff edge. No turning, walking, retreating, or kneeling. Stays tiny as a scale reference. Cloak, ponytail, ribbon, and hem whipping in the wind are her only motions.
+
+Camera: Single continuous take, no cuts. Camera stays in a slightly low-angle wide shot directly behind the woman, nearly static with only a very slight push-in; her size stays nearly constant. Scale shift comes from the beast stepping, advancing, and bowing. Keep foreground cliff, pine, and woman stable. Strictly depict the physical process of passing clouds, crossing peaks, occluding the background, and leaning down.
+
+Audio &amp; Music: Original 10s epic ancient Chinese mythological film score—grand, awe-inspiring, solemn, sacred. Instruments: large symphony orchestra, deep brass, French horns, heavy strings, ancient Chinese ritual drums, colossal ancient bronze bell, large wordless mixed choir, ethereal sacred soprano. Wide spatial reverb, deep sub-bass, rich orchestral layers.
+0–1s: Deep subterranean rumble, ancient wordless male choir, and low strings enter; a massive bronze bell echoes across the peaks.
+1–4s: On paw impact, ritual drums, sub-bass hits, and deep brass erupt; large wordless choir enters.
+4–7s: French horns play a solemn grand main theme; heavy strings swell; mixed choir rises.
+7–9s: Full orchestral climax with powerful brass, soaring strings, sacred choir, and ethereal soprano.
+9–10s: Beast halts; percussion drops out; orchestra and choir hold a grand sustained chord as a deep bronze bell lingers.
+Ambient SFX: mountain wind, pine branches, waterfall, flapping cloak, heavy footsteps, natural breathing. Clear, full BGM supported by ambient SFX. No dialogue, narration, lyrics, modern pop, EDM, or monster roars. Keep epic wordless choir.
+
+Negative Prompt: No four eyes, duplicate eyes, double-face dissolve, eye afterimages, extra heads/limbs, face morphing, body distortion, melting fur. No cuts, jump cuts, sudden shot-size changes, scene switches, fast zoom-in, woman growing into foreground, cliff vanishing, pine leaving frame. No glowing forehead mark, bright golden flame mark, glowing eyes, magic particles, lightning, explosions, excessive glow. No snowflakes, snow, ice crystals, lash particles, tears, snow on nose, nostril mist, steam jets. No pet fox, Samoyed, white wolf, cartoon animals. No tails suddenly growing, splitting, merging, or thrashing. No showing face, turning, walking, retreating, kneeling, outfit changes, static cloak. No deforming peaks or melting rocks. No static image scaling, cross-fades, teleportation, or popping in. No camera shake, flicker, subtitles, text, logos, or watermarks.
+
+Pacing: 1s: viewers sense a presence deep in the peaks. 3s: a massive forepaw breaks the cloud sea. 6s: the beast's impossible scale sinks in. 9s: the deity's face fills the entire sky—while the tiny red-clad woman, cloak and hair whipping in the wind, never takes a step back.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top"></td>
+    <td width="33.3%" valign="top"></td>
+  </tr>
+</table>
+
+👉 **[Topic Markdown Page →](./topics/ancient-chinese-aesthetics.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics)**
 
 ---
 
