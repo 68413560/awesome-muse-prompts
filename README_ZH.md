@@ -4,7 +4,7 @@
 
 **[English](./README.md) · 简体中文**
 
-[![Try Online](https://img.shields.io/badge/Try%20Online-museaigen.com-7c3aed?style=for-the-badge)](https://www.museaigen.com/zh) [![Prompts](https://img.shields.io/badge/Prompts-84-ec4899?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![Videos](https://img.shields.io/badge/Videos-77-0ea5e9?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![Images](https://img.shields.io/badge/Images-7-f59e0b?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![Topics](https://img.shields.io/badge/Topics-8-3b82f6?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
+[![Try Online](https://img.shields.io/badge/Try%20Online-museaigen.com-7c3aed?style=for-the-badge)](https://www.museaigen.com/zh) [![Prompts](https://img.shields.io/badge/Prompts-90-ec4899?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![Videos](https://img.shields.io/badge/Videos-83-0ea5e9?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![Images](https://img.shields.io/badge/Images-7-f59e0b?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![Topics](https://img.shields.io/badge/Topics-9-3b82f6?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
 
 精选 **Muse Video / Muse Image** 高质量 AI 视频与图片提示词开源库。<br/>每张封面点击即可跳转官网观看高清原片并一键复刻同款提示词。
 
@@ -14,7 +14,25 @@
 
 ---
 
-## 🗂️ 专题合集（8）
+## 💖 赞助商
+
+<table width="100%">
+  <tr>
+    <td width="150" align="center" valign="middle">
+      <a href="https://ai2key.com"><img src="./assets/sponsors/ai2key.png" alt="AI2Key" width="112" /></a>
+    </td>
+    <td align="left" valign="middle">
+      <h3><a href="https://ai2key.com">AI2Key</a> &nbsp;<img src="https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E8%B5%9E%E5%8A%A9%E5%95%86-7c3aed?style=flat-square" alt="官方赞助商" /></h3>
+      <p>聚合全球 <strong>500+ 先进模型</strong>创作工作台，<strong>无需订阅，随用随充</strong>！支持 <strong>Muse Image</strong> 和 <strong>Muse Video</strong> 模型生成服务。</p>
+      <p>
+        <a href="https://ai2key.com"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E8%AE%BF%E9%97%AE%20AI2Key%20%E2%86%92-0ea5e9?style=for-the-badge" alt="立即访问 AI2Key" /></a>
+        &nbsp;&nbsp;<a href="https://ai2key.com"><code>https://ai2key.com</code></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+## 🗂️ 专题合集（9）
 
 <table>
   <tr>
@@ -29,7 +47,7 @@
       <a href="./topics/boyfriend-pov-video.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/boyfriend-pov-video">🌐 官网在线看 →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video"><img src="assets/topics/selfie-vlog-video.jpg" alt="自拍Vlog" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video">自拍Vlog</a></strong> &nbsp;<code>23 条提示词</code><br/>
+      <a href="https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video"><img src="assets/topics/selfie-vlog-video.jpg" alt="自拍Vlog" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video">自拍Vlog</a></strong> &nbsp;<code>25 条提示词</code><br/>
       <sub>真实手机前置自拍与日常 Vlog 风格 AI 视频提示词合集，还原自然手持质感、微动作表情与生活化光影氛围。</sub><br/><br/>
       <a href="./topics/selfie-vlog-video.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video">🌐 官网在线看 →</a>
     </td>
@@ -41,19 +59,24 @@
       <a href="./topics/fashion-closeup-video.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/fashion-closeup-video">🌐 官网在线看 →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/topics/dance-choreography"><img src="assets/topics/dance-choreography.jpg" alt="舞蹈与动作表演" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/dance-choreography">舞蹈与动作表演</a></strong> &nbsp;<code>1 条提示词</code><br/>
+      <a href="https://www.museaigen.com/zh/gallery/topics/ancient-chinese-aesthetics"><img src="assets/topics/ancient-chinese-aesthetics.jpg" alt="古风与东方美学" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/ancient-chinese-aesthetics">古风与东方美学</a></strong> &nbsp;<code>1 条提示词</code><br/>
+      <sub>精选汉服、仙侠、武侠与历史国风 AI 提示词案例，涵盖衣袂飘动、水墨意境与东方光影运镜，一键复制生成唯美国风大片。</sub><br/><br/>
+      <a href="./topics/ancient-chinese-aesthetics.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/ancient-chinese-aesthetics">🌐 官网在线看 →</a>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/topics/dance-choreography"><img src="assets/topics/dance-choreography.jpg" alt="舞蹈与动作表演" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/dance-choreography">舞蹈与动作表演</a></strong> &nbsp;<code>2 条提示词</code><br/>
       <sub>整理 AI 舞蹈编排、舞台跟拍与武打动作类提示词，强调肢体连贯性、节奏卡点与稳定运镜，适合短视频创作。</sub><br/><br/>
       <a href="./topics/dance-choreography.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/dance-choreography">🌐 官网在线看 →</a>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/topics/transitions-outfit-change"><img src="assets/topics/transitions-outfit-change.jpg" alt="转场与变装特效" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/transitions-outfit-change">转场与变装特效</a></strong> &nbsp;<code>3 条提示词</code><br/>
       <sub>精选丝滑一镜到底、瞬间变装与空间穿越转场提示词，适合制作高完播率的创意短视频与潮流卡点内容。</sub><br/><br/>
       <a href="./topics/transitions-outfit-change.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/transitions-outfit-change">🌐 官网在线看 →</a>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/topics/cinematic-story-drama"><img src="assets/topics/cinematic-story-drama.jpg" alt="电影感剧情短片" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/cinematic-story-drama">电影感剧情短片</a></strong> &nbsp;<code>4 条提示词</code><br/>
+      <a href="https://www.museaigen.com/zh/gallery/topics/cinematic-story-drama"><img src="assets/topics/cinematic-story-drama.jpg" alt="电影感剧情短片" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/cinematic-story-drama">电影感剧情短片</a></strong> &nbsp;<code>6 条提示词</code><br/>
       <sub>聚焦电影级叙事分镜、人物情绪张力与光影构图，涵盖悬疑、科幻、治愈等微电影短剧 AI 视频提示词。</sub><br/><br/>
       <a href="./topics/cinematic-story-drama.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/cinematic-story-drama">🌐 官网在线看 →</a>
     </td>
@@ -62,7 +85,6 @@
       <sub>汇聚航拍山河、城市延时夜景、自然奇观与人文纪实风格提示词，还原真实光影细节与大气磅礴的镜头语言。</sub><br/><br/>
       <a href="./topics/documentary-landscapes.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/documentary-landscapes">🌐 官网在线看 →</a>
     </td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>
 
@@ -346,12 +368,32 @@
 
 ---
 
-## 🎬 自拍Vlog（23）
+## 🎬 自拍Vlog（25）
 
 > 真实手机前置自拍与日常 Vlog 风格 AI 视频提示词合集，还原自然手持质感、微动作表情与生活化光影氛围。
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/golden-hour-hillside-walking-selfie-vlog"><img src="./assets/thumbs/golden-hour-hillside-walking-selfie-vlog.jpg" alt="日落草坡漫步自拍Vlog" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/golden-hour-hillside-walking-selfie-vlog">日落草坡漫步自拍Vlog</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/zaihexx/status/2132105762319007861">x.com</a></sub><br/><sub>#自拍Vlog #日落 #生活实拍</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/golden-hour-hillside-walking-selfie-vlog"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>原生态iPhone前置摄像头抓拍自拍视频，竖屏9:16全屏，手持行走POV视角，带有自然步伐晃动，10秒，30fps。严格锁定参考图中的人物面部、身份与细节：一位年轻的东亚女性，真实无修图的面容，自然肌肤纹理，深邃有神的黑眸，微张的柔和玫瑰粉唇，轻盈碎空气刘海，一头乌黑长直发，身穿一件微皱的淡粉色翻领纽扣衬衫，领口几颗扣子解开。黄金日落时分，她漫步在开阔的草坡上，手持手机自拍——开头为与参考图一致的正面特写自拍构图，随着向前行走，她将手臂伸得更远并举高镜头，转为广角高机位俯拍，展现她的上半身及身后被阳光洒满的草地。户外强风吹拂着她的长黑发与刘海，发丝动态飞扬，碎发频频拂过并半遮面庞。温暖的低角度落日余晖轻抚她的脸颊，真实智能手机传感器噪点，面部身份稳定，写实画质。仅保留自然风声环境音，无人声或音乐。</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/ferris-wheel-couple-selfie"><img src="./assets/thumbs/ferris-wheel-couple-selfie.jpg" alt="摩天轮情侣自拍" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/ferris-wheel-couple-selfie">摩天轮情侣自拍</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/csyiji/status/2119340356924067916">x.com</a></sub><br/><sub>#人像 #自拍Vlog #互动</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/ferris-wheel-couple-selfie"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>一对情侣坐摩天轮，男生拿手机自拍，女生凑近镜头</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/seaside-denim-girl-handheld-selfie-one-take"><img src="./assets/thumbs/seaside-denim-girl-handheld-selfie-one-take.jpg" alt="海边牛仔装女孩手机自拍一镜到底" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/seaside-denim-girl-handheld-selfie-one-take">海边牛仔装女孩手机自拍一镜到底</a></strong><br/>
@@ -475,6 +517,8 @@
 避免短发、齐下巴发尾、假发硬边、挑染、马尾、双辫、齐厚刘海、发丝整片遮住双眼、发量突然翻倍、发梢长进手臂。避免黑上衣、印花蓝衣、胸前银色装饰、衣服文字、异色肩带、长袖、衬衫、宽松长衣摆、白裤、黑裤、紧身运动裤、牛仔布变成亮面皮革。避免多出来的手、重复的指尖、裤扣漂移、腰袢消失、手腕反折、手指与布面黏连。避免海浪弯曲、海面变换位置、海面景物穿进沙滩、自动扶平地平线、旋转贴图产生黑角、横屏黑边、分屏、跳切、慢动作、定格收尾。避免磨皮蜡感、腹部隆起、孕妇、肚子凸出、字幕、水印和界面图标。</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/black-top-girl-window-phone-selfie-one-take"><img src="./assets/thumbs/black-top-girl-window-phone-selfie-one-take.jpg" alt="窗边黑衣女孩手机自拍一镜到底" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/black-top-girl-window-phone-selfie-one-take">窗边黑衣女孩手机自拍一镜到底</a></strong><br/>
@@ -514,8 +558,6 @@
 避免：面部变形、换脸、五官变化、脸型变化、表情夸张、大幅转头、侧脸、低头、遮挡面部、模糊脸、多余的手、手指畸形、安全带消失、镜头剧烈晃动、光线闪烁、窗外背景静止、卡通、塑料感皮肤、过度磨皮。</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/night-street-selfie-handheld-move"><img src="./assets/thumbs/night-street-selfie-handheld-move.jpg" alt="夜晚街边自拍运镜" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/night-street-selfie-handheld-move">夜晚街边自拍运镜</a></strong><br/>
@@ -639,95 +681,10 @@
 避免超短发、男士短发、假发硬边、挑染、马尾、双辫、齐厚刘海、发丝整片遮住双眼、腹部隆起、孕妇、肚子凸出。避免黑上衣、印花花衫、胸前银色装饰、衣服文字、异色肩带、长袖、衬衫、宽松长衣摆、白裙、黑裙、紧身运动裙、套装裙变成亮面皮革。避免多出来的手、重复的指尖、腰扣漂移、腰带消失、手腕反折、手指与布面黏连。避免灯牌弯曲、街面变换位置、街面景物穿进街边、自动扶平街平线、旋转贴图产生黑角、横屏黑边、分屏、跳切、慢动作、淡出收尾。避免磨皮蜡感、锐化白边、铺满全片的雾感、字幕、水印和界面图标。</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/warm-sun-heart-toast-beat-sync"><img src="./assets/thumbs/warm-sun-heart-toast-beat-sync.jpg" alt="暖阳爱心吐司卡点" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/zh/gallery/warm-sun-heart-toast-beat-sync">暖阳爱心吐司卡点</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/beizhi606/status/2113504588393566336">x.com</a></sub><br/><sub>#人像 #情绪特写 #生活实拍</sub><br/>
-      <sub><a href="https://www.museaigen.com/zh/gallery/warm-sun-heart-toast-beat-sync"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
-      <details>
-        <summary><sub>📋 展开提示词</sub></summary>
-        <pre>人物：
-人物的长相、发型、妆容、服装穿搭和配饰全部严格按照【参考图】，每个镜头都保持脸部、身材和服装一致，不要改变造型。
-
-场景：
-场景是一个温馨的居家室内，人物坐在地板上。左侧背景是一面落地镜，映出白色衣柜门、木地板和一只坐在地上的黑猫；右侧是白色纱帘和窗边。午后的阳光斜射进来，形成暖金色的光和百叶窗式的条纹光影，洒在人物身上和墙面上。整个画面是温暖慵懒的日系氛围。
-
-道具：
-- 一片白吐司，中间镂空成一个爱心形状。
-- 头顶戴着一个吐司边造型的可爱发夹（如果参考图里已经有头饰，可以去掉这一项）。
-
-分镜与动作（10秒，5个卡点镜头）：
-1. 0–1.5秒，近景特写：人物嘴里咬着爱心镂空吐司，单手扶着吐司，眼睛透过画面直视镜头，眼神无辜，镜头微微仰拍。
-2. 1.5–4.3秒，中景：人物一只手抬起放在头顶，另一只手先把手指放到唇边做飞吻，再伸向镜头比一个可爱的手势，同时俏皮地眨一只眼、歪头微笑。
-3. 4.3–6.3秒，近景特写：人物再次咬住爱心吐司，从侧面角度微微低头，抬眼看着镜头，发丝自然散落在脸侧。
-4. 6.3–7.6秒，中景：人物双手撩起头发，一只手扶在后脑，另一只手拨弄耳边的碎发，表情慵懒，眼神迷离地看向镜头。
-5. 7.6–10秒，中近景：人物一只手扶着头顶，嘴里咬着爱心吐司，正对镜头静静凝视，以轻微的呼吸感和发丝飘动收尾。
-
-运镜：
-手机手持拍摄，有轻微的呼吸晃动感，镜头偏低角度，从下往上微微仰拍。每次切镜都卡在音乐节拍上，切换干脆利落。
-
-风格：
-风格是抖音/小红书的氛围感卡点短视频，写实，高清，暖色调的午后阳光滤镜，柔光，肤色通透，有自然的阳光光斑和阴影层次，浅景深。
-
-音频：
-音频是节奏感强的流行卡点音乐。
-
-参数：
-16:9横屏，10秒，30fps，写实。
-
-负面提示词：换脸、服装变化、吐司变形、爱心形状消失、手指畸形、多余肢体、画面闪烁、光影跳变、低清、水印、字幕</pre>
-      </details>
-    </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/gallery-milk-tea-face-lock-selfie"><img src="./assets/thumbs/gallery-milk-tea-face-lock-selfie.jpg" alt="美术馆与奶茶店锁脸自拍" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/zh/gallery/gallery-milk-tea-face-lock-selfie">美术馆与奶茶店锁脸自拍</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/lesbellachlec8/status/2131732610598707314">x.com</a></sub><br/><sub>#自拍Vlog #人像 #生活实拍</sub><br/>
-      <sub><a href="https://www.museaigen.com/zh/gallery/gallery-milk-tea-face-lock-selfie"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
-      <details>
-        <summary><sub>📋 展开提示词</sub></summary>
-        <pre>【人物一致性锁定】
-两段使用同一张人物参考图，严格保持面部骨骼、眼距、鼻唇比例、发际线及身材比例一致。首帧图负责场景、构图、姿态与环境光照。
-
-22岁东亚女生，纤细高挑，清冷感长相，小鹅蛋脸，淡灰棕平眉，眉心轻微聚拢，深棕色杏眼，纤长分束睫毛，细直鼻梁，裸粉豆沙唇。清透淡妆，白皙自然肉色皮肤，半哑光底妆。黑色中分长直发垂至胸口以下。白色方领收腰连衣裙，轻薄泡泡袖，荷叶边袖口。神态安静松弛，略带疏离感。
-
-【第一段｜8秒｜美术馆自拍】
-以人物参考图绑定女主身份，以画展首帧图作为起始画面。
-
-场景：白色展墙、深棕色木地板、轨道射灯、彩色装饰画、独立雕塑展台、红色隔离绳，远处零散游客自然走动。
-
-镜头：9:16竖屏，手机前置广角自拍，单手持机，一臂距离，略高于视线，胸上中近景，一镜到底。步行带来轻微纵向起伏与随机手腕偏移，背景产生真实空间视差。
-
-0—2s：女生边走边自拍，短暂看向屏幕，随后视线先移向右侧展品，头部自然跟随转动，长发随步伐轻摆。
-
-2—5s：恢复正脸，经过画框与雕塑展台，持机手略微伸远，露出更多裙身和展厅环境。再次侧目欣赏画作，嘴唇自然放松。
-
-5—8s：放慢脚步，视线回到屏幕，屈肘将手机自然收近，构图渐变为头肩特写，轻微偏头，保持清晰无遮挡的近正脸收尾。
-
-【第二段｜7秒｜奶茶店托腮自拍】
-继续使用同一人物参考图，以奶茶店首帧图起拍，延续上一段五官、妆容、穿搭及发型。
-
-场景：真实营业中的中式奶茶店，红色宣传海报、菜单灯箱、商品货架、顾客与店员。浅灰木纹桌面摆放两杯饮品，左侧紫色芋泥珍珠奶茶，右侧奶黄色水果奶茶，透明杯身、粗吸管、自然冷凝水。
-
-镜头：手机前置自拍，单手持机略微俯拍，另一只手肘撑桌、掌心托腮。
-
-0—2s：近正脸特写开场，脸颊轻压掌心，神情慵懒。持机手逐渐伸远并抬高，镜头轻微下倾，两杯奶茶及桌面自然进入画面。
-
-2—5s：保持托腮，目光移向店内，头部顺势偏向掌心，短暂闭眼再睁开，发丝随重力自然滑落，背景顾客独立活动。
-
-5—7s：重新看向屏幕，嘴角轻微放松，随后视线移向左侧，维持托腮姿势自然收尾。
-
-【真人感与摄影约束】
-普通手机前置直出，24—26mm等效广角，720P，30fps。人物与环境共享曝光、色温和光源方向。画展顶灯随行走产生自然明暗变化，奶茶店暖光轻微映入皮肤。保留自然毛孔、鼻翼微红、眼下浅阴影、真实皮肤漫反射、暗部细颗粒、轻微运动模糊及手机压缩质感。
-
-禁止人脸漂移、五官重塑、油亮皮肤、瓷白磨皮、面部独立补光、机械眨眼、僵硬微笑、多余肢体、数字变焦、稳定器漂浮感。
-
-两段以相近的正脸景别匹配硬切。全程无口播、无字幕、无配乐，仅保留现场环境音。旁白与背景音乐后期添加。</pre>
-      </details>
-    </td>
   </tr>
 </table>
 
-👉 **[查看「自拍Vlog」全部 23 条提示词（还有 17 条）→](./topics/selfie-vlog-video.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video)**
+👉 **[查看「自拍Vlog」全部 25 条提示词（还有 19 条）→](./topics/selfie-vlog-video.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video)**
 
 ---
 
@@ -959,12 +916,152 @@
 
 ---
 
-## 🎬 舞蹈与动作表演（1）
+## 🎬 古风与东方美学（1）
+
+> 精选汉服、仙侠、武侠与历史国风 AI 提示词案例，涵盖衣袂飘动、水墨意境与东方光影运镜，一键复制生成唯美国风大片。
+
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/nine-tailed-white-fox-red-clad-swordswoman"><img src="./assets/thumbs/nine-tailed-white-fox-red-clad-swordswoman.jpg" alt="青丘九尾白狐俯首红衣女侠" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/nine-tailed-white-fox-red-clad-swordswoman">青丘九尾白狐俯首红衣女侠</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/Soutine_sayno/status/2132235849907519899">x.com</a></sub><br/><sub>#电影感 #东方美学 #上古神话</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/nine-tailed-white-fox-red-clad-swordswoman"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>视频时长：10秒
+画面比例：9:16竖屏
+目标分辨率：1080×1920
+目标帧率：24fps
+生成数量：1条
+镜头数量：1个连续长镜头，全程一镜到底
+运镜方式：低机位，摄影机基本固定在女子身后远景位置，只允许极轻微缓慢前推
+画面风格：东方上古神话、写实史诗电影
+运动幅度：中高，强调神兽的真实空间位移
+角色一致性：高
+画面稳定性：高
+音视频同步：开启
+背景音乐：开启
+环境音效：开启
+智能提示词改写：关闭
+字幕：关闭
+旁白：关闭
+
+竖屏画面。左下角是一块突出于云海之上的陡峭悬崖平台，崖边站着一位渺小的红衣女侠纯背影，身高约为画面高度的8%，位于画面左下方约四分之一处。悬崖左侧有一棵苍劲弯曲的古松，枝叶伸向画面左上方。画面中景和远景是层层叠叠的中国砂岩峰林，陡峭石峰从浩瀚云海中拔起，云雾在山谷间流动，一道细瀑布从远山垂落。画面上方远处两座山峰之间的云雾深处，隐约露出一双狭长的琥珀金色眼睛和少量银白毛发，其余身体完全藏在云雾与群山之后。暖色阳光从右上方照射，山体呈青灰色阴影，云层暖白，女子深红衣袍是画面唯一强烈的色彩焦点。
+
+一尊巨大无比的九尾白狐的面孔占满整个画面上部三分之二以上的天空：修长凌厉的狐狸面部骨骼，狭长深邃的琥珀金色眼睛向下凝视，额头中央一枚精致的暗金色哑光纹饰，修长鼻梁，浓密银白色毛发，黑色鼻尖停留在画面下方、女子头顶前上方，保持一小段空气距离不接触。女子仍渺小地站在左下角悬崖边缘，古松仍在画面左侧，红色披风被风向左高高托起。
+
+1. 全程只有一张狐脸、一对眼睛。开场云雾中隐约的双眼就是白狐本人的眼睛，同一双眼睛随狐脸显形连续放大、连续移动，禁止出现第二对眼睛，禁止双脸叠化，禁止旧眼睛残影与新脸同时存在，禁止眼睛复制、错位、增生。额纹只有一枚，暗金色哑光，禁止发光、禁止变成亮金色火焰。
+2. 全程禁止切镜、跳切、景别突变、场景切换。摄影机与女子的距离基本不变，女子从头到尾保持渺小，身高约为画面高度的7%—10%，始终站在左下角悬崖边缘。悬崖和左侧古松从第一帧到最后一帧都必须留在画面里，禁止出画。画面尺度变化只能来自白狐自己走近，禁止靠镜头推近把女子放大。结尾构图对齐上文结尾画面：狐脸占满天空上部，女子渺小站在左下崖边，古松在左。
+3. 女子的披风和头发全程随风动起来：红色长披风向画面左侧高高托起、连续翻卷、波浪起伏、形状不断变化；黑色高马尾、红色发带在空中飞扬飘舞；衣摆袖口随风摆动。风力随白狐逼近逐渐增强，7—9秒最强。女子本人双脚钉在崖边，身体挺拔不动，不后退、不转身、不行走。
+
+万丈悬崖之上，一位英姿飒爽的红衣女侠，独自面对浩瀚云海与巍峨群山。
+远方两座山峰之间，隐藏着一尊体型堪比山脉的上古九尾白狐。
+白狐从云雾深处缓缓走来，巨大的前爪踏入云海，身体逐渐越过群山，最终将庞大的头颅俯向悬崖上的女子。
+随着神兽不断逼近，它的真实体型逐渐显露，最终整个天空都被它的面孔占据。
+女子始终没有后退一步，披风长发在山风中猎猎飞扬。
+强调极端尺度反差、巨物逼近的视觉压迫感、远古神灵降临的神圣感。
+
+东方上古神话，真实电影摄影质感，电影工业级生物视觉特效。
+极具纵深感的中国砂岩峰林地貌，参考张家界群山、苍劲古松、万丈悬崖、垂直瀑布与浩瀚云海。
+自然暖色阳光从右上方照射，青灰色山体阴影、银白色神兽毛发与暖白色云层形成丰富的光影层次。
+真实空气透视、自然体积云、细腻岩石纹理、真实动物毛发、符合物理规律的光线与阴影。
+深红色人物服装是整个画面中唯一强烈的色彩焦点。
+避免过度鲜艳、过度锐化、塑料质感和廉价游戏特效。
+
+0—1秒｜云海藏神
+严格从上文开场画面开始。两侧陡峭山峰占据主要画面，浓厚云层在山谷间缓慢流动。远方云雾深处，仅隐约露出一双狭长的琥珀金色眼睛与少量银白毛发——只有这一对眼睛，它就是白狐本人的眼睛。神兽已经睁开双眼，凝视悬崖上的红衣女子。女子背对镜头，黑色高马尾、红色发带与长披风随风向左飘扬翻卷。前景古松轻微摆动，远方瀑布自然垂落。
+
+1—4秒｜巨兽踏云
+隐藏在群山之间的九尾白狐开始向前移动。同一张狐脸、同一对眼睛从云雾中连续显形放大，不出现第二张脸。一只巨大白色前爪从云层中缓慢抬起，向前迈出，随后沉重地落入山谷云海。肩胛骨、前肢关节、胸腔与身体重心真实联动，动作具有巨大的重量感、惯性与真实肌肉运动。前爪落下瞬间，云层受气流扰动向左右自然散开。白狐鼻梁、双耳、额头和浓密胸前鬃毛逐渐显露，巨大身体仍被部分山峰遮挡。女子披风发带持续向左飞扬。
+
+4—7秒｜万山之主白狐完成沉重的一步，身体继续向前倾移，巨大肩膀逐渐越过远方山峰。颈部向前伸展，头颅缓慢降低，面部不断靠近女子。胸前浓密长毛自然延迟摆动，巨大狐尾在远方云海中若隐若现，无需完整展示。白狐逐渐遮挡原本可见的天空和群山。山峰、悬崖、古松、女子位置保持固定，神兽通过真实身体位移改变遮挡关系。庞大身体遮挡部分阳光，一道宽阔柔和的阴影逐渐掠过山谷。产生一座拥有生命的山岳迎面走来的震撼感。山风增强，女子披风翻卷幅度加大。
+
+7—9秒｜遮天蔽日
+白狐将巨大头颅进一步向前俯下。双眼、鼻梁、胡须、面部毛发逐渐清晰，巨大狐脸逐渐占据整个天空，双耳、身体与尾巴自然超出画面边缘。琥珀色眼睛始终向下凝视女子。神兽靠近带来的气流最强，女子红色长披风被风高高托起、向画面左侧大幅舒展翻卷，马尾发带飞扬。女子始终站立于原来的悬崖位置，保持渺小，不产生任何后退动作，悬崖古松仍在画面中。
+
+9—10秒｜神明俯首
+准确、自然地到达上文结尾画面的构图。白狐巨大的面部遮蔽天空，深色鼻尖停留在女子前上方，保持自然空间距离，不发生身体接触。神兽停止向前移动。琥珀色眼睛安静凝视女子。保留轻微胡须颤动、毛发摆动与红色披风飘动。以巨大白狐和渺小红衣女子无声对视的震撼画面结束，女子仍在左下崖边，古松在左。
+
+白狐面部特征全程严格保持一致：修长凌厉的狐狸面部骨骼，狭长深邃的金色眼睛，精致暗金色哑光额纹，修长鼻梁，浓密银白色动物毛发。真实虹膜纹理，清晰瞳孔，自然眼球反射。毛发具有真实底层绒毛、外层针毛、自然毛束和丰富内部阴影。神兽全程睁眼，神情威严、古老、冷静。眼睑、睫毛、鼻尖和面部毛发保持干净。九条巨尾自然分布于身体后方，部分隐藏在山体与云海之后。
+
+东方古代红衣女侠，身材高挑，英姿飒爽。黑色高马尾、红色发带、深红色收腰长袍、黑色腰封、红色长披风。全程纯背影，绝不露脸。腰背挺拔，肩膀舒展，双脚固定在悬崖边缘。不转身、不行走、不后退、不跪拜。人物始终保持渺小，作为神兽体型的尺度参照。披风、马尾、发带、衣摆全程随风飞扬翻卷，是人物身上唯一的运动。
+
+全程一镜到底，禁止任何切镜。摄影机始终位于女子正后方远景，略低机位，基本固定，只允许极轻微前推，女子在画面中的大小基本不变。主要通过神兽自身的迈步、前移和俯首完成由远及近的尺度变化。保持前景悬崖、古松和红衣女子的位置与大小相对稳定。严格表现神兽穿过云层、越过山峰、遮挡背景、俯身靠近的物理过程。
+
+生成贯穿整个10秒的原创东方神话史诗电影配乐，恢宏、震撼、庄严、神圣。主要乐器：大型交响乐团、低沉铜管、法国圆号、厚重弦乐、东方祭祀大鼓、远古青铜巨钟、大规模无歌词男女混声合唱、神圣空灵的女声高音。宽广空间混响，深沉低频，宏伟交响层次。
+0—1秒：低沉地下轰鸣、远古男声无词合唱与低音弦乐同时进入，一声巨大青铜钟声回荡群山。
+1—4秒：前爪落下瞬间，东方大鼓、超低频重音与低沉铜管同时爆发，大规模无词合唱进入。
+4—7秒：法国圆号奏出庄严宏伟主旋律，厚重弦乐增强，男女混声合唱不断升高。
+7—9秒：交响乐达到最震撼高潮，强大铜管、恢宏弦乐、神圣合唱与空灵女声同时展开。
+9—10秒：神兽停止移动，打击乐收住，交响乐与合唱保持宏伟长和弦，低沉悠长青铜钟声留下余韵。
+环境音包括山风、松枝、瀑布、披风摆动、神兽沉重脚步与自然呼吸。背景音乐清晰饱满，环境音辅助。无对白、无旁白、无歌词、无现代流行音乐、无电子舞曲、无怪兽咆哮。保留史诗级无歌词合唱。
+
+禁止四只眼睛、重复眼睛、双脸叠化、眼睛残影、多余头颅、多余四肢、狐狸变脸、身体变形、毛发融化。
+禁止切镜、跳切、景别突变、场景切换、镜头快速推近、女子变大成前景、悬崖消失、古松出画。
+禁止额纹发光、额纹变成亮金火焰、眼睛发光、魔法粒子、闪电、爆炸、过度发光。
+禁止雪花、积雪、冰晶、睫毛颗粒、眼泪、鼻尖积雪、鼻孔白雾、喷气特效。
+禁止宠物狐狸、萨摩耶、白狼、卡通动物造型。
+禁止狐尾突然生长、分裂、融合和剧烈挥舞。
+禁止人物露脸、转身、行走、后退、跪拜、服装变化、披风静止不动。
+禁止山峰变形、岩石融化。
+禁止静态图片缩放、画面直接渐变、神兽凭空出现、瞬间移动。
+禁止镜头抖动、画面闪烁、字幕、文字、Logo和水印。
+
+第一秒，观众隐约察觉群山深处存在着某种生命。
+第三秒，巨大的前爪踏破云海。
+第六秒，观众真正意识到神兽不可思议的体型。
+第九秒，整个天空只剩下神明的面孔。
+而那个渺小的红衣女子，披风长发在风中飞扬，始终没有后退一步。</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top"></td>
+    <td width="33.3%" valign="top"></td>
+  </tr>
+</table>
+
+👉 **[仓库专题页 →](./topics/ancient-chinese-aesthetics.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://www.museaigen.com/zh/gallery/topics/ancient-chinese-aesthetics)**
+
+---
+
+## 🎬 舞蹈与动作表演（2）
 
 > 整理 AI 舞蹈编排、舞台跟拍与武打动作类提示词，强调肢体连贯性、节奏卡点与稳定运镜，适合短视频创作。
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/blonde-updo-sequin-dress-kpop-dance"><img src="./assets/thumbs/blonde-updo-sequin-dress-kpop-dance.jpg" alt="浅金盘发亮片礼服韩系高能热舞" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/blonde-updo-sequin-dress-kpop-dance">浅金盘发亮片礼服韩系高能热舞</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/fffli0208/status/2132001320924303666">x.com</a></sub><br/><sub>#人像 #舞蹈 #运动</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/blonde-updo-sequin-dress-kpop-dance"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>9:16竖屏，10秒，24FPS，138 BPM。固定手机平视机位，保持首帧半身构图及头顶五分之一留白，一镜到底。
+
+强锁首帧人物、五官、浅金色盘发、黑色亮片吊带礼服、身材及背景。
+
+0–1.5秒：右手掌心向前迅速推出，手掌保持空间位置，上半身向左侧快速移开，形成鲜明的悬停卡点，眼神直视镜头。
+
+1.5–3秒：右手释放回落，左前臂横于身前，胸肩向右侧快速旋开，随后流畅回正。
+
+3–5秒：双肩沿相反方向完成一次连续圆形律动，双臂自然垂落，头部随肩线轻盈换向，露出迷人的浅笑。
+
+5–6.5秒：右臂屈肘形成横向线条，肘部迅速抬高，手腕保持原高度，随即向斜上方伸展。
+
+6.5–8秒：上半身向左侧柔韧弯曲，左臂向侧方拉长，右臂自然收回，借助侧腰力量快速回正。
+
+8–10秒：左肩向下沉，左前臂迅速向外展开，右手五指收拢后向斜前方轻点一次，接流畅的胸肩旋动，持续热舞至最后一帧。
+
+全程138 BPM，性感、冷艳、热烈，快速卡点与柔美延展自然交替。动作富有张力，每组只执行一次，不循环前面的动作。
+
+双脚固定，骨盆稳定，仅上半身参与舞蹈。保持自然眨眼、眼神变化及真实皮肤纹理，礼服亮片随身体运动产生自然反光，肩带及领口保持稳定。
+
+禁止重复挥手、反复耸肩、循环绕臂、身体波浪循环、脚步移动、慢动作、机械卡顿、走光、变脸、变装及镜头移动。
+
+无音乐、音效、对白、说话口型、字幕及水印。</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/vietnamese-drum-beat-upper-body-dance"><img src="./assets/thumbs/vietnamese-drum-beat-upper-body-dance.jpg" alt="越南鼓点半身热舞" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/vietnamese-drum-beat-upper-body-dance">越南鼓点半身热舞</a></strong><br/>
@@ -999,7 +1096,6 @@
 无音乐、音效、对白、说话口型、字幕及水印。</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
     <td width="33.3%" valign="top"></td>
   </tr>
 </table>
@@ -1136,12 +1232,53 @@
 
 ---
 
-## 🎬 电影感剧情短片（4）
+## 🎬 电影感剧情短片（6）
 
 > 聚焦电影级叙事分镜、人物情绪张力与光影构图，涵盖悬疑、科幻、治愈等微电影短剧 AI 视频提示词。
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/cinematic-single-tear-snow-closeup"><img src="./assets/thumbs/cinematic-single-tear-snow-closeup.jpg" alt="雪中一滴泪：电影感极近情绪特写" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/cinematic-single-tear-snow-closeup">雪中一滴泪：电影感极近情绪特写</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/Yobert88ace/status/2132077102908457431">x.com</a></sub><br/><sub>#情绪特写 #电影感 #冬日雪景</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/cinematic-single-tear-snow-closeup"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>固定机位电影感16:9极近特写，连续10秒一镜到底。前3秒，她保持与首帧完全一致的低垂眼神，脸颊干燥，双唇静止，克制情绪。第3秒时，她仅抬眼直视镜头，与此同时一滴晶莹的泪水瞬间溢出下眼睑，顺着脸颊迅速滑落。眼神接触释放了泪水：随着双眼睁大，泪珠清晰地向下滚动，折射出明亮的侧光，半秒内滑落至鼻翼旁。她保持注视镜头，神情平静克制、难以捉摸，脸颊留下一道晶莹泪痕。无抽泣、无皱眉、无嘴唇动作、无新泪水，头部几乎不动。全程保持画面左侧明亮的暖光、黑色帽子、雀斑、细密飘雪及深绿背景。固定构图，无剪辑、无文字、无对白。</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/blue-hour-snow-mountain-cinematic-portrait"><img src="./assets/thumbs/blue-hour-snow-mountain-cinematic-portrait.jpg" alt="雪山蓝调时刻电影感人像" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/blue-hour-snow-mountain-cinematic-portrait">雪山蓝调时刻电影感人像</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/DrizzleNotes/status/2132303114103652691">x.com</a></sub><br/><sub>#电影感 #冬日雪景 #人像</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/blue-hour-snow-mountain-cinematic-portrait"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>【整体风格】 真人实拍的电影质感,35mm 胶片颗粒,16:9 宽银幕,雪山滑雪场日落后的蓝调时刻。深钴蓝的天空,地平线残留一缕粉紫色霞光,整体冷蓝色调,画面安静、克制,带着淡淡的怅惘与孤独。
+
+【人物设定】 一位年轻亚裔女子,黑色微卷的及腰长发,被风吹起,碎发拂过脸颊与嘴唇。头戴灰蓝色罗纹针织毛线帽,身穿浅灰蓝色蓬松羽绒外套,衣领高高立起,内搭同色针织围脖,颈间一条极细的项链。皮肤保留真实质感,可见细微毛孔与自然唇纹,不磨皮;因严寒,鼻尖、脸颊与嘴唇泛着淡淡的红,神情平静,不微笑。
+
+【场景环境】 积雪覆盖的山脊,远处是层叠的深蓝山峦与挂满积雪的针叶林。山谷中有一排稀疏的琥珀色灯火,右侧坡下有一座亮着暖光的木质山间小屋,旁边立着缆车支架。雪地泛着幽蓝的反光,空气里有细小的雪粉。
+
+【镜头一 0–4 秒】 中景,平视机位,人物位于画面中央偏右,身体微侧,脸转向镜头。轻微手持晃动,像有人站在她身旁拍摄。风吹起长发与衣领,她安静地望着镜头,眼神带着淡淡的疏离。
+
+【镜头二 4–8 秒】 她缓缓转头,变为侧脸,望向右侧的山谷与远处的灯火,镜头小幅跟拍。睫毛与下眼睑映出一线细长的天光,一缕发丝在风里飘向身后,山谷里的灯火在虚化中微微闪烁。
+
+【镜头三 8–12 秒】 她再次转回正面,镜头缓缓推近至近景特写,直视镜头。一缕碎发横过嘴唇,轻轻颤动,眼神平静而专注,眼眶带着微红与一层湿润的光。背景虚化,小屋的暖光化作柔和的光斑,最后在静默中缓缓定格。
+
+【光线色彩】 冷蓝色调打底,雪地漫反射补光,一侧脸颊偏亮、另一侧落入柔和阴影;暖色只留在小屋与山谷灯火、嘴唇与鼻尖。低饱和,暗部保留细节。
+
+【声音设计】 无台词、无配乐,仅有持续的风声、衣料摩擦声与极轻的呼吸声。
+
+【一致性要求】 全程人物面容、发型、毛线帽、外套与围脖保持一致,不变脸、不换装;发丝自然飘动,不穿模;背景山体、小屋与灯火位置稳定,画面无闪烁、无形变。
+
+【画质参数】 4K 照片级写实,浅景深,自然胶片颗粒,运镜缓慢平稳。
+
+负面提示词:
+美颜磨皮、过饱和、卡通感、文字水印、多余手指、脸部变形、人物换衣服、发丝穿模、画面闪烁</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/sanya-beach-white-dress-youth-film"><img src="./assets/thumbs/sanya-beach-white-dress-youth-film.jpg" alt="三亚海边白裙少女青春电影短片" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/sanya-beach-white-dress-youth-film">三亚海边白裙少女青春电影短片</a></strong><br/>
@@ -1162,6 +1299,8 @@
 【负面提示词】禁止换脸、五官漂移、瞳孔异常、双眼视线分叉、网红脸、过度磨皮、塑料皮肤、浓妆、夸张美颜、腹部隆起、身体比例异常、多余肢体、服装变色、肩带消失、衣料透明、头发穿透面部、头发凭空增生、强风失控、主动撩头发、突然大笑、刻意摆拍、挥手、说话、重复转头、循环动作、背景瞬移、海平线倾斜、静止海浪、过度虚化、夸张夕阳滤镜、频繁变焦、慢动作、卡通感、CG感、字幕、水印、黑边和贴纸。</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/southern-old-fishing-harbor-summer-stroll"><img src="./assets/thumbs/southern-old-fishing-harbor-summer-stroll.jpg" alt="南方老渔港夏日漫步" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/southern-old-fishing-harbor-summer-stroll">南方老渔港夏日漫步</a></strong><br/>
@@ -1202,8 +1341,6 @@
 避免：面部变形、手指畸形、水牛肢体扭曲、人物穿模、动作卡顿、画面闪烁、色彩过饱和、文字和水印。</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/forest-breeze-two-glances"><img src="./assets/thumbs/forest-breeze-two-glances.jpg" alt="林间微风中的两次对视" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/forest-breeze-two-glances">林间微风中的两次对视</a></strong><br/>
@@ -1359,8 +1496,6 @@
 排除静止背景、树影反复循环、树干弯曲、松树左右互换、行人突然转身抢镜。禁止慢动作定格、反复回放、连续闪白、旋转绕拍和无缘由的频繁变焦。保留自然的暗部和短暂的过曝。无字幕，无画幅黑边，无贴纸，无时间码、无水印、腹部隆起、孕妇、肚子凸出。</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>
 

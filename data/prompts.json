@@ -1,11 +1,11 @@
 {
   "siteUrl": "https://www.museaigen.com",
   "repoUrl": "https://github.com/museaigen/awesome-muse-prompts",
-  "generatedAt": "2026-12-14T02:49:41.026Z",
+  "generatedAt": "2026-12-14T08:40:00.462Z",
   "counts": {
-    "topics": 8,
-    "prompts": 84,
-    "videos": 77,
+    "topics": 9,
+    "prompts": 90,
+    "videos": 83,
     "images": 7
   },
   "topics": [
@@ -41,7 +41,7 @@
       "descriptionZh": "真实手机前置自拍与日常 Vlog 风格 AI 视频提示词合集，还原自然手持质感、微动作表情与生活化光影氛围。",
       "coverUrl": "https://img.museaigen.com/datasite/covers/42b8b723-a642-4c51-b0e6-a44f7cc2cc41.webp",
       "localCover": "assets/topics/selfie-vlog-video.jpg",
-      "count": 23,
+      "count": 25,
       "urlEn": "https://www.museaigen.com/gallery/topics/selfie-vlog-video",
       "urlZh": "https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video"
     },
@@ -58,14 +58,26 @@
       "urlZh": "https://www.museaigen.com/zh/gallery/topics/fashion-closeup-video"
     },
     {
+      "slug": "ancient-chinese-aesthetics",
+      "titleEn": "Ancient Chinese & Oriental Aesthetics",
+      "titleZh": "古风与东方美学",
+      "descriptionEn": "Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement.",
+      "descriptionZh": "精选汉服、仙侠、武侠与历史国风 AI 提示词案例，涵盖衣袂飘动、水墨意境与东方光影运镜，一键复制生成唯美国风大片。",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/8274e4df-cbd2-42af-bf8b-0f6df7d17744.webp",
+      "localCover": "assets/topics/ancient-chinese-aesthetics.jpg",
+      "count": 1,
+      "urlEn": "https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics",
+      "urlZh": "https://www.museaigen.com/zh/gallery/topics/ancient-chinese-aesthetics"
+    },
+    {
       "slug": "dance-choreography",
       "titleEn": "Dance & Choreography",
       "titleZh": "舞蹈与动作表演",
       "descriptionEn": "AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking.",
       "descriptionZh": "整理 AI 舞蹈编排、舞台跟拍与武打动作类提示词，强调肢体连贯性、节奏卡点与稳定运镜，适合短视频创作。",
-      "coverUrl": "https://img.museaigen.com/datasite/covers/54453368-d7de-4362-9d62-d0df80243468.webp",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/bd61c5dd-a332-4deb-ac6b-97457d5c01b5.webp",
       "localCover": "assets/topics/dance-choreography.jpg",
-      "count": 1,
+      "count": 2,
       "urlEn": "https://www.museaigen.com/gallery/topics/dance-choreography",
       "urlZh": "https://www.museaigen.com/zh/gallery/topics/dance-choreography"
     },
@@ -89,7 +101,7 @@
       "descriptionZh": "聚焦电影级叙事分镜、人物情绪张力与光影构图，涵盖悬疑、科幻、治愈等微电影短剧 AI 视频提示词。",
       "coverUrl": "https://img.museaigen.com/datasite/covers/680d908f-79cd-4015-aca2-acfd5b524552.webp",
       "localCover": "assets/topics/cinematic-story-drama.jpg",
-      "count": 4,
+      "count": 6,
       "urlEn": "https://www.museaigen.com/gallery/topics/cinematic-story-drama",
       "urlZh": "https://www.museaigen.com/zh/gallery/topics/cinematic-story-drama"
     },
@@ -107,6 +119,192 @@
     }
   ],
   "prompts": [
+    {
+      "slug": "golden-hour-hillside-walking-selfie-vlog",
+      "topicSlug": "selfie-vlog-video",
+      "kind": "video",
+      "modelId": "muse-video",
+      "modelName": "Muse Video",
+      "modelUrlEn": "https://www.museaigen.com/models/muse-video",
+      "modelUrlZh": "https://www.museaigen.com/zh/models/muse-video",
+      "tagsZh": [
+        "自拍Vlog",
+        "日落",
+        "生活实拍"
+      ],
+      "tagsEn": [
+        "Selfie Vlog",
+        "Sunset",
+        "Handheld"
+      ],
+      "ratio": "9:16",
+      "titleEn": "Golden Hour Hillside Walking Selfie Vlog",
+      "titleZh": "日落草坡漫步自拍Vlog",
+      "promptEn": "Raw candid iPhone front-camera selfie video, vertical 9:16 full-screen, handheld walking POV with natural footsteps shake, 10 seconds, 30fps. Strictly locking onto the exact face, identity, and details from the reference image: a young East Asian woman with an authentic unretouched face, natural skin texture, dark expressive eyes, soft rose-pink slightly parted lips, wispy choppy air bangs, and long straight jet-black hair, wearing a wrinkled pale pastel-pink collared button-down shirt with top buttons undone. Walking across an open grassy hillside at golden hour sunset, she holds her phone to record herself—starting with a frontal close-up selfie identical to the reference image, then extending her arm farther and lifting the camera higher into a wide high-angle downward shot showing her upper body and the sunlit grassy field behind her. Strong wind blows her long black hair and bangs dynamically, with loose strands frequently sweeping across and partially veiling her face. Warm low-angle sunset sunlight grazes her cheek, authentic smartphone sensor grain, stable facial identity, photorealistic. Ambient wind sound only, no speech or music.",
+      "promptZh": "原生态iPhone前置摄像头抓拍自拍视频，竖屏9:16全屏，手持行走POV视角，带有自然步伐晃动，10秒，30fps。严格锁定参考图中的人物面部、身份与细节：一位年轻的东亚女性，真实无修图的面容，自然肌肤纹理，深邃有神的黑眸，微张的柔和玫瑰粉唇，轻盈碎空气刘海，一头乌黑长直发，身穿一件微皱的淡粉色翻领纽扣衬衫，领口几颗扣子解开。黄金日落时分，她漫步在开阔的草坡上，手持手机自拍——开头为与参考图一致的正面特写自拍构图，随着向前行走，她将手臂伸得更远并举高镜头，转为广角高机位俯拍，展现她的上半身及身后被阳光洒满的草地。户外强风吹拂着她的长黑发与刘海，发丝动态飞扬，碎发频频拂过并半遮面庞。温暖的低角度落日余晖轻抚她的脸颊，真实智能手机传感器噪点，面部身份稳定，写实画质。仅保留自然风声环境音，无人声或音乐。",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/706b4c6b-db79-401f-8ed9-31abf7944cea.webp",
+      "localThumb": "assets/thumbs/golden-hour-hillside-walking-selfie-vlog.jpg",
+      "resultUrl": "https://img.museaigen.com/datasite/results/videos/71528cd8-f051-47c7-a0ea-a7346cc498cc.mp4",
+      "sourceUrl": "https://x.com/zaihexx/status/2132105762319007861",
+      "urlEn": "https://www.museaigen.com/gallery/golden-hour-hillside-walking-selfie-vlog",
+      "urlZh": "https://www.museaigen.com/zh/gallery/golden-hour-hillside-walking-selfie-vlog",
+      "updatedAt": "2026-12-14T08:32:06.581Z"
+    },
+    {
+      "slug": "cinematic-single-tear-snow-closeup",
+      "topicSlug": "cinematic-story-drama",
+      "kind": "video",
+      "modelId": "muse-video",
+      "modelName": "Muse Video",
+      "modelUrlEn": "https://www.museaigen.com/models/muse-video",
+      "modelUrlZh": "https://www.museaigen.com/zh/models/muse-video",
+      "tagsZh": [
+        "情绪特写",
+        "电影感",
+        "冬日雪景"
+      ],
+      "tagsEn": [
+        "Close-Up",
+        "Cinematic",
+        "Winter Snow"
+      ],
+      "ratio": "16:9",
+      "titleEn": "Cinematic Single Tear Extreme Close-Up in Snow",
+      "titleZh": "雪中一滴泪：电影感极近情绪特写",
+      "promptEn": "Locked 16:9 cinematic extreme close-up, 10 continuous seconds. For the first 3 seconds, her downcast eyes remain exactly as in the first frame—dry cheeks, still lips, holding it together. At 3 seconds, she raises only her eyes to meet the camera as a single bright tear instantly spills over her lower eyelid and races down her cheek in the same motion. Eye contact releases the tear; it visibly rolls down as her eyes widen, catching the bright side light and reaching the side of her nose within half a second. She holds the camera's gaze with a quiet, composed, unreadable expression and one glistening tear track. No sobbing, frowning, lip movement, or new tears; her head barely moves. Maintain the bright warm light from frame left, black cap, freckles, fine blowing snow, and dark green background throughout. Fixed framing, no cuts, text, or speech.",
+      "promptZh": "固定机位电影感16:9极近特写，连续10秒一镜到底。前3秒，她保持与首帧完全一致的低垂眼神，脸颊干燥，双唇静止，克制情绪。第3秒时，她仅抬眼直视镜头，与此同时一滴晶莹的泪水瞬间溢出下眼睑，顺着脸颊迅速滑落。眼神接触释放了泪水：随着双眼睁大，泪珠清晰地向下滚动，折射出明亮的侧光，半秒内滑落至鼻翼旁。她保持注视镜头，神情平静克制、难以捉摸，脸颊留下一道晶莹泪痕。无抽泣、无皱眉、无嘴唇动作、无新泪水，头部几乎不动。全程保持画面左侧明亮的暖光、黑色帽子、雀斑、细密飘雪及深绿背景。固定构图，无剪辑、无文字、无对白。",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/af8de3eb-0191-4a50-8f7d-81a70240a2c8.webp",
+      "localThumb": "assets/thumbs/cinematic-single-tear-snow-closeup.jpg",
+      "resultUrl": "https://img.museaigen.com/datasite/results/videos/b7b3a9b8-e149-4dd4-975f-57244c23ef14.mp4",
+      "sourceUrl": "https://x.com/Yobert88ace/status/2132077102908457431",
+      "urlEn": "https://www.museaigen.com/gallery/cinematic-single-tear-snow-closeup",
+      "urlZh": "https://www.museaigen.com/zh/gallery/cinematic-single-tear-snow-closeup",
+      "updatedAt": "2026-12-14T08:29:49.914Z"
+    },
+    {
+      "slug": "nine-tailed-white-fox-red-clad-swordswoman",
+      "topicSlug": "ancient-chinese-aesthetics",
+      "kind": "video",
+      "modelId": "muse-video",
+      "modelName": "Muse Video",
+      "modelUrlEn": "https://www.museaigen.com/models/muse-video",
+      "modelUrlZh": "https://www.museaigen.com/zh/models/muse-video",
+      "tagsZh": [
+        "电影感",
+        "东方美学",
+        "上古神话"
+      ],
+      "tagsEn": [
+        "Cinematic",
+        "Oriental Aesthetics",
+        "Ancient Mythology"
+      ],
+      "ratio": "9:16",
+      "titleEn": "Nine-Tailed White Fox Bows to Red-Clad Swordswoman",
+      "titleZh": "青丘九尾白狐俯首红衣女侠",
+      "promptEn": "Duration: 10s | Aspect ratio: 9:16 vertical | Resolution: 1080×1920 | Frame rate: 24fps | Count: 1 | Shots: 1 continuous one-take | Camera: Low-angle, mostly static wide shot behind the woman with only a very slight slow push-in | Style: Ancient Chinese mythology, realistic epic cinema | Motion: Medium-high, emphasizing the deity beast's physical displacement | Character consistency: High | Stability: High | Audio-video sync: On | BGM: On | SFX: On | Smart prompt rewrite: Off | Subtitles: Off | Narration: Off.\n\nOpening Frame: Vertical shot. Bottom-left: a steep cliff ledge jutting above a sea of clouds; a tiny red-clad swordswoman stands at the edge in pure back view (~8% of frame height, lower-left quarter). Left of the cliff: a gnarled ancient pine stretching toward the upper-left. Midground & background: layered Chinese sandstone peak forests rising from vast flowing clouds, with a thin waterfall cascading down a distant mountain. High in the distant mist between two peaks, a pair of narrow amber-gold eyes and hints of silver-white fur emerge; the rest of the body is hidden behind clouds and mountains. Warm sunlight from upper-right; blue-gray mountain shadows, warm white clouds; her deep red robe is the sole strong color focal point.\n\nEnding Frame: A colossal nine-tailed white fox's face fills over the top two-thirds of the sky: sleek, sharp fox bone structure, narrow deep amber-gold eyes gazing down, a delicate matte dark-gold forehead mark, long nose bridge, dense silver-white fur, and a black nose tip hovering just above and ahead of the woman without touching. She remains tiny on the bottom-left cliff edge, ancient pine on the left, her red cloak lifted high to the left by the wind.\n\nCore Rules:\n1. Only one fox face and one pair of eyes throughout. The faint eyes in the opening mist are the fox's own eyes, continuously scaling up and moving forward as the face emerges—no second pair of eyes, no double-face dissolve, no ghosting, duplication, or misalignment. Only one matte dark-gold forehead mark—no glowing or bright golden flames.\n2. No cuts, jump cuts, sudden shot-size changes, or scene switches. Camera-to-woman distance stays nearly constant; she stays tiny (7%–10% frame height) on the bottom-left cliff. Cliff and left pine must remain in frame from start to finish. Scale change comes solely from the fox approaching, never from zooming in on the woman. Ending composition matches the ending frame above.\n3. Her cloak and hair move continuously in the wind: long red cloak lifted high to the left, billowing and rippling; high black ponytail and red hair ribbon streaming; hem and sleeves fluttering. Wind intensifies as the fox nears, peaking at 7–9s. Her feet stay planted on the cliff edge—posture upright, no stepping back, turning, or walking.\n\nSynopsis: Atop a sheer cliff, a heroic red-clad swordswoman faces a vast sea of clouds and towering peaks alone. Between two distant peaks hides a mountain-sized ancient nine-tailed white fox. It slowly emerges from the mist, stepping a massive forepaw into the clouds, crossing the peaks, and lowering its colossal head toward her. As it approaches, its true scale fills the sky. She never retreats, cloak and hair whipping in the mountain wind. Emphasize extreme scale contrast, megalophobic visual pressure, and the sacred awe of an ancient deity descending.\n\nVisual Style: Ancient Chinese mythology, authentic cinema photography, film-grade creature VFX. Deep Chinese sandstone peak forest (Zhangjiajie-inspired), gnarled pine, sheer cliff, vertical waterfall, vast cloud sea. Natural warm sunlight from upper-right; rich tonal layers of blue-gray rock shadows, silver-white fur, and warm white clouds. Realistic atmospheric perspective, volumetric clouds, fine rock textures, real animal fur, physically accurate light and shadow. Deep red attire as the sole strong color accent. Avoid oversaturation, oversharpening, plastic textures, or cheap game VFX.\n\nTimeline:\n0–1s | Deity Hidden in Clouds: Start strictly from the opening frame. Steep flanking peaks dominate; thick clouds drift through valleys. Deep in distant mist, only a pair of narrow amber-gold eyes and faint silver-white fur appear—the fox's only eyes, already open and gazing at the woman. Back to camera, her ponytail, ribbon, and cloak whip left in the wind. Foreground pine sways slightly; distant waterfall falls naturally.\n1–4s | Colossal Beast Treads Clouds: The hidden nine-tailed white fox moves forward. The same face and eyes emerge and enlarge continuously—no second face. A massive white forepaw lifts slowly from the clouds, strides forward, and lands heavily in the valley cloud sea. Scapula, joints, chest, and weight shift realistically with immense mass, inertia, and muscle motion. Impact parts the clouds naturally to both sides. Nose bridge, ears, forehead, and thick chest mane gradually appear, body still partially obscured by peaks. Her cloak and ribbon keep whipping left.\n4–7s | Lord of Ten Thousand Peaks: Finishing the heavy step, the fox leans forward, massive shoulders rising over distant peaks. Neck extends, head lowers slowly, face drawing closer. Thick chest fur sways with natural lag; huge fox tails loom faintly in distant clouds (no need to show fully). The fox blocks more sky and peaks. Mountains, cliff, pine, and woman stay fixed; occlusion changes via the beast's real movement. Its bulk blocks sunlight, casting a broad soft shadow across the valley—like a living mountain walking forward. Wind strengthens; her cloak billows harder.\n7–9s | Blotting Out the Sky: The fox lowers its colossal head further. Eyes, nose bridge, whiskers, and facial fur sharpen as the huge face fills the sky; ears, body, and tails extend naturally out of frame. Amber eyes gaze down steadily. Airflow peaks—her red cloak lifts high and streams wide to the left, ponytail and ribbon flying. She stays tiny and planted on the cliff, never retreating; cliff and pine remain in frame.\n9–10s | The Deity Bows: Arrive naturally at the ending frame. The massive fox face fills the sky, dark nose tip hovering above and ahead of the woman with clear air space, no contact. Movement stops. Amber eyes gaze quietly. Subtle whisker twitch, fur sway, and red cloak flutter remain. Ends on the awe-inspiring silent stare between colossal white fox and tiny red-clad woman, cliff at bottom-left, pine on left.\n\nCreature Consistency: Strictly consistent fox face: sleek sharp bone structure, narrow deep golden eyes, delicate matte dark-gold forehead mark, long nose bridge, dense silver-white fur. Real iris texture, sharp pupils, natural eye reflections. Fur has undercoat, guard hairs, natural clumps, and deep internal shadows. Eyes open throughout; majestic, ancient, calm expression. Clean eyelids, lashes, nose tip, and facial fur. Nine huge tails trail naturally behind, partly hidden by mountains and clouds.\n\nCharacter Consistency: Ancient Chinese red-clad swordswoman, tall and heroic. High black ponytail, red hair ribbon, deep red cinched robe, black waist sash, long red cloak. Pure back view throughout, never showing her face. Upright posture, squared shoulders, feet planted on the cliff edge. No turning, walking, retreating, or kneeling. Stays tiny as a scale reference. Cloak, ponytail, ribbon, and hem whipping in the wind are her only motions.\n\nCamera: Single continuous take, no cuts. Camera stays in a slightly low-angle wide shot directly behind the woman, nearly static with only a very slight push-in; her size stays nearly constant. Scale shift comes from the beast stepping, advancing, and bowing. Keep foreground cliff, pine, and woman stable. Strictly depict the physical process of passing clouds, crossing peaks, occluding the background, and leaning down.\n\nAudio & Music: Original 10s epic ancient Chinese mythological film score—grand, awe-inspiring, solemn, sacred. Instruments: large symphony orchestra, deep brass, French horns, heavy strings, ancient Chinese ritual drums, colossal ancient bronze bell, large wordless mixed choir, ethereal sacred soprano. Wide spatial reverb, deep sub-bass, rich orchestral layers.\n0–1s: Deep subterranean rumble, ancient wordless male choir, and low strings enter; a massive bronze bell echoes across the peaks.\n1–4s: On paw impact, ritual drums, sub-bass hits, and deep brass erupt; large wordless choir enters.\n4–7s: French horns play a solemn grand main theme; heavy strings swell; mixed choir rises.\n7–9s: Full orchestral climax with powerful brass, soaring strings, sacred choir, and ethereal soprano.\n9–10s: Beast halts; percussion drops out; orchestra and choir hold a grand sustained chord as a deep bronze bell lingers.\nAmbient SFX: mountain wind, pine branches, waterfall, flapping cloak, heavy footsteps, natural breathing. Clear, full BGM supported by ambient SFX. No dialogue, narration, lyrics, modern pop, EDM, or monster roars. Keep epic wordless choir.\n\nNegative Prompt: No four eyes, duplicate eyes, double-face dissolve, eye afterimages, extra heads/limbs, face morphing, body distortion, melting fur. No cuts, jump cuts, sudden shot-size changes, scene switches, fast zoom-in, woman growing into foreground, cliff vanishing, pine leaving frame. No glowing forehead mark, bright golden flame mark, glowing eyes, magic particles, lightning, explosions, excessive glow. No snowflakes, snow, ice crystals, lash particles, tears, snow on nose, nostril mist, steam jets. No pet fox, Samoyed, white wolf, cartoon animals. No tails suddenly growing, splitting, merging, or thrashing. No showing face, turning, walking, retreating, kneeling, outfit changes, static cloak. No deforming peaks or melting rocks. No static image scaling, cross-fades, teleportation, or popping in. No camera shake, flicker, subtitles, text, logos, or watermarks.\n\nPacing: 1s: viewers sense a presence deep in the peaks. 3s: a massive forepaw breaks the cloud sea. 6s: the beast's impossible scale sinks in. 9s: the deity's face fills the entire sky—while the tiny red-clad woman, cloak and hair whipping in the wind, never takes a step back.",
+      "promptZh": "视频时长：10秒\n画面比例：9:16竖屏\n目标分辨率：1080×1920\n目标帧率：24fps\n生成数量：1条\n镜头数量：1个连续长镜头，全程一镜到底\n运镜方式：低机位，摄影机基本固定在女子身后远景位置，只允许极轻微缓慢前推\n画面风格：东方上古神话、写实史诗电影\n运动幅度：中高，强调神兽的真实空间位移\n角色一致性：高\n画面稳定性：高\n音视频同步：开启\n背景音乐：开启\n环境音效：开启\n智能提示词改写：关闭\n字幕：关闭\n旁白：关闭\n\n竖屏画面。左下角是一块突出于云海之上的陡峭悬崖平台，崖边站着一位渺小的红衣女侠纯背影，身高约为画面高度的8%，位于画面左下方约四分之一处。悬崖左侧有一棵苍劲弯曲的古松，枝叶伸向画面左上方。画面中景和远景是层层叠叠的中国砂岩峰林，陡峭石峰从浩瀚云海中拔起，云雾在山谷间流动，一道细瀑布从远山垂落。画面上方远处两座山峰之间的云雾深处，隐约露出一双狭长的琥珀金色眼睛和少量银白毛发，其余身体完全藏在云雾与群山之后。暖色阳光从右上方照射，山体呈青灰色阴影，云层暖白，女子深红衣袍是画面唯一强烈的色彩焦点。\n\n一尊巨大无比的九尾白狐的面孔占满整个画面上部三分之二以上的天空：修长凌厉的狐狸面部骨骼，狭长深邃的琥珀金色眼睛向下凝视，额头中央一枚精致的暗金色哑光纹饰，修长鼻梁，浓密银白色毛发，黑色鼻尖停留在画面下方、女子头顶前上方，保持一小段空气距离不接触。女子仍渺小地站在左下角悬崖边缘，古松仍在画面左侧，红色披风被风向左高高托起。\n\n1. 全程只有一张狐脸、一对眼睛。开场云雾中隐约的双眼就是白狐本人的眼睛，同一双眼睛随狐脸显形连续放大、连续移动，禁止出现第二对眼睛，禁止双脸叠化，禁止旧眼睛残影与新脸同时存在，禁止眼睛复制、错位、增生。额纹只有一枚，暗金色哑光，禁止发光、禁止变成亮金色火焰。\n2. 全程禁止切镜、跳切、景别突变、场景切换。摄影机与女子的距离基本不变，女子从头到尾保持渺小，身高约为画面高度的7%—10%，始终站在左下角悬崖边缘。悬崖和左侧古松从第一帧到最后一帧都必须留在画面里，禁止出画。画面尺度变化只能来自白狐自己走近，禁止靠镜头推近把女子放大。结尾构图对齐上文结尾画面：狐脸占满天空上部，女子渺小站在左下崖边，古松在左。\n3. 女子的披风和头发全程随风动起来：红色长披风向画面左侧高高托起、连续翻卷、波浪起伏、形状不断变化；黑色高马尾、红色发带在空中飞扬飘舞；衣摆袖口随风摆动。风力随白狐逼近逐渐增强，7—9秒最强。女子本人双脚钉在崖边，身体挺拔不动，不后退、不转身、不行走。\n\n万丈悬崖之上，一位英姿飒爽的红衣女侠，独自面对浩瀚云海与巍峨群山。\n远方两座山峰之间，隐藏着一尊体型堪比山脉的上古九尾白狐。\n白狐从云雾深处缓缓走来，巨大的前爪踏入云海，身体逐渐越过群山，最终将庞大的头颅俯向悬崖上的女子。\n随着神兽不断逼近，它的真实体型逐渐显露，最终整个天空都被它的面孔占据。\n女子始终没有后退一步，披风长发在山风中猎猎飞扬。\n强调极端尺度反差、巨物逼近的视觉压迫感、远古神灵降临的神圣感。\n\n东方上古神话，真实电影摄影质感，电影工业级生物视觉特效。\n极具纵深感的中国砂岩峰林地貌，参考张家界群山、苍劲古松、万丈悬崖、垂直瀑布与浩瀚云海。\n自然暖色阳光从右上方照射，青灰色山体阴影、银白色神兽毛发与暖白色云层形成丰富的光影层次。\n真实空气透视、自然体积云、细腻岩石纹理、真实动物毛发、符合物理规律的光线与阴影。\n深红色人物服装是整个画面中唯一强烈的色彩焦点。\n避免过度鲜艳、过度锐化、塑料质感和廉价游戏特效。\n\n0—1秒｜云海藏神\n严格从上文开场画面开始。两侧陡峭山峰占据主要画面，浓厚云层在山谷间缓慢流动。远方云雾深处，仅隐约露出一双狭长的琥珀金色眼睛与少量银白毛发——只有这一对眼睛，它就是白狐本人的眼睛。神兽已经睁开双眼，凝视悬崖上的红衣女子。女子背对镜头，黑色高马尾、红色发带与长披风随风向左飘扬翻卷。前景古松轻微摆动，远方瀑布自然垂落。\n\n1—4秒｜巨兽踏云\n隐藏在群山之间的九尾白狐开始向前移动。同一张狐脸、同一对眼睛从云雾中连续显形放大，不出现第二张脸。一只巨大白色前爪从云层中缓慢抬起，向前迈出，随后沉重地落入山谷云海。肩胛骨、前肢关节、胸腔与身体重心真实联动，动作具有巨大的重量感、惯性与真实肌肉运动。前爪落下瞬间，云层受气流扰动向左右自然散开。白狐鼻梁、双耳、额头和浓密胸前鬃毛逐渐显露，巨大身体仍被部分山峰遮挡。女子披风发带持续向左飞扬。\n\n4—7秒｜万山之主白狐完成沉重的一步，身体继续向前倾移，巨大肩膀逐渐越过远方山峰。颈部向前伸展，头颅缓慢降低，面部不断靠近女子。胸前浓密长毛自然延迟摆动，巨大狐尾在远方云海中若隐若现，无需完整展示。白狐逐渐遮挡原本可见的天空和群山。山峰、悬崖、古松、女子位置保持固定，神兽通过真实身体位移改变遮挡关系。庞大身体遮挡部分阳光，一道宽阔柔和的阴影逐渐掠过山谷。产生一座拥有生命的山岳迎面走来的震撼感。山风增强，女子披风翻卷幅度加大。\n\n7—9秒｜遮天蔽日\n白狐将巨大头颅进一步向前俯下。双眼、鼻梁、胡须、面部毛发逐渐清晰，巨大狐脸逐渐占据整个天空，双耳、身体与尾巴自然超出画面边缘。琥珀色眼睛始终向下凝视女子。神兽靠近带来的气流最强，女子红色长披风被风高高托起、向画面左侧大幅舒展翻卷，马尾发带飞扬。女子始终站立于原来的悬崖位置，保持渺小，不产生任何后退动作，悬崖古松仍在画面中。\n\n9—10秒｜神明俯首\n准确、自然地到达上文结尾画面的构图。白狐巨大的面部遮蔽天空，深色鼻尖停留在女子前上方，保持自然空间距离，不发生身体接触。神兽停止向前移动。琥珀色眼睛安静凝视女子。保留轻微胡须颤动、毛发摆动与红色披风飘动。以巨大白狐和渺小红衣女子无声对视的震撼画面结束，女子仍在左下崖边，古松在左。\n\n白狐面部特征全程严格保持一致：修长凌厉的狐狸面部骨骼，狭长深邃的金色眼睛，精致暗金色哑光额纹，修长鼻梁，浓密银白色动物毛发。真实虹膜纹理，清晰瞳孔，自然眼球反射。毛发具有真实底层绒毛、外层针毛、自然毛束和丰富内部阴影。神兽全程睁眼，神情威严、古老、冷静。眼睑、睫毛、鼻尖和面部毛发保持干净。九条巨尾自然分布于身体后方，部分隐藏在山体与云海之后。\n\n东方古代红衣女侠，身材高挑，英姿飒爽。黑色高马尾、红色发带、深红色收腰长袍、黑色腰封、红色长披风。全程纯背影，绝不露脸。腰背挺拔，肩膀舒展，双脚固定在悬崖边缘。不转身、不行走、不后退、不跪拜。人物始终保持渺小，作为神兽体型的尺度参照。披风、马尾、发带、衣摆全程随风飞扬翻卷，是人物身上唯一的运动。\n\n全程一镜到底，禁止任何切镜。摄影机始终位于女子正后方远景，略低机位，基本固定，只允许极轻微前推，女子在画面中的大小基本不变。主要通过神兽自身的迈步、前移和俯首完成由远及近的尺度变化。保持前景悬崖、古松和红衣女子的位置与大小相对稳定。严格表现神兽穿过云层、越过山峰、遮挡背景、俯身靠近的物理过程。\n\n生成贯穿整个10秒的原创东方神话史诗电影配乐，恢宏、震撼、庄严、神圣。主要乐器：大型交响乐团、低沉铜管、法国圆号、厚重弦乐、东方祭祀大鼓、远古青铜巨钟、大规模无歌词男女混声合唱、神圣空灵的女声高音。宽广空间混响，深沉低频，宏伟交响层次。\n0—1秒：低沉地下轰鸣、远古男声无词合唱与低音弦乐同时进入，一声巨大青铜钟声回荡群山。\n1—4秒：前爪落下瞬间，东方大鼓、超低频重音与低沉铜管同时爆发，大规模无词合唱进入。\n4—7秒：法国圆号奏出庄严宏伟主旋律，厚重弦乐增强，男女混声合唱不断升高。\n7—9秒：交响乐达到最震撼高潮，强大铜管、恢宏弦乐、神圣合唱与空灵女声同时展开。\n9—10秒：神兽停止移动，打击乐收住，交响乐与合唱保持宏伟长和弦，低沉悠长青铜钟声留下余韵。\n环境音包括山风、松枝、瀑布、披风摆动、神兽沉重脚步与自然呼吸。背景音乐清晰饱满，环境音辅助。无对白、无旁白、无歌词、无现代流行音乐、无电子舞曲、无怪兽咆哮。保留史诗级无歌词合唱。\n\n禁止四只眼睛、重复眼睛、双脸叠化、眼睛残影、多余头颅、多余四肢、狐狸变脸、身体变形、毛发融化。\n禁止切镜、跳切、景别突变、场景切换、镜头快速推近、女子变大成前景、悬崖消失、古松出画。\n禁止额纹发光、额纹变成亮金火焰、眼睛发光、魔法粒子、闪电、爆炸、过度发光。\n禁止雪花、积雪、冰晶、睫毛颗粒、眼泪、鼻尖积雪、鼻孔白雾、喷气特效。\n禁止宠物狐狸、萨摩耶、白狼、卡通动物造型。\n禁止狐尾突然生长、分裂、融合和剧烈挥舞。\n禁止人物露脸、转身、行走、后退、跪拜、服装变化、披风静止不动。\n禁止山峰变形、岩石融化。\n禁止静态图片缩放、画面直接渐变、神兽凭空出现、瞬间移动。\n禁止镜头抖动、画面闪烁、字幕、文字、Logo和水印。\n\n第一秒，观众隐约察觉群山深处存在着某种生命。\n第三秒，巨大的前爪踏破云海。\n第六秒，观众真正意识到神兽不可思议的体型。\n第九秒，整个天空只剩下神明的面孔。\n而那个渺小的红衣女子，披风长发在风中飞扬，始终没有后退一步。",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/8274e4df-cbd2-42af-bf8b-0f6df7d17744.webp",
+      "localThumb": "assets/thumbs/nine-tailed-white-fox-red-clad-swordswoman.jpg",
+      "resultUrl": "https://img.museaigen.com/datasite/results/videos/81cce6e0-bab2-44cd-ac82-be5a3773336b.mp4",
+      "sourceUrl": "https://x.com/Soutine_sayno/status/2132235849907519899",
+      "urlEn": "https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman",
+      "urlZh": "https://www.museaigen.com/zh/gallery/nine-tailed-white-fox-red-clad-swordswoman",
+      "updatedAt": "2026-12-14T08:28:38.785Z"
+    },
+    {
+      "slug": "blonde-updo-sequin-dress-kpop-dance",
+      "topicSlug": "dance-choreography",
+      "kind": "video",
+      "modelId": "muse-video",
+      "modelName": "Muse Video",
+      "modelUrlEn": "https://www.museaigen.com/models/muse-video",
+      "modelUrlZh": "https://www.museaigen.com/zh/models/muse-video",
+      "tagsZh": [
+        "人像",
+        "舞蹈",
+        "运动"
+      ],
+      "tagsEn": [
+        "Portrait",
+        "Dance",
+        "Action"
+      ],
+      "ratio": "9:16",
+      "titleEn": "Blonde Updo Sequin Dress K-Pop High-Energy Dance",
+      "titleZh": "浅金盘发亮片礼服韩系高能热舞",
+      "promptEn": "9:16 vertical, 10s, 24FPS, 138 BPM. Static eye-level smartphone camera, maintaining the first frame's half-body framing with one-fifth headroom, continuous single take.\n\nStrictly lock the subject, facial features, light blonde updo, black sequin slip dress, figure, and background from the first frame.\n\n0–1.5s: Right hand pushes forward palm-out, holding its position in space as the upper body snaps left, creating a sharp isolation hit; eyes locked on camera.\n\n1.5–3s: Right hand drops, left forearm crosses in front of the body, chest and shoulders twist sharply right, then smoothly return to center.\n\n3–5s: Shoulders roll in opposite circular motions, arms relaxed at sides, head turns lightly with the shoulder line, revealing a charming faint smile.\n\n5–6.5s: Right arm bends horizontally, elbow snaps up while the wrist stays level, then extends diagonally upward.\n\n6.5–8s: Upper body bends fluidly left, left arm elongates to the side, right arm pulls in naturally, snapping upright using core strength.\n\n8–10s: Left shoulder drops, left forearm flicks outward, right fingers gather for a quick diagonal-front tap, flowing into a chest-shoulder twist, dancing continuously to the final frame.\n\n138 BPM throughout; sexy, cool, and energetic, alternating crisp hits with fluid extensions. Dynamic movements, each sequence performed once without looping previous moves.\n\nFeet planted, pelvis stable, upper-body choreography only. Maintain natural blinking, gaze shifts, realistic skin texture, natural sequin reflections with movement, and stable straps and neckline.\n\nNo repetitive waving, repeated shrugs, looping arm circles, looping body waves, footwork, slow motion, robotic stiffness, wardrobe malfunctions, face morphing, outfit changes, or camera movement.\n\nNo music, sound effects, dialogue, lip-syncing, subtitles, or watermarks.",
+      "promptZh": "9:16竖屏，10秒，24FPS，138 BPM。固定手机平视机位，保持首帧半身构图及头顶五分之一留白，一镜到底。\n\n强锁首帧人物、五官、浅金色盘发、黑色亮片吊带礼服、身材及背景。\n\n0–1.5秒：右手掌心向前迅速推出，手掌保持空间位置，上半身向左侧快速移开，形成鲜明的悬停卡点，眼神直视镜头。\n\n1.5–3秒：右手释放回落，左前臂横于身前，胸肩向右侧快速旋开，随后流畅回正。\n\n3–5秒：双肩沿相反方向完成一次连续圆形律动，双臂自然垂落，头部随肩线轻盈换向，露出迷人的浅笑。\n\n5–6.5秒：右臂屈肘形成横向线条，肘部迅速抬高，手腕保持原高度，随即向斜上方伸展。\n\n6.5–8秒：上半身向左侧柔韧弯曲，左臂向侧方拉长，右臂自然收回，借助侧腰力量快速回正。\n\n8–10秒：左肩向下沉，左前臂迅速向外展开，右手五指收拢后向斜前方轻点一次，接流畅的胸肩旋动，持续热舞至最后一帧。\n\n全程138 BPM，性感、冷艳、热烈，快速卡点与柔美延展自然交替。动作富有张力，每组只执行一次，不循环前面的动作。\n\n双脚固定，骨盆稳定，仅上半身参与舞蹈。保持自然眨眼、眼神变化及真实皮肤纹理，礼服亮片随身体运动产生自然反光，肩带及领口保持稳定。\n\n禁止重复挥手、反复耸肩、循环绕臂、身体波浪循环、脚步移动、慢动作、机械卡顿、走光、变脸、变装及镜头移动。\n\n无音乐、音效、对白、说话口型、字幕及水印。",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/bd61c5dd-a332-4deb-ac6b-97457d5c01b5.webp",
+      "localThumb": "assets/thumbs/blonde-updo-sequin-dress-kpop-dance.jpg",
+      "resultUrl": "https://img.museaigen.com/datasite/results/videos/fc8e76c9-9b7b-419b-bced-ef03ffc45464.mp4",
+      "sourceUrl": "https://x.com/fffli0208/status/2132001320924303666",
+      "urlEn": "https://www.museaigen.com/gallery/blonde-updo-sequin-dress-kpop-dance",
+      "urlZh": "https://www.museaigen.com/zh/gallery/blonde-updo-sequin-dress-kpop-dance",
+      "updatedAt": "2026-12-14T08:27:21.736Z"
+    },
+    {
+      "slug": "blue-hour-snow-mountain-cinematic-portrait",
+      "topicSlug": "cinematic-story-drama",
+      "kind": "video",
+      "modelId": "muse-video",
+      "modelName": "Muse Video",
+      "modelUrlEn": "https://www.museaigen.com/models/muse-video",
+      "modelUrlZh": "https://www.museaigen.com/zh/models/muse-video",
+      "tagsZh": [
+        "电影感",
+        "冬日雪景",
+        "人像"
+      ],
+      "tagsEn": [
+        "Cinematic",
+        "Winter Snow",
+        "Portrait"
+      ],
+      "ratio": "16:9",
+      "titleEn": "Blue Hour Snow Mountain Cinematic Portrait",
+      "titleZh": "雪山蓝调时刻电影感人像",
+      "promptEn": "[Overall Style] Live-action cinematic feel, 35mm film grain, 16:9 widescreen, blue hour after sunset at a snow mountain ski resort. Deep cobalt blue sky with a lingering wisp of pinkish-purple afterglow on the horizon; cool blue tones, quiet, restrained, carrying faint melancholy and solitude.\n\n[Character] Young Asian woman with waist-length, slightly wavy black hair blown by the wind, loose strands brushing her cheeks and lips. Wearing a grey-blue ribbed knit beanie, light grey-blue puffy down jacket with a high popped collar, matching knit neck gaiter, and a delicate necklace. Realistic skin texture with fine pores and natural lip lines, no smoothing; nose tip, cheeks, and lips faintly flushed from the cold; calm expression, not smiling.\n\n[Environment] Snow-covered mountain ridge, layered deep blue distant peaks, and snow-laden coniferous forests. A sparse row of amber lights in the valley; on the lower right slope, a warm-lit wooden mountain cabin beside a ski lift tower. Faint blue reflections on the snow, fine snow powder in the air.\n\n[Shot 1: 0–4s] Medium shot, eye-level, subject slightly right of center, body angled slightly, face turned toward the camera. Subtle handheld shake, as if filmed by someone standing beside her. Wind blows her long hair and collar; she looks quietly at the camera with faint detachment.\n\n[Shot 2: 4–8s] She slowly turns her head into profile, gazing toward the right valley and distant lights, with a slight tracking pan. A thin line of skylight reflects on her lashes and lower eyelids, a strand of hair drifts behind her in the wind, and valley lights softly twinkle in the bokeh.\n\n[Shot 3: 8–12s] She turns back to face the camera as it slowly pushes in to a close-up, meeting her direct gaze. A loose strand of hair trembles across her lips; her eyes are calm and focused, slightly reddened with a moist sheen. Background blurs, turning the cabin's warm light into soft bokeh, before gently holding in silence.\n\n[Lighting & Color] Cool blue base tone with soft diffused bounce light from the snow; one cheek brighter, the other in soft shadow. Warm tones restricted to the cabin, valley lights, lips, and nose tip. Low saturation, preserved shadow detail.\n\n[Audio] No dialogue, no music; only continuous wind, rustling fabric, and very soft breathing.\n\n[Consistency] Consistent face, hairstyle, beanie, jacket, and neck gaiter throughout—no face-swapping or outfit changes; natural hair movement without clipping; stable background mountains, cabin, and lights; no flickering or distortion.\n\n[Quality] 4K photorealistic, shallow depth of field, natural film grain, slow and steady camera movement.\n\nNegative Prompt:\nbeauty filter, skin smoothing, oversaturated, cartoon, text watermark, extra fingers, facial distortion, outfit change, hair clipping, flickering",
+      "promptZh": "【整体风格】 真人实拍的电影质感,35mm 胶片颗粒,16:9 宽银幕,雪山滑雪场日落后的蓝调时刻。深钴蓝的天空,地平线残留一缕粉紫色霞光,整体冷蓝色调,画面安静、克制,带着淡淡的怅惘与孤独。\n\n【人物设定】 一位年轻亚裔女子,黑色微卷的及腰长发,被风吹起,碎发拂过脸颊与嘴唇。头戴灰蓝色罗纹针织毛线帽,身穿浅灰蓝色蓬松羽绒外套,衣领高高立起,内搭同色针织围脖,颈间一条极细的项链。皮肤保留真实质感,可见细微毛孔与自然唇纹,不磨皮;因严寒,鼻尖、脸颊与嘴唇泛着淡淡的红,神情平静,不微笑。\n\n【场景环境】 积雪覆盖的山脊,远处是层叠的深蓝山峦与挂满积雪的针叶林。山谷中有一排稀疏的琥珀色灯火,右侧坡下有一座亮着暖光的木质山间小屋,旁边立着缆车支架。雪地泛着幽蓝的反光,空气里有细小的雪粉。\n\n【镜头一 0–4 秒】 中景,平视机位,人物位于画面中央偏右,身体微侧,脸转向镜头。轻微手持晃动,像有人站在她身旁拍摄。风吹起长发与衣领,她安静地望着镜头,眼神带着淡淡的疏离。\n\n【镜头二 4–8 秒】 她缓缓转头,变为侧脸,望向右侧的山谷与远处的灯火,镜头小幅跟拍。睫毛与下眼睑映出一线细长的天光,一缕发丝在风里飘向身后,山谷里的灯火在虚化中微微闪烁。\n\n【镜头三 8–12 秒】 她再次转回正面,镜头缓缓推近至近景特写,直视镜头。一缕碎发横过嘴唇,轻轻颤动,眼神平静而专注,眼眶带着微红与一层湿润的光。背景虚化,小屋的暖光化作柔和的光斑,最后在静默中缓缓定格。\n\n【光线色彩】 冷蓝色调打底,雪地漫反射补光,一侧脸颊偏亮、另一侧落入柔和阴影;暖色只留在小屋与山谷灯火、嘴唇与鼻尖。低饱和,暗部保留细节。\n\n【声音设计】 无台词、无配乐,仅有持续的风声、衣料摩擦声与极轻的呼吸声。\n\n【一致性要求】 全程人物面容、发型、毛线帽、外套与围脖保持一致,不变脸、不换装;发丝自然飘动,不穿模;背景山体、小屋与灯火位置稳定,画面无闪烁、无形变。\n\n【画质参数】 4K 照片级写实,浅景深,自然胶片颗粒,运镜缓慢平稳。\n\n负面提示词:\n美颜磨皮、过饱和、卡通感、文字水印、多余手指、脸部变形、人物换衣服、发丝穿模、画面闪烁",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/1a0457ae-c7da-4089-bd0f-7ba02dac1808.webp",
+      "localThumb": "assets/thumbs/blue-hour-snow-mountain-cinematic-portrait.jpg",
+      "resultUrl": "https://img.museaigen.com/datasite/results/videos/ca1ffb4d-7286-4a62-ad12-1c5bacae958d.mp4",
+      "sourceUrl": "https://x.com/DrizzleNotes/status/2132303114103652691",
+      "urlEn": "https://www.museaigen.com/gallery/blue-hour-snow-mountain-cinematic-portrait",
+      "urlZh": "https://www.museaigen.com/zh/gallery/blue-hour-snow-mountain-cinematic-portrait",
+      "updatedAt": "2026-12-14T08:26:41.548Z"
+    },
+    {
+      "slug": "ferris-wheel-couple-selfie",
+      "topicSlug": "selfie-vlog-video",
+      "kind": "video",
+      "modelId": "muse-video",
+      "modelName": "Muse Video",
+      "modelUrlEn": "https://www.museaigen.com/models/muse-video",
+      "modelUrlZh": "https://www.museaigen.com/zh/models/muse-video",
+      "tagsZh": [
+        "人像",
+        "自拍Vlog",
+        "互动"
+      ],
+      "tagsEn": [
+        "Portrait",
+        "Selfie Vlog",
+        "Interactive"
+      ],
+      "ratio": "16:9",
+      "titleEn": "Ferris Wheel Couple Selfie",
+      "titleZh": "摩天轮情侣自拍",
+      "promptEn": "A couple riding a Ferris wheel, the guy holding a phone to take a selfie as the girl leans in close to the camera.",
+      "promptZh": "一对情侣坐摩天轮，男生拿手机自拍，女生凑近镜头",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/7ffdf75e-80c9-49f5-aca8-e1c8f5e4f0d6.webp",
+      "localThumb": "assets/thumbs/ferris-wheel-couple-selfie.jpg",
+      "resultUrl": "https://img.museaigen.com/datasite/results/videos/4ea4a2bb-9d4c-4f57-a709-749120e973a2.mp4",
+      "sourceUrl": "https://x.com/csyiji/status/2119340356924067916",
+      "urlEn": "https://www.museaigen.com/gallery/ferris-wheel-couple-selfie",
+      "urlZh": "https://www.museaigen.com/zh/gallery/ferris-wheel-couple-selfie",
+      "updatedAt": "2026-12-14T08:33:01.982Z"
+    },
     {
       "slug": "vietnamese-drum-beat-upper-body-dance",
       "topicSlug": "dance-choreography",

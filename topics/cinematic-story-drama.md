@@ -8,7 +8,7 @@
 
 Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts.
 
-**4** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
+**6** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
 
 </div>
 
@@ -16,6 +16,47 @@ Film-grade AI prompts focused on dramatic storytelling, expressive character act
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/cinematic-single-tear-snow-closeup"><img src="../assets/thumbs/cinematic-single-tear-snow-closeup.jpg" alt="Cinematic Single Tear Extreme Close-Up in Snow" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/cinematic-single-tear-snow-closeup">Cinematic Single Tear Extreme Close-Up in Snow</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/Yobert88ace/status/2132077102908457431">x.com</a></sub><br/><sub>#Close-Up #Cinematic #Winter Snow</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/cinematic-single-tear-snow-closeup"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Locked 16:9 cinematic extreme close-up, 10 continuous seconds. For the first 3 seconds, her downcast eyes remain exactly as in the first frame—dry cheeks, still lips, holding it together. At 3 seconds, she raises only her eyes to meet the camera as a single bright tear instantly spills over her lower eyelid and races down her cheek in the same motion. Eye contact releases the tear; it visibly rolls down as her eyes widen, catching the bright side light and reaching the side of her nose within half a second. She holds the camera's gaze with a quiet, composed, unreadable expression and one glistening tear track. No sobbing, frowning, lip movement, or new tears; her head barely moves. Maintain the bright warm light from frame left, black cap, freckles, fine blowing snow, and dark green background throughout. Fixed framing, no cuts, text, or speech.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/blue-hour-snow-mountain-cinematic-portrait"><img src="../assets/thumbs/blue-hour-snow-mountain-cinematic-portrait.jpg" alt="Blue Hour Snow Mountain Cinematic Portrait" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/blue-hour-snow-mountain-cinematic-portrait">Blue Hour Snow Mountain Cinematic Portrait</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/DrizzleNotes/status/2132303114103652691">x.com</a></sub><br/><sub>#Cinematic #Winter Snow #Portrait</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/blue-hour-snow-mountain-cinematic-portrait"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>[Overall Style] Live-action cinematic feel, 35mm film grain, 16:9 widescreen, blue hour after sunset at a snow mountain ski resort. Deep cobalt blue sky with a lingering wisp of pinkish-purple afterglow on the horizon; cool blue tones, quiet, restrained, carrying faint melancholy and solitude.
+
+[Character] Young Asian woman with waist-length, slightly wavy black hair blown by the wind, loose strands brushing her cheeks and lips. Wearing a grey-blue ribbed knit beanie, light grey-blue puffy down jacket with a high popped collar, matching knit neck gaiter, and a delicate necklace. Realistic skin texture with fine pores and natural lip lines, no smoothing; nose tip, cheeks, and lips faintly flushed from the cold; calm expression, not smiling.
+
+[Environment] Snow-covered mountain ridge, layered deep blue distant peaks, and snow-laden coniferous forests. A sparse row of amber lights in the valley; on the lower right slope, a warm-lit wooden mountain cabin beside a ski lift tower. Faint blue reflections on the snow, fine snow powder in the air.
+
+[Shot 1: 0–4s] Medium shot, eye-level, subject slightly right of center, body angled slightly, face turned toward the camera. Subtle handheld shake, as if filmed by someone standing beside her. Wind blows her long hair and collar; she looks quietly at the camera with faint detachment.
+
+[Shot 2: 4–8s] She slowly turns her head into profile, gazing toward the right valley and distant lights, with a slight tracking pan. A thin line of skylight reflects on her lashes and lower eyelids, a strand of hair drifts behind her in the wind, and valley lights softly twinkle in the bokeh.
+
+[Shot 3: 8–12s] She turns back to face the camera as it slowly pushes in to a close-up, meeting her direct gaze. A loose strand of hair trembles across her lips; her eyes are calm and focused, slightly reddened with a moist sheen. Background blurs, turning the cabin's warm light into soft bokeh, before gently holding in silence.
+
+[Lighting &amp; Color] Cool blue base tone with soft diffused bounce light from the snow; one cheek brighter, the other in soft shadow. Warm tones restricted to the cabin, valley lights, lips, and nose tip. Low saturation, preserved shadow detail.
+
+[Audio] No dialogue, no music; only continuous wind, rustling fabric, and very soft breathing.
+
+[Consistency] Consistent face, hairstyle, beanie, jacket, and neck gaiter throughout—no face-swapping or outfit changes; natural hair movement without clipping; stable background mountains, cabin, and lights; no flickering or distortion.
+
+[Quality] 4K photorealistic, shallow depth of field, natural film grain, slow and steady camera movement.
+
+Negative Prompt:
+beauty filter, skin smoothing, oversaturated, cartoon, text watermark, extra fingers, facial distortion, outfit change, hair clipping, flickering</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/sanya-beach-white-dress-youth-film"><img src="../assets/thumbs/sanya-beach-white-dress-youth-film.jpg" alt="Sanya Beach White Dress Youth Short Film" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/sanya-beach-white-dress-youth-film">Sanya Beach White Dress Youth Short Film</a></strong><br/>
@@ -36,6 +77,8 @@ Shot 3 | Second Eye Contact in Bright Skylight: Clean cut to a tighter facial cl
 [Negative Prompt] No face swapping, facial drift, abnormal pupils, misaligned gaze, influencer face, heavy skin smoothing, plastic skin, heavy makeup, exaggerated beauty filters, protruding belly, distorted proportions, extra limbs, outfit color shift, missing straps, transparent fabric, hair clipping through face, spontaneously growing hair, uncontrolled gale, manually brushing hair aside, sudden laughter, stiff posing, waving, speaking, repetitive head turning, looping motion, teleporting background, tilted horizon, frozen waves, excessive bokeh, heavy sunset filters, frequent zooming, slow motion, cartoon look, CG look, subtitles, watermarks, black bars, stickers.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll"><img src="../assets/thumbs/southern-old-fishing-harbor-summer-stroll.jpg" alt="Summer Stroll at an Old Southern Fishing Harbor" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll">Summer Stroll at an Old Southern Fishing Harbor</a></strong><br/>
@@ -76,8 +119,6 @@ Mood: serene, cozy, leisurely, healing — like a stretch of summer time slowed 
 Avoid: facial distortion, deformed fingers, twisted buffalo limbs, character clipping, stuttering motion, flickering frames, oversaturated colors, text and watermarks.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/forest-breeze-two-glances"><img src="../assets/thumbs/forest-breeze-two-glances.jpg" alt="Two Glances in the Forest Breeze" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/forest-breeze-two-glances">Two Glances in the Forest Breeze</a></strong><br/>
@@ -233,7 +274,5 @@ Avoid face-shape drift, pupil-size jumps, diverging eye lines, and excessive bea
 Exclude a static background, looping tree shadows, bending trunks, the pine swapping sides, and the passerby suddenly turning to steal the shot. No slow-motion freeze, repeated playback, consecutive white flashes, orbiting shots, or frequent unmotivated zooming. Preserve natural shadows and brief overexposure. No subtitles, no letterboxing, no stickers, no timecode, no watermark, no bulging abdomen, no pregnancy, no protruding belly.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>

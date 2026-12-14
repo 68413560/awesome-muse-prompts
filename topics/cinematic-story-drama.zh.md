@@ -8,7 +8,7 @@
 
 聚焦电影级叙事分镜、人物情绪张力与光影构图，涵盖悬疑、科幻、治愈等微电影短剧 AI 视频提示词。
 
-本专题共收录 **4** 条实测可用提示词，点击任意封面即可跳转官网播放高清效果并一键复刻。
+本专题共收录 **6** 条实测可用提示词，点击任意封面即可跳转官网播放高清效果并一键复刻。
 
 </div>
 
@@ -16,6 +16,47 @@
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/cinematic-single-tear-snow-closeup"><img src="../assets/thumbs/cinematic-single-tear-snow-closeup.jpg" alt="雪中一滴泪：电影感极近情绪特写" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/cinematic-single-tear-snow-closeup">雪中一滴泪：电影感极近情绪特写</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/Yobert88ace/status/2132077102908457431">x.com</a></sub><br/><sub>#情绪特写 #电影感 #冬日雪景</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/cinematic-single-tear-snow-closeup"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>固定机位电影感16:9极近特写，连续10秒一镜到底。前3秒，她保持与首帧完全一致的低垂眼神，脸颊干燥，双唇静止，克制情绪。第3秒时，她仅抬眼直视镜头，与此同时一滴晶莹的泪水瞬间溢出下眼睑，顺着脸颊迅速滑落。眼神接触释放了泪水：随着双眼睁大，泪珠清晰地向下滚动，折射出明亮的侧光，半秒内滑落至鼻翼旁。她保持注视镜头，神情平静克制、难以捉摸，脸颊留下一道晶莹泪痕。无抽泣、无皱眉、无嘴唇动作、无新泪水，头部几乎不动。全程保持画面左侧明亮的暖光、黑色帽子、雀斑、细密飘雪及深绿背景。固定构图，无剪辑、无文字、无对白。</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/blue-hour-snow-mountain-cinematic-portrait"><img src="../assets/thumbs/blue-hour-snow-mountain-cinematic-portrait.jpg" alt="雪山蓝调时刻电影感人像" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/blue-hour-snow-mountain-cinematic-portrait">雪山蓝调时刻电影感人像</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/DrizzleNotes/status/2132303114103652691">x.com</a></sub><br/><sub>#电影感 #冬日雪景 #人像</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/blue-hour-snow-mountain-cinematic-portrait"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>【整体风格】 真人实拍的电影质感,35mm 胶片颗粒,16:9 宽银幕,雪山滑雪场日落后的蓝调时刻。深钴蓝的天空,地平线残留一缕粉紫色霞光,整体冷蓝色调,画面安静、克制,带着淡淡的怅惘与孤独。
+
+【人物设定】 一位年轻亚裔女子,黑色微卷的及腰长发,被风吹起,碎发拂过脸颊与嘴唇。头戴灰蓝色罗纹针织毛线帽,身穿浅灰蓝色蓬松羽绒外套,衣领高高立起,内搭同色针织围脖,颈间一条极细的项链。皮肤保留真实质感,可见细微毛孔与自然唇纹,不磨皮;因严寒,鼻尖、脸颊与嘴唇泛着淡淡的红,神情平静,不微笑。
+
+【场景环境】 积雪覆盖的山脊,远处是层叠的深蓝山峦与挂满积雪的针叶林。山谷中有一排稀疏的琥珀色灯火,右侧坡下有一座亮着暖光的木质山间小屋,旁边立着缆车支架。雪地泛着幽蓝的反光,空气里有细小的雪粉。
+
+【镜头一 0–4 秒】 中景,平视机位,人物位于画面中央偏右,身体微侧,脸转向镜头。轻微手持晃动,像有人站在她身旁拍摄。风吹起长发与衣领,她安静地望着镜头,眼神带着淡淡的疏离。
+
+【镜头二 4–8 秒】 她缓缓转头,变为侧脸,望向右侧的山谷与远处的灯火,镜头小幅跟拍。睫毛与下眼睑映出一线细长的天光,一缕发丝在风里飘向身后,山谷里的灯火在虚化中微微闪烁。
+
+【镜头三 8–12 秒】 她再次转回正面,镜头缓缓推近至近景特写,直视镜头。一缕碎发横过嘴唇,轻轻颤动,眼神平静而专注,眼眶带着微红与一层湿润的光。背景虚化,小屋的暖光化作柔和的光斑,最后在静默中缓缓定格。
+
+【光线色彩】 冷蓝色调打底,雪地漫反射补光,一侧脸颊偏亮、另一侧落入柔和阴影;暖色只留在小屋与山谷灯火、嘴唇与鼻尖。低饱和,暗部保留细节。
+
+【声音设计】 无台词、无配乐,仅有持续的风声、衣料摩擦声与极轻的呼吸声。
+
+【一致性要求】 全程人物面容、发型、毛线帽、外套与围脖保持一致,不变脸、不换装;发丝自然飘动,不穿模;背景山体、小屋与灯火位置稳定,画面无闪烁、无形变。
+
+【画质参数】 4K 照片级写实,浅景深,自然胶片颗粒,运镜缓慢平稳。
+
+负面提示词:
+美颜磨皮、过饱和、卡通感、文字水印、多余手指、脸部变形、人物换衣服、发丝穿模、画面闪烁</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/sanya-beach-white-dress-youth-film"><img src="../assets/thumbs/sanya-beach-white-dress-youth-film.jpg" alt="三亚海边白裙少女青春电影短片" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/sanya-beach-white-dress-youth-film">三亚海边白裙少女青春电影短片</a></strong><br/>
@@ -36,6 +77,8 @@
 【负面提示词】禁止换脸、五官漂移、瞳孔异常、双眼视线分叉、网红脸、过度磨皮、塑料皮肤、浓妆、夸张美颜、腹部隆起、身体比例异常、多余肢体、服装变色、肩带消失、衣料透明、头发穿透面部、头发凭空增生、强风失控、主动撩头发、突然大笑、刻意摆拍、挥手、说话、重复转头、循环动作、背景瞬移、海平线倾斜、静止海浪、过度虚化、夸张夕阳滤镜、频繁变焦、慢动作、卡通感、CG感、字幕、水印、黑边和贴纸。</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/southern-old-fishing-harbor-summer-stroll"><img src="../assets/thumbs/southern-old-fishing-harbor-summer-stroll.jpg" alt="南方老渔港夏日漫步" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/southern-old-fishing-harbor-summer-stroll">南方老渔港夏日漫步</a></strong><br/>
@@ -76,8 +119,6 @@
 避免：面部变形、手指畸形、水牛肢体扭曲、人物穿模、动作卡顿、画面闪烁、色彩过饱和、文字和水印。</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/forest-breeze-two-glances"><img src="../assets/thumbs/forest-breeze-two-glances.jpg" alt="林间微风中的两次对视" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/forest-breeze-two-glances">林间微风中的两次对视</a></strong><br/>
@@ -233,7 +274,5 @@
 排除静止背景、树影反复循环、树干弯曲、松树左右互换、行人突然转身抢镜。禁止慢动作定格、反复回放、连续闪白、旋转绕拍和无缘由的频繁变焦。保留自然的暗部和短暂的过曝。无字幕，无画幅黑边，无贴纸，无时间码、无水印、腹部隆起、孕妇、肚子凸出。</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>

@@ -4,7 +4,7 @@
 
 **English · [简体中文](./README_ZH.md)**
 
-[![Try Online](https://img.shields.io/badge/Try%20Online-museaigen.com-7c3aed?style=for-the-badge)](https://www.museaigen.com) [![Prompts](https://img.shields.io/badge/Prompts-84-ec4899?style=for-the-badge)](https://www.museaigen.com/gallery) [![Videos](https://img.shields.io/badge/Videos-77-0ea5e9?style=for-the-badge)](https://www.museaigen.com/gallery) [![Images](https://img.shields.io/badge/Images-7-f59e0b?style=for-the-badge)](https://www.museaigen.com/gallery) [![Topics](https://img.shields.io/badge/Topics-8-3b82f6?style=for-the-badge)](https://www.museaigen.com/gallery) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
+[![Try Online](https://img.shields.io/badge/Try%20Online-museaigen.com-7c3aed?style=for-the-badge)](https://www.museaigen.com) [![Prompts](https://img.shields.io/badge/Prompts-90-ec4899?style=for-the-badge)](https://www.museaigen.com/gallery) [![Videos](https://img.shields.io/badge/Videos-83-0ea5e9?style=for-the-badge)](https://www.museaigen.com/gallery) [![Images](https://img.shields.io/badge/Images-7-f59e0b?style=for-the-badge)](https://www.museaigen.com/gallery) [![Topics](https://img.shields.io/badge/Topics-9-3b82f6?style=for-the-badge)](https://www.museaigen.com/gallery) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
 
 A curated, open-source collection of **Muse Video & Muse Image** AI prompts.<br/>Click any cover thumbnail to watch the full HD result on our website and launch the prompt in one click.
 
@@ -14,7 +14,25 @@ A curated, open-source collection of **Muse Video & Muse Image** AI prompts.<br/
 
 ---
 
-## 🗂️ Topic Collections (8)
+## 💖 Sponsors
+
+<table width="100%">
+  <tr>
+    <td width="150" align="center" valign="middle">
+      <a href="https://ai2key.com"><img src="./assets/sponsors/ai2key.png" alt="AI2Key" width="112" /></a>
+    </td>
+    <td align="left" valign="middle">
+      <h3><a href="https://ai2key.com">AI2Key</a> &nbsp;<img src="https://img.shields.io/badge/Official%20Sponsor-7c3aed?style=flat-square" alt="Official Sponsor" /></h3>
+      <p>All-in-one AI creative studio aggregating <strong>500+ leading global models</strong> — <strong>pay-as-you-go with no subscription!</strong> Full support for <strong>Muse Image</strong> &amp; <strong>Muse Video</strong> generation.</p>
+      <p>
+        <a href="https://ai2key.com"><img src="https://img.shields.io/badge/Visit%20AI2Key%20%E2%86%92-0ea5e9?style=for-the-badge" alt="Visit AI2Key" /></a>
+        &nbsp;&nbsp;<a href="https://ai2key.com"><code>https://ai2key.com</code></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+## 🗂️ Topic Collections (9)
 
 <table>
   <tr>
@@ -29,7 +47,7 @@ A curated, open-source collection of **Muse Video & Muse Image** AI prompts.<br/
       <a href="./topics/boyfriend-pov-video.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/boyfriend-pov-video">🌐 Watch Online →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video"><img src="assets/topics/selfie-vlog-video.jpg" alt="Selfie Vlog Videos" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video">Selfie Vlog Videos</a></strong> &nbsp;<code>23 prompts</code><br/>
+      <a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video"><img src="assets/topics/selfie-vlog-video.jpg" alt="Selfie Vlog Videos" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video">Selfie Vlog Videos</a></strong> &nbsp;<code>25 prompts</code><br/>
       <sub>Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting.</sub><br/><br/>
       <a href="./topics/selfie-vlog-video.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/selfie-vlog-video">🌐 Watch Online →</a>
     </td>
@@ -41,19 +59,24 @@ A curated, open-source collection of **Muse Video & Muse Image** AI prompts.<br/
       <a href="./topics/fashion-closeup-video.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/fashion-closeup-video">🌐 Watch Online →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/topics/dance-choreography"><img src="assets/topics/dance-choreography.jpg" alt="Dance &amp; Choreography" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/dance-choreography">Dance &amp; Choreography</a></strong> &nbsp;<code>1 prompts</code><br/>
+      <a href="https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics"><img src="assets/topics/ancient-chinese-aesthetics.jpg" alt="Ancient Chinese &amp; Oriental Aesthetics" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics">Ancient Chinese &amp; Oriental Aesthetics</a></strong> &nbsp;<code>1 prompts</code><br/>
+      <sub>Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement.</sub><br/><br/>
+      <a href="./topics/ancient-chinese-aesthetics.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics">🌐 Watch Online →</a>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/topics/dance-choreography"><img src="assets/topics/dance-choreography.jpg" alt="Dance &amp; Choreography" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/dance-choreography">Dance &amp; Choreography</a></strong> &nbsp;<code>2 prompts</code><br/>
       <sub>AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking.</sub><br/><br/>
       <a href="./topics/dance-choreography.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/dance-choreography">🌐 Watch Online →</a>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/topics/transitions-outfit-change"><img src="assets/topics/transitions-outfit-change.jpg" alt="Transitions &amp; Outfit Changes" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/transitions-outfit-change">Transitions &amp; Outfit Changes</a></strong> &nbsp;<code>3 prompts</code><br/>
       <sub>Creative AI prompts for seamless one-take transitions, instant outfit changes, and portal-style scene morphs built for high-retention short videos.</sub><br/><br/>
       <a href="./topics/transitions-outfit-change.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/transitions-outfit-change">🌐 Watch Online →</a>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/topics/cinematic-story-drama"><img src="assets/topics/cinematic-story-drama.jpg" alt="Cinematic Story &amp; Drama" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/cinematic-story-drama">Cinematic Story &amp; Drama</a></strong> &nbsp;<code>4 prompts</code><br/>
+      <a href="https://www.museaigen.com/gallery/topics/cinematic-story-drama"><img src="assets/topics/cinematic-story-drama.jpg" alt="Cinematic Story &amp; Drama" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/gallery/topics/cinematic-story-drama">Cinematic Story &amp; Drama</a></strong> &nbsp;<code>6 prompts</code><br/>
       <sub>Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts.</sub><br/><br/>
       <a href="./topics/cinematic-story-drama.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/cinematic-story-drama">🌐 Watch Online →</a>
     </td>
@@ -62,7 +85,6 @@ A curated, open-source collection of **Muse Video & Muse Image** AI prompts.<br/
       <sub>AI prompts for aerial landscapes, city timelapses, natural wonders, and documentary-style cinematography with realistic lighting and atmospheric depth.</sub><br/><br/>
       <a href="./topics/documentary-landscapes.md">📄 Browse in Repo</a> · <a href="https://www.museaigen.com/gallery/topics/documentary-landscapes">🌐 Watch Online →</a>
     </td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>
 
@@ -421,12 +443,32 @@ Verify F000 rear view and tilted framing, F028 turn-around position, F034–F040
 
 ---
 
-## 🎬 Selfie Vlog Videos (23)
+## 🎬 Selfie Vlog Videos (25)
 
 > Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting.
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/golden-hour-hillside-walking-selfie-vlog"><img src="./assets/thumbs/golden-hour-hillside-walking-selfie-vlog.jpg" alt="Golden Hour Hillside Walking Selfie Vlog" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/golden-hour-hillside-walking-selfie-vlog">Golden Hour Hillside Walking Selfie Vlog</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/zaihexx/status/2132105762319007861">x.com</a></sub><br/><sub>#Selfie Vlog #Sunset #Handheld</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/golden-hour-hillside-walking-selfie-vlog"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Raw candid iPhone front-camera selfie video, vertical 9:16 full-screen, handheld walking POV with natural footsteps shake, 10 seconds, 30fps. Strictly locking onto the exact face, identity, and details from the reference image: a young East Asian woman with an authentic unretouched face, natural skin texture, dark expressive eyes, soft rose-pink slightly parted lips, wispy choppy air bangs, and long straight jet-black hair, wearing a wrinkled pale pastel-pink collared button-down shirt with top buttons undone. Walking across an open grassy hillside at golden hour sunset, she holds her phone to record herself—starting with a frontal close-up selfie identical to the reference image, then extending her arm farther and lifting the camera higher into a wide high-angle downward shot showing her upper body and the sunlit grassy field behind her. Strong wind blows her long black hair and bangs dynamically, with loose strands frequently sweeping across and partially veiling her face. Warm low-angle sunset sunlight grazes her cheek, authentic smartphone sensor grain, stable facial identity, photorealistic. Ambient wind sound only, no speech or music.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/ferris-wheel-couple-selfie"><img src="./assets/thumbs/ferris-wheel-couple-selfie.jpg" alt="Ferris Wheel Couple Selfie" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/ferris-wheel-couple-selfie">Ferris Wheel Couple Selfie</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/csyiji/status/2119340356924067916">x.com</a></sub><br/><sub>#Portrait #Selfie Vlog #Interactive</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/ferris-wheel-couple-selfie"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>A couple riding a Ferris wheel, the guy holding a phone to take a selfie as the girl leans in close to the camera.</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/seaside-denim-girl-handheld-selfie-one-take"><img src="./assets/thumbs/seaside-denim-girl-handheld-selfie-one-take.jpg" alt="Seaside Denim Girl Handheld One-Take Selfie" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/seaside-denim-girl-handheld-selfie-one-take">Seaside Denim Girl Handheld One-Take Selfie</a></strong><br/>
@@ -550,6 +592,8 @@ Final close-up leaves narrow headroom showing warm sand above her forehead. Face
 Avoid short hair, chin-length hair, stiff wig edges, highlights, ponytail, twin braids, thick blunt bangs, hair completely covering both eyes, sudden doubled hair volume, hair tips merging into arms. Avoid black top, printed blue top, silver chest embellishments, text on clothing, mismatched straps, long sleeves, collared shirt, loose long hem, white pants, black pants, tight athletic leggings, denim turning into glossy leather. Avoid extra hands, duplicated fingertips, drifting jeans button, vanishing belt loops, hyperextended backward wrist, fingers fusing into denim. Avoid curved ocean waves, teleporting ocean position, ocean clipping into beach, auto-leveled horizon, black corner artifacts from rotation, horizontal black bars, split screen, jump cuts, slow motion, freeze-frame ending. Avoid waxy airbrushed skin, protruding belly, pregnancy, bloated stomach, subtitles, watermarks, and UI icons.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/black-top-girl-window-phone-selfie-one-take"><img src="./assets/thumbs/black-top-girl-window-phone-selfie-one-take.jpg" alt="Black-Top Girl One-Take Window Phone Selfie" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/black-top-girl-window-phone-selfie-one-take">Black-Top Girl One-Take Window Phone Selfie</a></strong><br/>
@@ -589,8 +633,6 @@ Extending backward, a front layer before the ear curves along the jawline while 
 Avoid: facial distortion, face swap, altered features, changed face shape, exaggerated expressions, large head turns, side profile, looking down, obstructed face, blurry face, extra hands, deformed fingers, disappearing seatbelt, severe camera shake, flickering light, static window background, cartoon, plastic skin, over-smoothing.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/night-street-selfie-handheld-move"><img src="./assets/thumbs/night-street-selfie-handheld-move.jpg" alt="Night Street Selfie Handheld Move" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/night-street-selfie-handheld-move">Night Street Selfie Handheld Move</a></strong><br/>
@@ -683,95 +725,10 @@ End close-up: very narrow headroom, warm light panel still visible above forehea
 Negative prompt: avoid ultra-short hair, male short hair, wig hard edge, highlights, ponytail, twin braids, thick blunt bangs, hair fully covering both eyes, bulging abdomen, pregnant, protruding belly. Avoid black top, printed top, silver chest ornament, text on clothes, contrast-color straps, long sleeves, shirt, loose long hem, white skirt, black skirt, tight sport skirt, dress turning into shiny leather. Avoid extra hands, duplicated fingertips, drifting waist buckle, disappearing belt, broken wrist, fingers glued to fabric. Avoid bent signs, moving street, street scenery entering shop side, auto-leveled horizon, black corners from rotating texture, horizontal black bars, split screen, jump cuts, slow motion, fade-out ending. Avoid waxy skin smoothing, sharpened white edges, full-frame fog, subtitles, watermarks, UI icons.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/warm-sun-heart-toast-beat-sync"><img src="./assets/thumbs/warm-sun-heart-toast-beat-sync.jpg" alt="Warm Sun Heart Toast Beat Sync" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/gallery/warm-sun-heart-toast-beat-sync">Warm Sun Heart Toast Beat Sync</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/beizhi606/status/2113504588393566336">x.com</a></sub><br/><sub>#Portrait #Close-Up #Handheld</sub><br/>
-      <sub><a href="https://www.museaigen.com/gallery/warm-sun-heart-toast-beat-sync"><strong>▶ Watch HD & Try →</strong></a></sub>
-      <details>
-        <summary><sub>📋 View Prompt</sub></summary>
-        <pre>Subject:
-The subject's facial features, hairstyle, makeup, outfit, and accessories must strictly follow the [reference image]. Keep the face, body shape, and clothing consistent in every shot; do not change the styling.
-
-Scene:
-The scene is a cozy home interior, with the subject sitting on the floor. On the left background is a full-length mirror reflecting white wardrobe doors, a wooden floor, and a black cat sitting on the floor; on the right are white sheer curtains and a window. Afternoon sunlight slants in, creating warm golden light and Venetian-blind-like striped light and shadow across the subject and the wall. The overall image has a warm, lazy Japanese-style atmosphere.
-
-Props:
-- A slice of white toast with a heart-shaped cutout in the center.
-- A cute hair clip shaped like a toast crust on top of the head (if the reference image already includes headwear, this item can be removed).
-
-Shot list and actions (10 seconds, 5 beat-synced shots):
-1. 0–1.5s, close-up: the subject holds the heart-cutout toast in their mouth, supports it with one hand, and looks directly into the camera through the frame with an innocent gaze; slightly low-angle shot.
-2. 1.5–4.3s, medium shot: the subject raises one hand to the top of the head; the other hand first places the fingers by the lips to blow a kiss, then reaches toward the camera making a cute gesture, while playfully winking one eye and tilting the head with a smile.
-3. 4.3–6.3s, close-up: the subject bites the heart toast again, slightly lowers the head from a side angle, looks up at the camera, with strands of hair naturally falling beside the face.
-4. 6.3–7.6s, medium shot: the subject lifts their hair with both hands, one hand supporting the back of the head while the other tucks loose strands by the ear; lazy expression, dreamy gaze toward the camera.
-5. 7.6–10s, medium close-up: the subject rests one hand on top of the head, bites the heart toast, and quietly gazes straight at the camera, ending with subtle breathing and gently moving hair strands.
-
-Camera movement:
-Handheld smartphone footage with a slight breathing shake, low camera angle, slightly upward from below. Every cut lands on the music beat, with crisp, clean transitions.
-
-Style:
-Douyin/Xiaohongshu-style moody beat-synced short video, realistic, high definition, warm-toned afternoon sunlight filter, soft light, translucent skin tone, natural sun flares and layered shadows, shallow depth of field.
-
-Audio:
-Rhythmic pop beat-synced music.
-
-Parameters:
-16:9 landscape, 10 seconds, 30fps, photorealistic.
-
-Negative prompt: face swap, clothing changes, toast deformation, heart shape disappearing, deformed fingers, extra limbs, flickering, lighting jumps, low resolution, watermark, subtitles.</pre>
-      </details>
-    </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/gallery-milk-tea-face-lock-selfie"><img src="./assets/thumbs/gallery-milk-tea-face-lock-selfie.jpg" alt="Gallery &amp; Milk Tea Shop Face-Locked Selfie" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/gallery/gallery-milk-tea-face-lock-selfie">Gallery &amp; Milk Tea Shop Face-Locked Selfie</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/lesbellachlec8/status/2131732610598707314">x.com</a></sub><br/><sub>#Selfie Vlog #Portrait #Handheld</sub><br/>
-      <sub><a href="https://www.museaigen.com/gallery/gallery-milk-tea-face-lock-selfie"><strong>▶ Watch HD & Try →</strong></a></sub>
-      <details>
-        <summary><sub>📋 View Prompt</sub></summary>
-        <pre>[Character Consistency Lock]
-Use the same character reference image for both segments. Strictly maintain consistent facial bone structure, eye spacing, nose-to-lip ratio, hairline, and body proportions. The first-frame image defines the scene, composition, pose, and ambient lighting.
-
-A 22-year-old East Asian woman, slender and tall, with a cool, aloof look, a small oval face, soft gray-brown straight eyebrows slightly drawn together at the glabella, dark brown almond eyes, long separated lashes, a slender straight nose bridge, and nude-pink dusty rose lips. Sheer natural makeup, fair natural flesh-toned skin, semi-matte base. Long straight black center-parted hair falling below the chest. White square-neck cinched-waist dress with lightweight puff sleeves and ruffled cuffs. Calm, relaxed expression with a slight sense of detachment.
-
-[Segment 1 | 8 seconds | Art Gallery Selfie]
-Bind the heroine's identity to the character reference image and use the gallery first-frame image as the opening frame.
-
-Scene: white exhibition walls, dark brown wooden floor, track spotlights, colorful decorative paintings, freestanding sculpture pedestals, red barrier ropes, and scattered visitors moving naturally in the distance.
-
-Camera: 9:16 vertical, phone front-facing wide-angle selfie, one-handed, at arm's length, slightly above eye level, chest-up medium close-up, one continuous take. Walking creates slight vertical bob and random wrist drift, with realistic spatial parallax in the background.
-
-0–2s: The woman walks while taking a selfie, briefly looks at the screen, then her gaze moves first to the artwork on the right; her head turns naturally to follow, and her long hair sways lightly with her steps.
-
-2–5s: She returns to a front-facing view, passes framed paintings and sculpture pedestals, extends the holding arm slightly farther, revealing more of the skirt and gallery environment. She glances sideways at the artwork again, lips naturally relaxed.
-
-5–8s: She slows her pace, her gaze returns to the screen, bends her elbow to bring the phone naturally closer, and the framing gradually shifts to a head-and-shoulders close-up. She tilts her head slightly and ends on a clear, unobstructed near-frontal face.
-
-[Segment 2 | 7 seconds | Milk Tea Shop Chin-Rest Selfie]
-Continue using the same character reference image, start from the milk tea shop first-frame image, and carry over the facial features, makeup, outfit, and hairstyle from the previous segment.
-
-Scene: a real, operating Chinese milk tea shop with red promotional posters, menu light boxes, product shelves, customers, and staff. Two drinks sit on a light gray wood-grain tabletop: on the left, a purple taro pearl milk tea; on the right, a creamy yellow fruit milk tea, both with transparent cups, thick straws, and natural condensation.
-
-Camera: phone front-facing selfie, one hand holding the phone at a slight high angle, the other elbow resting on the table with the palm supporting her cheek.
-
-0–2s: Opens on a near-frontal close-up, her cheek lightly pressed against her palm, with a languid expression. The holding hand gradually extends farther and raises, the camera tilts slightly downward, and the two milk teas and tabletop naturally enter the frame.
-
-2–5s: She keeps her chin resting on her palm, her gaze moves into the shop, and her head leans naturally toward her palm. She briefly closes her eyes and opens them again; strands of hair slide down naturally with gravity, while customers in the background move independently.
-
-5–7s: She looks back at the screen, the corners of her mouth relax slightly, then her gaze shifts to the left, maintaining the chin-rest pose for a natural ending.
-
-[Realism and Cinematography Constraints]
-Ordinary phone front-camera direct output, 24–26mm equivalent wide angle, 720P, 30fps. The subject and environment share exposure, color temperature, and light source direction. Gallery overhead lights create natural changes in light and shadow as she walks; warm milk tea shop light subtly reflects on her skin. Preserve natural pores, slight redness around the nostrils, light shadows under the eyes, realistic skin diffuse reflection, fine grain in the shadows, slight motion blur, and phone compression texture.
-
-No face drift, facial feature reshaping, oily shiny skin, porcelain-white skin smoothing, separate facial fill light, mechanical blinking, stiff smiling, extra limbs, digital zoom, or gimbal floating feel.
-
-Match the two segments with a hard cut at a similar frontal framing. No on-camera speaking, no subtitles, and no music throughout; only ambient location sound. Voiceover and background music are added in post.</pre>
-      </details>
-    </td>
   </tr>
 </table>
 
-👉 **[View all 23 prompts in "Selfie Vlog Videos" (+17 more) →](./topics/selfie-vlog-video.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/selfie-vlog-video)**
+👉 **[View all 25 prompts in "Selfie Vlog Videos" (+19 more) →](./topics/selfie-vlog-video.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/selfie-vlog-video)**
 
 ---
 
@@ -1003,12 +960,107 @@ Beauty-filter slim-face template, delicate pointed chin, short philtrum, small u
 
 ---
 
-## 🎬 Dance & Choreography (1)
+## 🎬 Ancient Chinese & Oriental Aesthetics (1)
+
+> Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement.
+
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman"><img src="./assets/thumbs/nine-tailed-white-fox-red-clad-swordswoman.jpg" alt="Nine-Tailed White Fox Bows to Red-Clad Swordswoman" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman">Nine-Tailed White Fox Bows to Red-Clad Swordswoman</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/Soutine_sayno/status/2132235849907519899">x.com</a></sub><br/><sub>#Cinematic #Oriental Aesthetics #Ancient Mythology</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Duration: 10s | Aspect ratio: 9:16 vertical | Resolution: 1080×1920 | Frame rate: 24fps | Count: 1 | Shots: 1 continuous one-take | Camera: Low-angle, mostly static wide shot behind the woman with only a very slight slow push-in | Style: Ancient Chinese mythology, realistic epic cinema | Motion: Medium-high, emphasizing the deity beast's physical displacement | Character consistency: High | Stability: High | Audio-video sync: On | BGM: On | SFX: On | Smart prompt rewrite: Off | Subtitles: Off | Narration: Off.
+
+Opening Frame: Vertical shot. Bottom-left: a steep cliff ledge jutting above a sea of clouds; a tiny red-clad swordswoman stands at the edge in pure back view (~8% of frame height, lower-left quarter). Left of the cliff: a gnarled ancient pine stretching toward the upper-left. Midground &amp; background: layered Chinese sandstone peak forests rising from vast flowing clouds, with a thin waterfall cascading down a distant mountain. High in the distant mist between two peaks, a pair of narrow amber-gold eyes and hints of silver-white fur emerge; the rest of the body is hidden behind clouds and mountains. Warm sunlight from upper-right; blue-gray mountain shadows, warm white clouds; her deep red robe is the sole strong color focal point.
+
+Ending Frame: A colossal nine-tailed white fox's face fills over the top two-thirds of the sky: sleek, sharp fox bone structure, narrow deep amber-gold eyes gazing down, a delicate matte dark-gold forehead mark, long nose bridge, dense silver-white fur, and a black nose tip hovering just above and ahead of the woman without touching. She remains tiny on the bottom-left cliff edge, ancient pine on the left, her red cloak lifted high to the left by the wind.
+
+Core Rules:
+1. Only one fox face and one pair of eyes throughout. The faint eyes in the opening mist are the fox's own eyes, continuously scaling up and moving forward as the face emerges—no second pair of eyes, no double-face dissolve, no ghosting, duplication, or misalignment. Only one matte dark-gold forehead mark—no glowing or bright golden flames.
+2. No cuts, jump cuts, sudden shot-size changes, or scene switches. Camera-to-woman distance stays nearly constant; she stays tiny (7%–10% frame height) on the bottom-left cliff. Cliff and left pine must remain in frame from start to finish. Scale change comes solely from the fox approaching, never from zooming in on the woman. Ending composition matches the ending frame above.
+3. Her cloak and hair move continuously in the wind: long red cloak lifted high to the left, billowing and rippling; high black ponytail and red hair ribbon streaming; hem and sleeves fluttering. Wind intensifies as the fox nears, peaking at 7–9s. Her feet stay planted on the cliff edge—posture upright, no stepping back, turning, or walking.
+
+Synopsis: Atop a sheer cliff, a heroic red-clad swordswoman faces a vast sea of clouds and towering peaks alone. Between two distant peaks hides a mountain-sized ancient nine-tailed white fox. It slowly emerges from the mist, stepping a massive forepaw into the clouds, crossing the peaks, and lowering its colossal head toward her. As it approaches, its true scale fills the sky. She never retreats, cloak and hair whipping in the mountain wind. Emphasize extreme scale contrast, megalophobic visual pressure, and the sacred awe of an ancient deity descending.
+
+Visual Style: Ancient Chinese mythology, authentic cinema photography, film-grade creature VFX. Deep Chinese sandstone peak forest (Zhangjiajie-inspired), gnarled pine, sheer cliff, vertical waterfall, vast cloud sea. Natural warm sunlight from upper-right; rich tonal layers of blue-gray rock shadows, silver-white fur, and warm white clouds. Realistic atmospheric perspective, volumetric clouds, fine rock textures, real animal fur, physically accurate light and shadow. Deep red attire as the sole strong color accent. Avoid oversaturation, oversharpening, plastic textures, or cheap game VFX.
+
+Timeline:
+0–1s | Deity Hidden in Clouds: Start strictly from the opening frame. Steep flanking peaks dominate; thick clouds drift through valleys. Deep in distant mist, only a pair of narrow amber-gold eyes and faint silver-white fur appear—the fox's only eyes, already open and gazing at the woman. Back to camera, her ponytail, ribbon, and cloak whip left in the wind. Foreground pine sways slightly; distant waterfall falls naturally.
+1–4s | Colossal Beast Treads Clouds: The hidden nine-tailed white fox moves forward. The same face and eyes emerge and enlarge continuously—no second face. A massive white forepaw lifts slowly from the clouds, strides forward, and lands heavily in the valley cloud sea. Scapula, joints, chest, and weight shift realistically with immense mass, inertia, and muscle motion. Impact parts the clouds naturally to both sides. Nose bridge, ears, forehead, and thick chest mane gradually appear, body still partially obscured by peaks. Her cloak and ribbon keep whipping left.
+4–7s | Lord of Ten Thousand Peaks: Finishing the heavy step, the fox leans forward, massive shoulders rising over distant peaks. Neck extends, head lowers slowly, face drawing closer. Thick chest fur sways with natural lag; huge fox tails loom faintly in distant clouds (no need to show fully). The fox blocks more sky and peaks. Mountains, cliff, pine, and woman stay fixed; occlusion changes via the beast's real movement. Its bulk blocks sunlight, casting a broad soft shadow across the valley—like a living mountain walking forward. Wind strengthens; her cloak billows harder.
+7–9s | Blotting Out the Sky: The fox lowers its colossal head further. Eyes, nose bridge, whiskers, and facial fur sharpen as the huge face fills the sky; ears, body, and tails extend naturally out of frame. Amber eyes gaze down steadily. Airflow peaks—her red cloak lifts high and streams wide to the left, ponytail and ribbon flying. She stays tiny and planted on the cliff, never retreating; cliff and pine remain in frame.
+9–10s | The Deity Bows: Arrive naturally at the ending frame. The massive fox face fills the sky, dark nose tip hovering above and ahead of the woman with clear air space, no contact. Movement stops. Amber eyes gaze quietly. Subtle whisker twitch, fur sway, and red cloak flutter remain. Ends on the awe-inspiring silent stare between colossal white fox and tiny red-clad woman, cliff at bottom-left, pine on left.
+
+Creature Consistency: Strictly consistent fox face: sleek sharp bone structure, narrow deep golden eyes, delicate matte dark-gold forehead mark, long nose bridge, dense silver-white fur. Real iris texture, sharp pupils, natural eye reflections. Fur has undercoat, guard hairs, natural clumps, and deep internal shadows. Eyes open throughout; majestic, ancient, calm expression. Clean eyelids, lashes, nose tip, and facial fur. Nine huge tails trail naturally behind, partly hidden by mountains and clouds.
+
+Character Consistency: Ancient Chinese red-clad swordswoman, tall and heroic. High black ponytail, red hair ribbon, deep red cinched robe, black waist sash, long red cloak. Pure back view throughout, never showing her face. Upright posture, squared shoulders, feet planted on the cliff edge. No turning, walking, retreating, or kneeling. Stays tiny as a scale reference. Cloak, ponytail, ribbon, and hem whipping in the wind are her only motions.
+
+Camera: Single continuous take, no cuts. Camera stays in a slightly low-angle wide shot directly behind the woman, nearly static with only a very slight push-in; her size stays nearly constant. Scale shift comes from the beast stepping, advancing, and bowing. Keep foreground cliff, pine, and woman stable. Strictly depict the physical process of passing clouds, crossing peaks, occluding the background, and leaning down.
+
+Audio &amp; Music: Original 10s epic ancient Chinese mythological film score—grand, awe-inspiring, solemn, sacred. Instruments: large symphony orchestra, deep brass, French horns, heavy strings, ancient Chinese ritual drums, colossal ancient bronze bell, large wordless mixed choir, ethereal sacred soprano. Wide spatial reverb, deep sub-bass, rich orchestral layers.
+0–1s: Deep subterranean rumble, ancient wordless male choir, and low strings enter; a massive bronze bell echoes across the peaks.
+1–4s: On paw impact, ritual drums, sub-bass hits, and deep brass erupt; large wordless choir enters.
+4–7s: French horns play a solemn grand main theme; heavy strings swell; mixed choir rises.
+7–9s: Full orchestral climax with powerful brass, soaring strings, sacred choir, and ethereal soprano.
+9–10s: Beast halts; percussion drops out; orchestra and choir hold a grand sustained chord as a deep bronze bell lingers.
+Ambient SFX: mountain wind, pine branches, waterfall, flapping cloak, heavy footsteps, natural breathing. Clear, full BGM supported by ambient SFX. No dialogue, narration, lyrics, modern pop, EDM, or monster roars. Keep epic wordless choir.
+
+Negative Prompt: No four eyes, duplicate eyes, double-face dissolve, eye afterimages, extra heads/limbs, face morphing, body distortion, melting fur. No cuts, jump cuts, sudden shot-size changes, scene switches, fast zoom-in, woman growing into foreground, cliff vanishing, pine leaving frame. No glowing forehead mark, bright golden flame mark, glowing eyes, magic particles, lightning, explosions, excessive glow. No snowflakes, snow, ice crystals, lash particles, tears, snow on nose, nostril mist, steam jets. No pet fox, Samoyed, white wolf, cartoon animals. No tails suddenly growing, splitting, merging, or thrashing. No showing face, turning, walking, retreating, kneeling, outfit changes, static cloak. No deforming peaks or melting rocks. No static image scaling, cross-fades, teleportation, or popping in. No camera shake, flicker, subtitles, text, logos, or watermarks.
+
+Pacing: 1s: viewers sense a presence deep in the peaks. 3s: a massive forepaw breaks the cloud sea. 6s: the beast's impossible scale sinks in. 9s: the deity's face fills the entire sky—while the tiny red-clad woman, cloak and hair whipping in the wind, never takes a step back.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top"></td>
+    <td width="33.3%" valign="top"></td>
+  </tr>
+</table>
+
+👉 **[Topic Markdown Page →](./topics/ancient-chinese-aesthetics.md)** &nbsp;·&nbsp; **[🌐 Watch HD Topic Online →](https://www.museaigen.com/gallery/topics/ancient-chinese-aesthetics)**
+
+---
+
+## 🎬 Dance & Choreography (2)
 
 > AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking.
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/blonde-updo-sequin-dress-kpop-dance"><img src="./assets/thumbs/blonde-updo-sequin-dress-kpop-dance.jpg" alt="Blonde Updo Sequin Dress K-Pop High-Energy Dance" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/blonde-updo-sequin-dress-kpop-dance">Blonde Updo Sequin Dress K-Pop High-Energy Dance</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/fffli0208/status/2132001320924303666">x.com</a></sub><br/><sub>#Portrait #Dance #Action</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/blonde-updo-sequin-dress-kpop-dance"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>9:16 vertical, 10s, 24FPS, 138 BPM. Static eye-level smartphone camera, maintaining the first frame's half-body framing with one-fifth headroom, continuous single take.
+
+Strictly lock the subject, facial features, light blonde updo, black sequin slip dress, figure, and background from the first frame.
+
+0–1.5s: Right hand pushes forward palm-out, holding its position in space as the upper body snaps left, creating a sharp isolation hit; eyes locked on camera.
+
+1.5–3s: Right hand drops, left forearm crosses in front of the body, chest and shoulders twist sharply right, then smoothly return to center.
+
+3–5s: Shoulders roll in opposite circular motions, arms relaxed at sides, head turns lightly with the shoulder line, revealing a charming faint smile.
+
+5–6.5s: Right arm bends horizontally, elbow snaps up while the wrist stays level, then extends diagonally upward.
+
+6.5–8s: Upper body bends fluidly left, left arm elongates to the side, right arm pulls in naturally, snapping upright using core strength.
+
+8–10s: Left shoulder drops, left forearm flicks outward, right fingers gather for a quick diagonal-front tap, flowing into a chest-shoulder twist, dancing continuously to the final frame.
+
+138 BPM throughout; sexy, cool, and energetic, alternating crisp hits with fluid extensions. Dynamic movements, each sequence performed once without looping previous moves.
+
+Feet planted, pelvis stable, upper-body choreography only. Maintain natural blinking, gaze shifts, realistic skin texture, natural sequin reflections with movement, and stable straps and neckline.
+
+No repetitive waving, repeated shrugs, looping arm circles, looping body waves, footwork, slow motion, robotic stiffness, wardrobe malfunctions, face morphing, outfit changes, or camera movement.
+
+No music, sound effects, dialogue, lip-syncing, subtitles, or watermarks.</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/vietnamese-drum-beat-upper-body-dance"><img src="./assets/thumbs/vietnamese-drum-beat-upper-body-dance.jpg" alt="Vietnamese Drum Beat Upper-Body Dance" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/vietnamese-drum-beat-upper-body-dance">Vietnamese Drum Beat Upper-Body Dance</a></strong><br/>
@@ -1043,7 +1095,6 @@ No repetitive hand circling, repeated shrugging, robotic twitching, slow motion,
 No music, sound effects, dialogue, speaking mouth movements, subtitles, or watermarks.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
     <td width="33.3%" valign="top"></td>
   </tr>
 </table>
@@ -1167,12 +1218,53 @@ Negative prompt: face swap, outfit change, character changes after the transitio
 
 ---
 
-## 🎬 Cinematic Story & Drama (4)
+## 🎬 Cinematic Story & Drama (6)
 
 > Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts.
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/cinematic-single-tear-snow-closeup"><img src="./assets/thumbs/cinematic-single-tear-snow-closeup.jpg" alt="Cinematic Single Tear Extreme Close-Up in Snow" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/cinematic-single-tear-snow-closeup">Cinematic Single Tear Extreme Close-Up in Snow</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/Yobert88ace/status/2132077102908457431">x.com</a></sub><br/><sub>#Close-Up #Cinematic #Winter Snow</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/cinematic-single-tear-snow-closeup"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Locked 16:9 cinematic extreme close-up, 10 continuous seconds. For the first 3 seconds, her downcast eyes remain exactly as in the first frame—dry cheeks, still lips, holding it together. At 3 seconds, she raises only her eyes to meet the camera as a single bright tear instantly spills over her lower eyelid and races down her cheek in the same motion. Eye contact releases the tear; it visibly rolls down as her eyes widen, catching the bright side light and reaching the side of her nose within half a second. She holds the camera's gaze with a quiet, composed, unreadable expression and one glistening tear track. No sobbing, frowning, lip movement, or new tears; her head barely moves. Maintain the bright warm light from frame left, black cap, freckles, fine blowing snow, and dark green background throughout. Fixed framing, no cuts, text, or speech.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/blue-hour-snow-mountain-cinematic-portrait"><img src="./assets/thumbs/blue-hour-snow-mountain-cinematic-portrait.jpg" alt="Blue Hour Snow Mountain Cinematic Portrait" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/blue-hour-snow-mountain-cinematic-portrait">Blue Hour Snow Mountain Cinematic Portrait</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/DrizzleNotes/status/2132303114103652691">x.com</a></sub><br/><sub>#Cinematic #Winter Snow #Portrait</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/blue-hour-snow-mountain-cinematic-portrait"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>[Overall Style] Live-action cinematic feel, 35mm film grain, 16:9 widescreen, blue hour after sunset at a snow mountain ski resort. Deep cobalt blue sky with a lingering wisp of pinkish-purple afterglow on the horizon; cool blue tones, quiet, restrained, carrying faint melancholy and solitude.
+
+[Character] Young Asian woman with waist-length, slightly wavy black hair blown by the wind, loose strands brushing her cheeks and lips. Wearing a grey-blue ribbed knit beanie, light grey-blue puffy down jacket with a high popped collar, matching knit neck gaiter, and a delicate necklace. Realistic skin texture with fine pores and natural lip lines, no smoothing; nose tip, cheeks, and lips faintly flushed from the cold; calm expression, not smiling.
+
+[Environment] Snow-covered mountain ridge, layered deep blue distant peaks, and snow-laden coniferous forests. A sparse row of amber lights in the valley; on the lower right slope, a warm-lit wooden mountain cabin beside a ski lift tower. Faint blue reflections on the snow, fine snow powder in the air.
+
+[Shot 1: 0–4s] Medium shot, eye-level, subject slightly right of center, body angled slightly, face turned toward the camera. Subtle handheld shake, as if filmed by someone standing beside her. Wind blows her long hair and collar; she looks quietly at the camera with faint detachment.
+
+[Shot 2: 4–8s] She slowly turns her head into profile, gazing toward the right valley and distant lights, with a slight tracking pan. A thin line of skylight reflects on her lashes and lower eyelids, a strand of hair drifts behind her in the wind, and valley lights softly twinkle in the bokeh.
+
+[Shot 3: 8–12s] She turns back to face the camera as it slowly pushes in to a close-up, meeting her direct gaze. A loose strand of hair trembles across her lips; her eyes are calm and focused, slightly reddened with a moist sheen. Background blurs, turning the cabin's warm light into soft bokeh, before gently holding in silence.
+
+[Lighting &amp; Color] Cool blue base tone with soft diffused bounce light from the snow; one cheek brighter, the other in soft shadow. Warm tones restricted to the cabin, valley lights, lips, and nose tip. Low saturation, preserved shadow detail.
+
+[Audio] No dialogue, no music; only continuous wind, rustling fabric, and very soft breathing.
+
+[Consistency] Consistent face, hairstyle, beanie, jacket, and neck gaiter throughout—no face-swapping or outfit changes; natural hair movement without clipping; stable background mountains, cabin, and lights; no flickering or distortion.
+
+[Quality] 4K photorealistic, shallow depth of field, natural film grain, slow and steady camera movement.
+
+Negative Prompt:
+beauty filter, skin smoothing, oversaturated, cartoon, text watermark, extra fingers, facial distortion, outfit change, hair clipping, flickering</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/sanya-beach-white-dress-youth-film"><img src="./assets/thumbs/sanya-beach-white-dress-youth-film.jpg" alt="Sanya Beach White Dress Youth Short Film" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/sanya-beach-white-dress-youth-film">Sanya Beach White Dress Youth Short Film</a></strong><br/>
@@ -1193,6 +1285,8 @@ Shot 3 | Second Eye Contact in Bright Skylight: Clean cut to a tighter facial cl
 [Negative Prompt] No face swapping, facial drift, abnormal pupils, misaligned gaze, influencer face, heavy skin smoothing, plastic skin, heavy makeup, exaggerated beauty filters, protruding belly, distorted proportions, extra limbs, outfit color shift, missing straps, transparent fabric, hair clipping through face, spontaneously growing hair, uncontrolled gale, manually brushing hair aside, sudden laughter, stiff posing, waving, speaking, repetitive head turning, looping motion, teleporting background, tilted horizon, frozen waves, excessive bokeh, heavy sunset filters, frequent zooming, slow motion, cartoon look, CG look, subtitles, watermarks, black bars, stickers.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll"><img src="./assets/thumbs/southern-old-fishing-harbor-summer-stroll.jpg" alt="Summer Stroll at an Old Southern Fishing Harbor" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll">Summer Stroll at an Old Southern Fishing Harbor</a></strong><br/>
@@ -1233,8 +1327,6 @@ Mood: serene, cozy, leisurely, healing — like a stretch of summer time slowed 
 Avoid: facial distortion, deformed fingers, twisted buffalo limbs, character clipping, stuttering motion, flickering frames, oversaturated colors, text and watermarks.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/forest-breeze-two-glances"><img src="./assets/thumbs/forest-breeze-two-glances.jpg" alt="Two Glances in the Forest Breeze" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/forest-breeze-two-glances">Two Glances in the Forest Breeze</a></strong><br/>
@@ -1390,8 +1482,6 @@ Avoid face-shape drift, pupil-size jumps, diverging eye lines, and excessive bea
 Exclude a static background, looping tree shadows, bending trunks, the pine swapping sides, and the passerby suddenly turning to steal the shot. No slow-motion freeze, repeated playback, consecutive white flashes, orbiting shots, or frequent unmotivated zooming. Preserve natural shadows and brief overexposure. No subtitles, no letterboxing, no stickers, no timecode, no watermark, no bulging abdomen, no pregnancy, no protruding belly.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>
 
