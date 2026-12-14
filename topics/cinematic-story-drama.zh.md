@@ -17,6 +17,32 @@
 <table>
   <tr>
     <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/girl-herding-buffalo-in-rain"><img src="../assets/thumbs/girl-herding-buffalo-in-rain.jpg" alt="雨中牧牛少女" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/girl-herding-buffalo-in-rain">雨中牧牛少女</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/yangleiocx3/status/2106341712100532723">x.com</a></sub><br/><sub>#电影感 #怀旧 #情绪特写</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/girl-herding-buffalo-in-rain"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>风格：电影级写实，一镜到底，全程不切镜头，运镜缓慢平稳。阴天柔和的散射光，细雨蒙蒙，田野上有一层淡淡的薄雾，色调清新温润，带一点90年代南方乡村的怀旧感。
+
+镜头脚本：
+（0–3秒）低机位开场。画面左侧是一条古旧的石砌水沟，沟沿长满青苔和杂草，草叶上挂着细小的雨珠，沟里的水缓缓流动，细雨落在水面泛起小小的涟漪。镜头贴着水沟慢慢向前推，远处田埂小路上，一个少女牵着一头水牛，慢慢走过来。
+（3–7秒）中景跟拍，镜头在她前方缓缓后退。她一手举着一片大荷叶当伞，一手牵着牛绳，乌黑的长辫子垂在肩前，随着步子轻轻摆动。她边走边轻声哼着歌，嘴唇自然开合，嘴角带着笑。身后的水牛慢悠悠跟着，黑色皮毛被雨打湿，泛着微光，鼻孔呼出淡淡的白气，脖子上的小铜铃轻轻晃动。
+（7–11秒）镜头缓缓绕到侧面。水牛停下来低头吃草，少女摸了摸牛头，踩着水沟边的石头，轻巧地爬上牛背，再慢慢仰面躺下，把荷叶搭在胸前，一条腿自然弯起。水牛又迈开步子，慢悠悠往前走。
+（11–15秒）近景，她仰望天空，细雨轻轻落在她的脸上，她闭上眼睛笑了，又睁开眼，安静地望着灰白柔和的云。镜头缓缓升高，变成俯拍，越升越高：躺在牛背上的少女，渐渐变成无边绿色田野中的一个小点，旧水沟像一条细线伸向远方，消失在朦胧的雨雾里。
+
+人物：16岁的少女，五官清秀，皮肤白净，眼神清澈，笑容纯真。一条乌黑的长辫子，用红头绳扎着。穿一件干净的白色棉布衬衫，浅蓝色棉布长裤挽到小腿，脚穿草鞋。整个人干干净净，自然质朴，不化浓妆。
+
+场景：无边无际的绿色稻田，秧苗嫩绿整齐，田埂纵横交错，远处的地平线隐在薄雾里。
+
+声音（如果 Muse 支持生成音频）：少女轻柔的哼唱、沙沙的细雨声、清脆的牛铃声、远处几声鸟叫。
+
+氛围：宁静、惬意、悠闲、治愈，像一段慢下来的夏日时光。
+
+避免：面部变形、手指畸形、水牛肢体扭曲、人物穿模、动作卡顿、画面闪烁、色彩过饱和、文字和水印。</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/cinematic-single-tear-snow-closeup"><img src="../assets/thumbs/cinematic-single-tear-snow-closeup.jpg" alt="雪中一滴泪：电影感极近情绪特写" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/cinematic-single-tear-snow-closeup">雪中一滴泪：电影感极近情绪特写</a></strong><br/>
       <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/Yobert88ace/status/2132077102908457431">x.com</a></sub><br/><sub>#情绪特写 #电影感 #冬日雪景</sub><br/>
@@ -57,6 +83,8 @@
 美颜磨皮、过饱和、卡通感、文字水印、多余手指、脸部变形、人物换衣服、发丝穿模、画面闪烁</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/sanya-beach-white-dress-youth-film"><img src="../assets/thumbs/sanya-beach-white-dress-youth-film.jpg" alt="三亚海边白裙少女青春电影短片" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/sanya-beach-white-dress-youth-film">三亚海边白裙少女青春电影短片</a></strong><br/>
@@ -77,8 +105,6 @@
 【负面提示词】禁止换脸、五官漂移、瞳孔异常、双眼视线分叉、网红脸、过度磨皮、塑料皮肤、浓妆、夸张美颜、腹部隆起、身体比例异常、多余肢体、服装变色、肩带消失、衣料透明、头发穿透面部、头发凭空增生、强风失控、主动撩头发、突然大笑、刻意摆拍、挥手、说话、重复转头、循环动作、背景瞬移、海平线倾斜、静止海浪、过度虚化、夸张夕阳滤镜、频繁变焦、慢动作、卡通感、CG感、字幕、水印、黑边和贴纸。</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/southern-old-fishing-harbor-summer-stroll"><img src="../assets/thumbs/southern-old-fishing-harbor-summer-stroll.jpg" alt="南方老渔港夏日漫步" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/southern-old-fishing-harbor-summer-stroll">南方老渔港夏日漫步</a></strong><br/>
@@ -91,32 +117,6 @@
 一位二十多岁的东亚女性，黑色长发，穿宽松的米白色棉麻衬衫，袖口随意挽起，搭配浅米色短裤和平底凉鞋。她从半开的蓝绿色旧木门中自然走出，沿着海边步道缓缓向前走，手臂随步伐轻轻摆动。海风不规则地吹动她的长发和衬衫，发丝偶尔掠过脸侧。她一边走，一边轻轻偏头望向左侧的海港，神情平静放松。
 镜头从门外的中景开始，随着她走出门口平缓移动，从侧前方自然过渡到侧后方，再以接近人眼的高度跟随她的背影前进，逐渐展现海面、渔船和沿岸房屋。保持轻微而克制的手持起伏，让观众感觉正跟着她一起散步。人物步伐、身体重心、衣料和头发的运动符合真实物理规律。
 整体呈现温暖、慵懒、怀旧的夏日氛围。金黄色阳光，蓝绿色阴影，柔和高光，适度胶片颗粒，真实皮肤与衣物纹理，背景保留可辨认的生活细节。避免过度磨皮、夸张虚化、僵硬摆拍、慢动作、突然切镜、人物变脸、肢体畸形、背景扭曲。画面不添加字幕、水印或界面元素。</pre>
-      </details>
-    </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/girl-herding-buffalo-in-rain"><img src="../assets/thumbs/girl-herding-buffalo-in-rain.jpg" alt="雨中牧牛少女" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/zh/gallery/girl-herding-buffalo-in-rain">雨中牧牛少女</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/yangleiocx3/status/2106341712100532723">x.com</a></sub><br/><sub>#电影感 #怀旧 #情绪特写</sub><br/>
-      <sub><a href="https://www.museaigen.com/zh/gallery/girl-herding-buffalo-in-rain"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
-      <details>
-        <summary><sub>📋 展开提示词</sub></summary>
-        <pre>风格：电影级写实，一镜到底，全程不切镜头，运镜缓慢平稳。阴天柔和的散射光，细雨蒙蒙，田野上有一层淡淡的薄雾，色调清新温润，带一点90年代南方乡村的怀旧感。
-
-镜头脚本：
-（0–3秒）低机位开场。画面左侧是一条古旧的石砌水沟，沟沿长满青苔和杂草，草叶上挂着细小的雨珠，沟里的水缓缓流动，细雨落在水面泛起小小的涟漪。镜头贴着水沟慢慢向前推，远处田埂小路上，一个少女牵着一头水牛，慢慢走过来。
-（3–7秒）中景跟拍，镜头在她前方缓缓后退。她一手举着一片大荷叶当伞，一手牵着牛绳，乌黑的长辫子垂在肩前，随着步子轻轻摆动。她边走边轻声哼着歌，嘴唇自然开合，嘴角带着笑。身后的水牛慢悠悠跟着，黑色皮毛被雨打湿，泛着微光，鼻孔呼出淡淡的白气，脖子上的小铜铃轻轻晃动。
-（7–11秒）镜头缓缓绕到侧面。水牛停下来低头吃草，少女摸了摸牛头，踩着水沟边的石头，轻巧地爬上牛背，再慢慢仰面躺下，把荷叶搭在胸前，一条腿自然弯起。水牛又迈开步子，慢悠悠往前走。
-（11–15秒）近景，她仰望天空，细雨轻轻落在她的脸上，她闭上眼睛笑了，又睁开眼，安静地望着灰白柔和的云。镜头缓缓升高，变成俯拍，越升越高：躺在牛背上的少女，渐渐变成无边绿色田野中的一个小点，旧水沟像一条细线伸向远方，消失在朦胧的雨雾里。
-
-人物：16岁的少女，五官清秀，皮肤白净，眼神清澈，笑容纯真。一条乌黑的长辫子，用红头绳扎着。穿一件干净的白色棉布衬衫，浅蓝色棉布长裤挽到小腿，脚穿草鞋。整个人干干净净，自然质朴，不化浓妆。
-
-场景：无边无际的绿色稻田，秧苗嫩绿整齐，田埂纵横交错，远处的地平线隐在薄雾里。
-
-声音（如果 Muse 支持生成音频）：少女轻柔的哼唱、沙沙的细雨声、清脆的牛铃声、远处几声鸟叫。
-
-氛围：宁静、惬意、悠闲、治愈，像一段慢下来的夏日时光。
-
-避免：面部变形、手指畸形、水牛肢体扭曲、人物穿模、动作卡顿、画面闪烁、色彩过饱和、文字和水印。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">

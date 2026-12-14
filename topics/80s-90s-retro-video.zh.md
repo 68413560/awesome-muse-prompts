@@ -17,16 +17,6 @@
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/1994-summer-night-crt-tv-electric-fan"><img src="../assets/thumbs/1994-summer-night-crt-tv-electric-fan.jpg" alt="1994 夏夜老电视与铁壳风扇" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/zh/gallery/1994-summer-night-crt-tv-electric-fan">1994 夏夜老电视与铁壳风扇</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #胶片 #夜景</sub><br/>
-      <sub><a href="https://www.museaigen.com/zh/gallery/1994-summer-night-crt-tv-electric-fan"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
-      <details>
-        <summary><sub>📋 展开提示词</sub></summary>
-        <pre>1994年夏夜的中国老式卧室，房间里没开主灯，只有一台老式大屁股彩色电视机散发着柔和的蓝白色微光，照亮半个房间。木板床上铺着泛红发亮的旧竹席和花布薄被，床头放着一盘正在燃烧的绿色蚊香，升起一缕细细的青烟。床尾地面放着一台老式绿色铁壳落地风扇，木窗敞开，白色纱帘微微鼓起，窗外是深蓝色的夏夜星空与远处的万家灯火。极具氛围感的复古胶片电影画面，低照度微颗粒质感，安静催泪，9:16竖屏。静止微摇镜头。绿色老式电风扇缓缓左右摇头吹风，白色纱帘随夜风轻柔起伏，床头绿色蚊香顶端红点微亮并缓缓升起细长青烟，老电视屏幕的光影在墙面微微闪烁变化。极致安静的夏夜氛围，无画面闪烁崩坏</pre>
-      </details>
-    </td>
-    <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/1996-dusk-corner-grocery-store"><img src="../assets/thumbs/1996-dusk-corner-grocery-store.jpg" alt="1996 黄昏街角小卖部" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/1996-dusk-corner-grocery-store">1996 黄昏街角小卖部</a></strong><br/>
       <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #胶片 #日落</sub><br/>
@@ -34,6 +24,16 @@
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>1996年中国小镇傍晚六点半，黄昏晚霞泛着暖橘与淡紫色。街角一间老式砖木结构小卖部，亮着温暖的白炽灯泡，敞开的木窗台上摆满玻璃糖果罐、老式玻璃瓶汽水、彩色零食袋。门口水泥地上放着一台老式白色冰柜，旁边是一棵大槐树和几把小马扎，远处巷子里有晚归行人的模糊背影和骑车剪影。浓郁的90年代中国市井烟火气，柯达Portra 400胶片色彩，柔和泛光，柔和颗粒感，电影级构图，9:16竖屏，画面中不要出现清晰的错乱汉字。舒缓的手持电影感微推镜头，从街角缓缓靠近暖黄灯光的小卖部窗口。门帘被傍晚微风轻轻吹动，门口灯泡周围有几只小飞虫绕光飞舞，远处巷子里有模糊的自行车剪影缓缓经过。氛围温暖宁静，怀旧老电影质感。</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/1994-summer-night-crt-tv-electric-fan"><img src="../assets/thumbs/1994-summer-night-crt-tv-electric-fan.jpg" alt="1994 夏夜老电视与铁壳风扇" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/1994-summer-night-crt-tv-electric-fan">1994 夏夜老电视与铁壳风扇</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>16:9</code></sub><br/><sub>#怀旧 #胶片 #夜景</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/1994-summer-night-crt-tv-electric-fan"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>1994年夏夜的中国老式卧室，房间里没开主灯，只有一台老式大屁股彩色电视机散发着柔和的蓝白色微光，照亮半个房间。木板床上铺着泛红发亮的旧竹席和花布薄被，床头放着一盘正在燃烧的绿色蚊香，升起一缕细细的青烟。床尾地面放着一台老式绿色铁壳落地风扇，木窗敞开，白色纱帘微微鼓起，窗外是深蓝色的夏夜星空与远处的万家灯火。极具氛围感的复古胶片电影画面，低照度微颗粒质感，安静催泪，9:16竖屏。静止微摇镜头。绿色老式电风扇缓缓左右摇头吹风，白色纱帘随夜风轻柔起伏，床头绿色蚊香顶端红点微亮并缓缓升起细长青烟，老电视屏幕的光影在墙面微微闪烁变化。极致安静的夏夜氛围，无画面闪烁崩坏</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">

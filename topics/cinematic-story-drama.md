@@ -17,6 +17,32 @@ Film-grade AI prompts focused on dramatic storytelling, expressive character act
 <table>
   <tr>
     <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/girl-herding-buffalo-in-rain"><img src="../assets/thumbs/girl-herding-buffalo-in-rain.jpg" alt="Girl Herding Buffalo in the Rain" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/girl-herding-buffalo-in-rain">Girl Herding Buffalo in the Rain</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/yangleiocx3/status/2106341712100532723">x.com</a></sub><br/><sub>#Cinematic #Retro #Close-Up</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/girl-herding-buffalo-in-rain"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Style: cinematic realism, one continuous take, no cuts throughout, slow and steady camera movement. Soft diffused overcast light, fine drizzle, a thin veil of mist over the fields, fresh and warm color grading with a hint of 1990s southern-Chinese countryside nostalgia.
+
+Shot script:
+(0–3s) Low-angle opening. On the left of the frame is an old stone-built irrigation ditch, its edges overgrown with moss and weeds, tiny raindrops clinging to the grass blades, the water inside flowing slowly, fine rain raising small ripples on the surface. The camera pushes forward slowly, hugging the ditch; in the distance, on the narrow path along the paddy ridges, a young girl leads a water buffalo, walking slowly toward the camera.
+(3–7s) Medium tracking shot, the camera slowly retreats in front of her. With one hand she holds up a large lotus leaf as an umbrella, with the other she holds the buffalo rope; her long black braid hangs over the front of her shoulder, swaying gently with each step. She hums softly as she walks, her lips opening and closing naturally, a smile at the corners of her mouth. Behind her the water buffalo follows unhurriedly, its black coat wet from the rain and faintly glistening, thin white breath puffing from its nostrils, a small brass bell on its neck swinging gently.
+(7–11s) The camera slowly arcs around to the side. The buffalo stops and lowers its head to graze; the girl pats its head, steps on the stones beside the ditch, lightly climbs onto its back, then slowly lies back, laying the lotus leaf across her chest, one leg naturally bent. The buffalo sets off again, ambling slowly forward.
+(11–15s) Close shot: she gazes up at the sky, fine rain falling softly on her face; she closes her eyes and smiles, then opens them and looks quietly at the soft grey-white clouds. The camera rises slowly into an overhead shot, climbing higher and higher: the girl lying on the buffalo's back gradually becomes a tiny dot in the endless green fields, the old ditch stretching like a thin thread into the distance and vanishing into the hazy rain mist.
+
+Character: a 16-year-old girl, delicate features, fair skin, clear eyes, an innocent smile. One long black braid tied with a red string. She wears a clean white cotton shirt and light-blue cotton trousers rolled up to her calves, with straw sandals. Neat, clean, natural and unpretentious, no heavy makeup.
+
+Setting: boundless green paddy fields, tender green seedlings planted in neat rows, crisscrossing field ridges, the distant horizon hidden in thin mist.
+
+Audio (if Muse supports audio generation): the girl's soft humming, the rustle of fine rain, the crisp tinkle of the buffalo bell, a few distant bird calls.
+
+Mood: serene, cozy, leisurely, healing — like a stretch of summer time slowed down.
+
+Avoid: facial distortion, deformed fingers, twisted buffalo limbs, character clipping, stuttering motion, flickering frames, oversaturated colors, text and watermarks.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/cinematic-single-tear-snow-closeup"><img src="../assets/thumbs/cinematic-single-tear-snow-closeup.jpg" alt="Cinematic Single Tear Extreme Close-Up in Snow" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/cinematic-single-tear-snow-closeup">Cinematic Single Tear Extreme Close-Up in Snow</a></strong><br/>
       <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/Yobert88ace/status/2132077102908457431">x.com</a></sub><br/><sub>#Close-Up #Cinematic #Winter Snow</sub><br/>
@@ -57,6 +83,8 @@ Negative Prompt:
 beauty filter, skin smoothing, oversaturated, cartoon, text watermark, extra fingers, facial distortion, outfit change, hair clipping, flickering</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/sanya-beach-white-dress-youth-film"><img src="../assets/thumbs/sanya-beach-white-dress-youth-film.jpg" alt="Sanya Beach White Dress Youth Short Film" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/sanya-beach-white-dress-youth-film">Sanya Beach White Dress Youth Short Film</a></strong><br/>
@@ -77,8 +105,6 @@ Shot 3 | Second Eye Contact in Bright Skylight: Clean cut to a tighter facial cl
 [Negative Prompt] No face swapping, facial drift, abnormal pupils, misaligned gaze, influencer face, heavy skin smoothing, plastic skin, heavy makeup, exaggerated beauty filters, protruding belly, distorted proportions, extra limbs, outfit color shift, missing straps, transparent fabric, hair clipping through face, spontaneously growing hair, uncontrolled gale, manually brushing hair aside, sudden laughter, stiff posing, waving, speaking, repetitive head turning, looping motion, teleporting background, tilted horizon, frozen waves, excessive bokeh, heavy sunset filters, frequent zooming, slow motion, cartoon look, CG look, subtitles, watermarks, black bars, stickers.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll"><img src="../assets/thumbs/southern-old-fishing-harbor-summer-stroll.jpg" alt="Summer Stroll at an Old Southern Fishing Harbor" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll">Summer Stroll at an Old Southern Fishing Harbor</a></strong><br/>
@@ -91,32 +117,6 @@ The scene is a lived-in old fishing harbor in southern China on a summer evening
 A woman in her twenties, East Asian, with long black hair, wears a loose off-white cotton-linen shirt with the sleeves casually rolled up, light beige shorts, and flat sandals. She walks out naturally from a half-open old blue-green wooden door and strolls slowly forward along the seaside walkway, her arms swinging gently with each step. The sea breeze irregularly moves her long hair and shirt, with strands occasionally brushing across the side of her face. As she walks, she tilts her head slightly to look left toward the harbor, with a calm, relaxed expression.
 The camera begins with a medium shot outside the door, moves smoothly as she steps out, naturally transitioning from a front-side angle to a rear-side angle, then follows her from behind at near eye level, gradually revealing the sea, fishing boats, and houses along the shore. Maintain a subtle, restrained handheld rise and fall so viewers feel they are walking along with her. Her gait, body weight, and the movement of fabric and hair obey realistic physics.
 The overall mood is warm, languid, and nostalgic summer. Golden sunlight, blue-green shadows, soft highlights, moderate film grain, realistic skin and clothing textures, with recognizable lived-in details preserved in the background. Avoid over-smoothed skin, exaggerated bokeh, stiff posed acting, slow motion, sudden cuts, face morphing, limb deformities, and background warping. Do not add subtitles, watermarks, or UI elements to the frame.</pre>
-      </details>
-    </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/girl-herding-buffalo-in-rain"><img src="../assets/thumbs/girl-herding-buffalo-in-rain.jpg" alt="Girl Herding Buffalo in the Rain" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/gallery/girl-herding-buffalo-in-rain">Girl Herding Buffalo in the Rain</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/yangleiocx3/status/2106341712100532723">x.com</a></sub><br/><sub>#Cinematic #Retro #Close-Up</sub><br/>
-      <sub><a href="https://www.museaigen.com/gallery/girl-herding-buffalo-in-rain"><strong>▶ Watch HD & Try →</strong></a></sub>
-      <details>
-        <summary><sub>📋 View Prompt</sub></summary>
-        <pre>Style: cinematic realism, one continuous take, no cuts throughout, slow and steady camera movement. Soft diffused overcast light, fine drizzle, a thin veil of mist over the fields, fresh and warm color grading with a hint of 1990s southern-Chinese countryside nostalgia.
-
-Shot script:
-(0–3s) Low-angle opening. On the left of the frame is an old stone-built irrigation ditch, its edges overgrown with moss and weeds, tiny raindrops clinging to the grass blades, the water inside flowing slowly, fine rain raising small ripples on the surface. The camera pushes forward slowly, hugging the ditch; in the distance, on the narrow path along the paddy ridges, a young girl leads a water buffalo, walking slowly toward the camera.
-(3–7s) Medium tracking shot, the camera slowly retreats in front of her. With one hand she holds up a large lotus leaf as an umbrella, with the other she holds the buffalo rope; her long black braid hangs over the front of her shoulder, swaying gently with each step. She hums softly as she walks, her lips opening and closing naturally, a smile at the corners of her mouth. Behind her the water buffalo follows unhurriedly, its black coat wet from the rain and faintly glistening, thin white breath puffing from its nostrils, a small brass bell on its neck swinging gently.
-(7–11s) The camera slowly arcs around to the side. The buffalo stops and lowers its head to graze; the girl pats its head, steps on the stones beside the ditch, lightly climbs onto its back, then slowly lies back, laying the lotus leaf across her chest, one leg naturally bent. The buffalo sets off again, ambling slowly forward.
-(11–15s) Close shot: she gazes up at the sky, fine rain falling softly on her face; she closes her eyes and smiles, then opens them and looks quietly at the soft grey-white clouds. The camera rises slowly into an overhead shot, climbing higher and higher: the girl lying on the buffalo's back gradually becomes a tiny dot in the endless green fields, the old ditch stretching like a thin thread into the distance and vanishing into the hazy rain mist.
-
-Character: a 16-year-old girl, delicate features, fair skin, clear eyes, an innocent smile. One long black braid tied with a red string. She wears a clean white cotton shirt and light-blue cotton trousers rolled up to her calves, with straw sandals. Neat, clean, natural and unpretentious, no heavy makeup.
-
-Setting: boundless green paddy fields, tender green seedlings planted in neat rows, crisscrossing field ridges, the distant horizon hidden in thin mist.
-
-Audio (if Muse supports audio generation): the girl's soft humming, the rustle of fine rain, the crisp tinkle of the buffalo bell, a few distant bird calls.
-
-Mood: serene, cozy, leisurely, healing — like a stretch of summer time slowed down.
-
-Avoid: facial distortion, deformed fingers, twisted buffalo limbs, character clipping, stuttering motion, flickering frames, oversaturated colors, text and watermarks.</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">

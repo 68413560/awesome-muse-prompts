@@ -17,16 +17,6 @@ A collection of prompts for generating popular 80s/90s nostalgic videos on TikTo
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/gallery/1994-summer-night-crt-tv-electric-fan"><img src="../assets/thumbs/1994-summer-night-crt-tv-electric-fan.jpg" alt="1994 Summer Night CRT TV &amp; Electric Fan" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/gallery/1994-summer-night-crt-tv-electric-fan">1994 Summer Night CRT TV &amp; Electric Fan</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code></sub><br/><sub>#Retro #Film #Night</sub><br/>
-      <sub><a href="https://www.museaigen.com/gallery/1994-summer-night-crt-tv-electric-fan"><strong>▶ Watch HD & Try →</strong></a></sub>
-      <details>
-        <summary><sub>📋 View Prompt</sub></summary>
-        <pre>A 1994 summer night inside an old Chinese bedroom with the overhead light off, half the room softly illuminated by the cool blue-white glow of a bulky CRT color television. On the wooden bed lie a glossy reddish bamboo mat and a thin floral quilt; at the bedside, a burning green mosquito coil sends up a slender wisp of blue-gray smoke. At the foot of the bed stands a vintage green metal-cage floor fan; the wooden window is open with sheer white curtains billowing gently toward a deep-blue starry summer sky and distant city lights. Deeply atmospheric retro film cinematography, low-light fine grain, quiet and nostalgic, 9:16 vertical. Subtle static pan. The vintage green fan oscillates slowly side to side, sheer curtains lift softly in the night breeze, the glowing red tip of the mosquito coil trails thin smoke upward, and soft shifting television light flickers gently across the wall. Profoundly peaceful summer-night stillness with zero visual artifacts.</pre>
-      </details>
-    </td>
-    <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/1996-dusk-corner-grocery-store"><img src="../assets/thumbs/1996-dusk-corner-grocery-store.jpg" alt="1996 Dusk Corner Grocery Store" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/1996-dusk-corner-grocery-store">1996 Dusk Corner Grocery Store</a></strong><br/>
       <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code></sub><br/><sub>#Retro #Film #Sunset</sub><br/>
@@ -34,6 +24,16 @@ A collection of prompts for generating popular 80s/90s nostalgic videos on TikTo
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>6:30 PM at dusk in a small Chinese town in 1996, with warm orange and pale violet twilight clouds. On a street corner stands an old brick-and-wood neighborhood grocery store lit by a warm incandescent bulb; the open wooden windowsill is lined with glass candy jars, vintage glass soda bottles, and colorful snack packets. On the concrete outside sits an old white chest freezer beside a large pagoda tree and a few small folding stools, while blurred silhouettes of pedestrians and cyclists pass down the distant alley. Rich 1990s everyday Chinese street atmosphere, Kodak Portra 400 film colors, soft halation, gentle film grain, cinematic composition, 9:16 vertical, no garbled Chinese text. Slow, gentle handheld cinematic push-in moving from the street corner toward the warm glowing shop window. The doorway curtain sways softly in the evening breeze, tiny moths flutter around the porch light, and a blurred bicycle silhouette glides past in the alley. Warm, tranquil, nostalgic vintage film feel.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/1994-summer-night-crt-tv-electric-fan"><img src="../assets/thumbs/1994-summer-night-crt-tv-electric-fan.jpg" alt="1994 Summer Night CRT TV &amp; Electric Fan" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/1994-summer-night-crt-tv-electric-fan">1994 Summer Night CRT TV &amp; Electric Fan</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code></sub><br/><sub>#Retro #Film #Night</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/1994-summer-night-crt-tv-electric-fan"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>A 1994 summer night inside an old Chinese bedroom with the overhead light off, half the room softly illuminated by the cool blue-white glow of a bulky CRT color television. On the wooden bed lie a glossy reddish bamboo mat and a thin floral quilt; at the bedside, a burning green mosquito coil sends up a slender wisp of blue-gray smoke. At the foot of the bed stands a vintage green metal-cage floor fan; the wooden window is open with sheer white curtains billowing gently toward a deep-blue starry summer sky and distant city lights. Deeply atmospheric retro film cinematography, low-light fine grain, quiet and nostalgic, 9:16 vertical. Subtle static pan. The vintage green fan oscillates slowly side to side, sheer curtains lift softly in the night breeze, the glowing red tip of the mosquito coil trails thin smoke upward, and soft shifting television light flickers gently across the wall. Profoundly peaceful summer-night stillness with zero visual artifacts.</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
