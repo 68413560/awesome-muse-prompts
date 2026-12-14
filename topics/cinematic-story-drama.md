@@ -8,7 +8,7 @@
 
 Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts.
 
-**3** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
+**4** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
 
 </div>
 
@@ -16,6 +16,26 @@ Film-grade AI prompts focused on dramatic storytelling, expressive character act
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/sanya-beach-white-dress-youth-film"><img src="../assets/thumbs/sanya-beach-white-dress-youth-film.jpg" alt="Sanya Beach White Dress Youth Short Film" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/sanya-beach-white-dress-youth-film">Sanya Beach White Dress Youth Short Film</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/mzixioxio155612/status/2132295006194975215">x.com</a></sub><br/><sub>#Coast #Cinematic #Portrait</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/sanya-beach-white-dress-youth-film"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Generate a ~10-second live-action realistic youth short film, native 16:9 widescreen, 1280×720, 24fps. Sanya summer beach vacation atmosphere, Japanese youth cinema aesthetic, natural and authentic with slight handheld feel. Centered on sea breeze blowing long hair and subtle shifts in gaze; quiet, free, and slightly pensive mood. Use @Image1 as the first frame, strictly preserving facial features, long black hair, white spaghetti-strap dress, seashell necklace, coconut palm, and coastline composition. Start naturally from the downward-gazing pose in the reference image as wind blows her hair, then slowly look up into the camera. Authentic smartphone-shot look.
+[Subject &amp; Appearance] An East Asian woman around 23, tall and slender with a flat waist, graceful shoulder-neck lines, and balanced proportions. Soft, slightly narrow oval face, naturally full cheeks, tapering jawline, small rounded chin. Clear deep-brown almond eyes, naturally defined lashes, faint warm-brown eyeshadow at outer corners. Slender nose bridge with sunlit tip, sheer coral-pink lips. Light summer no-makeup look; fair skin with natural peachy undertone, keeping real pores, fine skin texture, and subtle sheen from humid sea air. Thick, natural jet-black straight hair past chest length, near center part, wispy strands at forehead, edges catching faint warm-brown translucency in sunlight. Fine strands lift first in the breeze, followed by heavier locks. Expression stays relaxed, lips gently closed, gaze carrying quiet, languid detachment.
+[Outfit &amp; Accessories] Cream-white French resort maxi dress with spaghetti straps, soft square-round neckline edged with delicate wavy ruffles, natural bust ruching, fitted waist flaring into a wide flowing skirt. Lightweight cotton-linen and sheer chiffon double-layer fabric with full opaque lining; skirt billows realistically in the breeze. Delicate silver necklace with a tiny seashell pendant; small pearl stud earrings. Clean, airy Sanya resort vibe.
+[Setting &amp; Widescreen Composition] Yalong Bay beach, Sanya, on a sunny afternoon. Bright soft sunlight, clean pale-blue sky with distant fluffy white clouds. Left frame: open turquoise sea, faint tropical islands and rolling green hills, gentle waves lapping pale sand with fine white foam. Subject stands near the coconut grove edge, right of center, beside a tall slightly leaning coconut palm with brownish-gray bark texture. Right background: sunlit tropical coconut grove, pale sand, a few white umbrellas, distant blurred vacationers. Overhead palm fronds sway in the breeze, casting slowly moving dappled light across her cheek, shoulder, and white dress. Full use of 16:9 space: subject as visual center, open sea on the left, coconut grove and windblown hair on the right. Level horizon, natural spatial depth.
+[Shots &amp; Action]
+Shot 1 | First Eye Contact Under Palm Shade: Opens on a crisp close-up from crown to near waist. She stands quietly beside the palm tree, head slightly lowered, eyes cast down. Thick black hair hangs naturally by her face and over the white dress; arms relaxed at her sides. Sea breeze from screen left loosens several strands across her nose, lips, and eyes. Camera slowly pushes in with gentle handheld sway like a friend filming on a phone. She slowly lifts her gaze through windblown hair to look quietly at the camera. As wind clears the strands, both eyes become clearly visible, reflecting the bright sky. Without fixing her hair, she holds a brief, quiet gaze.
+Shot 2 | Turning Toward the Sea: Bright sunlight spills through palm fronds as the camera pulls back naturally to a waist-up medium shot, revealing more of the white dress, coastline, and turquoise sea. She shifts her gaze to screen left, then turns her head naturally toward the ocean, shoulders following lightly. The breeze strengthens, sweeping heavy black hair across her cheek to briefly veil her profile before blowing it back toward screen right. Wind lifts the white skirt, rippling the ruffled neckline and pleats; the silver seashell pendant sways with her turn. She holds a quiet profile facing the sea, sunlight rim-lighting her nose bridge, jawline, shoulder, and flying strands. Waves, palm fronds, hair, and dress move together in the wind while she remains still.
+Shot 3 | Second Eye Contact in Bright Skylight: Clean cut to a tighter facial close-up with a subtle natural low angle. She faces the camera again, chin slightly tucked, black wisps scattered across her forehead, backed by bright blue sky, softly blurred palm fronds, and sunlit shimmering sea. She looks up at the lens again. Wind parts the stray strands over her brow and eyes, revealing one eye first, then her whole face. This gaze is closer and more emotional—eyes gentle and calm, lips naturally closed, no forced smile. She slowly lifts her chin, squinting naturally into the sunlight as her long hair streams behind her. Camera gently pulls back and dips slightly, reintroducing her shoulders, neck, silver necklace, and cream-white neckline. Ends with brief natural motion blur as she looks up with hair still blowing in the breeze.
+[Cinematography &amp; Image Quality] Authentic live-action footage with the close-up natural feel of a friend filming on an iPhone rear camera, blended with the understated pale palette of Japanese summer youth cinema. Natural daylight, pale-blue sky, turquoise water, cream-white dress, jet-black hair, warm natural skin tones. Subtle digital video softness, fine film grain, natural motion blur, realistic auto-exposure shifts—allowing brief slight overexposure when sunlight enters, then recovering naturally. Sharp focus stays on eyes and face, foreground strands softly defocused, distant sea and palms retaining recognizable detail. Realistic wind and gravity physics with hair, skirt, necklace, and palm fronds moving uniformly with the sea breeze. Authentic, fresh, relaxed, story-driven coastal travel footage.
+[Audio] No background music, no dialogue, no lip movement. Retain soft sea breeze, distant waves lapping shore, rustling palm fronds, and subtle fabric flutter.
+[Negative Prompt] No face swapping, facial drift, abnormal pupils, misaligned gaze, influencer face, heavy skin smoothing, plastic skin, heavy makeup, exaggerated beauty filters, protruding belly, distorted proportions, extra limbs, outfit color shift, missing straps, transparent fabric, hair clipping through face, spontaneously growing hair, uncontrolled gale, manually brushing hair aside, sudden laughter, stiff posing, waving, speaking, repetitive head turning, looping motion, teleporting background, tilted horizon, frozen waves, excessive bokeh, heavy sunset filters, frequent zooming, slow motion, cartoon look, CG look, subtitles, watermarks, black bars, stickers.</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll"><img src="../assets/thumbs/southern-old-fishing-harbor-summer-stroll.jpg" alt="Summer Stroll at an Old Southern Fishing Harbor" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/southern-old-fishing-harbor-summer-stroll">Summer Stroll at an Old Southern Fishing Harbor</a></strong><br/>
@@ -56,6 +76,8 @@ Mood: serene, cozy, leisurely, healing — like a stretch of summer time slowed 
 Avoid: facial distortion, deformed fingers, twisted buffalo limbs, character clipping, stuttering motion, flickering frames, oversaturated colors, text and watermarks.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/forest-breeze-two-glances"><img src="../assets/thumbs/forest-breeze-two-glances.jpg" alt="Two Glances in the Forest Breeze" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/forest-breeze-two-glances">Two Glances in the Forest Breeze</a></strong><br/>
@@ -211,5 +233,7 @@ Avoid face-shape drift, pupil-size jumps, diverging eye lines, and excessive bea
 Exclude a static background, looping tree shadows, bending trunks, the pine swapping sides, and the passerby suddenly turning to steal the shot. No slow-motion freeze, repeated playback, consecutive white flashes, orbiting shots, or frequent unmotivated zooming. Preserve natural shadows and brief overexposure. No subtitles, no letterboxing, no stickers, no timecode, no watermark, no bulging abdomen, no pregnancy, no protruding belly.</pre>
       </details>
     </td>
+    <td width="33.3%" valign="top"></td>
+    <td width="33.3%" valign="top"></td>
   </tr>
 </table>

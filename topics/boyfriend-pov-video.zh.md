@@ -8,7 +8,7 @@
 
 第一人称男友视角互动 AI 视频提示词合集，涵盖日常约会、近距离眼神交流与自然对话等真实沉浸式场景。
 
-本专题共收录 **13** 条实测可用提示词，点击任意封面即可跳转官网播放高清效果并一键复刻。
+本专题共收录 **14** 条实测可用提示词，点击任意封面即可跳转官网播放高清效果并一键复刻。
 
 </div>
 
@@ -16,6 +16,16 @@
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/warm-smile-by-breezy-white-curtains"><img src="../assets/thumbs/warm-smile-by-breezy-white-curtains.jpg" alt="微风白纱窗边的温暖微笑" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/warm-smile-by-breezy-white-curtains">微风白纱窗边的温暖微笑</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/Sunshin404/status/2132083462568042506">x.com</a></sub><br/><sub>#人像 #生活实拍 #男友POV</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/warm-smile-by-breezy-white-curtains"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>写实手持手机实拍视频，柔和的自然日光。薄透白纱帘前的年轻女子自然眨眼，微风轻拂起纱帘，并吹动她深棕色长发的几缕细丝。她短暂望向窗光，随后回头看向镜头，露出含蓄而真诚的温暖微笑，轻轻将一缕碎发别到耳后。真实自然的皮肤质感，轻微的手持呼吸感与微幅晃动，柔和的日光高光，无美颜滤镜，无慢动作。安静的室内环境音伴着微弱风声，无配乐，无对白。</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/boyfriend-pov-amusement-park-campus-date"><img src="../assets/thumbs/boyfriend-pov-amusement-park-campus-date.jpg" alt="清冷女友游乐园校园约会" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/boyfriend-pov-amusement-park-campus-date">清冷女友游乐园校园约会</a></strong><br/>
@@ -149,6 +159,8 @@
 不要加入字幕、贴纸、对话气泡、时间码、水印、相机界面或片尾文字。不要切换机位、插入反打、补拍餐厅全景、自动把人物始终锁在正中央。保留两次偏到画面边上的脸、一次被手挡住的视线、一次靠得很近的食物和最后裁掉眼睛的构图。镜头移动时保持实拍速度，避免慢动作、弹跳变焦、闪白和渐黑。背景远处的灯光保留自然散焦，不添加星芒、彩色光斑或夸张的轮廓光。结尾不用亲吻音效、搞笑笑声或突然加重的鼓点。不用重复播放前面的歪头动作，也不要在最后一刻把镜头重新拉回完整正脸。让她安安静静地含着那一口食物，让手机停在离她太近的地方，歌还在唱，画面就在这里结束。</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/glasses-girl-head-tilt-wink"><img src="../assets/thumbs/glasses-girl-head-tilt-wink.jpg" alt="眼镜女孩歪头甜美眨眼" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/glasses-girl-head-tilt-wink">眼镜女孩歪头甜美眨眼</a></strong><br/>
@@ -172,8 +184,6 @@
 保留真实皮肤纹理、毛孔、细微绒毛与自然光影，镜片无生硬反光畸变，无过度磨皮、无塑料感、无明显跳帧或五官变形。</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/night-snow-street-blonde-hair-toss-follow-cam"><img src="../assets/thumbs/night-snow-street-blonde-hair-toss-follow-cam.jpg" alt="夜雪街头扬雪甩发跟拍" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/night-snow-street-blonde-hair-toss-follow-cam">夜雪街头扬雪甩发跟拍</a></strong><br/>
@@ -194,6 +204,8 @@
         <pre>9:16竖屏短视频，720×1280分辨率，10秒时长，带现场环境音与人物对白音频，真人实拍质感。严格第一人称POV视角：镜头就是男朋友的眼睛，iPhone生活抓拍风格，自然手持轻微晃动，偶尔有生活化的失焦与随意的构图。女主角林晚棠以角色参考图为准：东方大美女，黑色长发，五官精致，皮肤白皙，温柔甜美气质，身材好。男朋友本人绝不入镜，只允许他的手或前臂偶尔出现在画面边缘。画面无字幕、无水印、无特效文字。剧情亲密暧昧但得体，不越线、不露骨、不刻意暴露。场景：天台看日落，风很大，城市远景。她的长发被风吹得飞扬，她把头靠向镜头方向（男友肩头），镜头微微下倾。她轻声说：&quot;以后每个日落都一起看，好不好？&quot;风声，温柔安静。高光：落日余晖里她发丝飞舞的剪影。</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/rooftop-sunset-back-hug-pov"><img src="../assets/thumbs/rooftop-sunset-back-hug-pov.jpg" alt="天台落日环腰抱男友 POV" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/rooftop-sunset-back-hug-pov">天台落日环腰抱男友 POV</a></strong><br/>
@@ -204,8 +216,6 @@
         <pre>真实iPhone生活抓拍。全程严格第一人称：镜头就是男友的眼睛，男友本人绝不入镜，只允许手或前臂偶尔出现在画面边缘。 人物：年轻东方美女，黑色长发被落日染成金红色，穿长裙，裙摆飞扬。 场景：天台，黄昏，落日正缓缓下沉，天空从金红过渡到紫。 剧情： 0-2秒：她背对镜头迎着风张开手臂，长发和裙摆飞扬，落日给她镀上金边，美得像画。 2-4秒：镜头走近，她回头，逆光中的笑脸温暖又明亮。 4-6秒：两条前臂入镜从身后轻轻环住她的腰，她身体微微后靠，靠在镜头前（男友怀里）。 6-10秒：两人一起看太阳落下去，天空色彩变幻，她轻声说&quot;明天还来看&quot;，镜头轻晃（男友答应）。 对白：&quot;明天还来看。&quot; 声音：天台风声、远处城市隐约的人声。不要字幕、水印、logo。</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/living-room-doodle-pouty-cheeks-pov"><img src="../assets/thumbs/living-room-doodle-pouty-cheeks-pov.jpg" alt="客厅涂鸦鼓脸求夸男友 POV" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/living-room-doodle-pouty-cheeks-pov">客厅涂鸦鼓脸求夸男友 POV</a></strong><br/>
@@ -226,6 +236,8 @@
         <pre>9:16竖屏短视频，720×1280分辨率，10秒时长，带现场环境音与人物对白音频，真人实拍质感。严格第一人称POV视角：镜头就是男朋友的眼睛，iPhone生活抓拍风格，自然手持轻微晃动，偶尔有生活化的失焦与随意的构图。女主角林晚棠以角色参考图为准：东方大美女，黑色长发，五官精致，皮肤白皙，温柔甜美气质，身材好。男朋友本人绝不入镜，只允许他的手或前臂偶尔出现在画面边缘。画面无字幕、无水印、无特效文字。剧情亲密暧昧但得体，不越线、不露骨、不刻意暴露。场景：海边日落，沙滩。她穿着白色长裙，提着裙摆在前面跑，突然回头喊：&quot;快点呀！&quot;裙摆被海风扬起，长发飞舞，笑容比落日还耀眼。海浪声，唯美到失语。高光：她回头那一瞬——白裙、海风、落日。</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/late-night-rock-paper-scissors-pov"><img src="../assets/thumbs/late-night-rock-paper-scissors-pov.jpg" alt="深夜客厅猜拳耍赖男友 POV" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/late-night-rock-paper-scissors-pov">深夜客厅猜拳耍赖男友 POV</a></strong><br/>
@@ -236,8 +248,6 @@
         <pre>竖屏 9:16，第一人称男友视角（POV），接上一集小龙虾之夜。深夜公寓客厅，真实 iPhone 手机生活抓拍。整体氛围：夜宵后的幼稚较劲——&quot;三局两胜，赢的人可以提一个要求&quot;。人物为同一位年轻成年东方女性，宽大深色 T 恤、赤脚，头发随意挽起，斗志满满。 【视角铁律：全程严格第一人称，镜头就是男友的眼睛，男友本人绝不入镜，只能听见他的声音和笑声。】 0-2 秒： 茶几上小龙虾残局收了一半，两罐可乐摆在中间。她盘腿坐在地毯上，眼睛一转有了坏主意，拍拍身边的空位，兴冲冲看向镜头：&quot;来！石头剪刀布，三局两胜——赢的人可以提一个要求，什么要求都行！&quot;镜头（你）笑着坐下，画面轻晃。 2-5 秒： 第一局：镜头里你的手和她的手同时入画——&quot;石头、剪刀、布！&quot;她出布，你出石头，她赢。她兴奋地握拳小声&quot;耶&quot;了一下，得意地晃脑袋。第二局：她出剪刀，你出布，她又赢！她凑近镜头挑眉，拖长音：&quot;哎呀——运气真好呢。&quot;手指得意地在你面前晃了晃。 5-8 秒： 决胜局，两人都认真起来。她一字一顿地数：&quot;三——二——一！&quot;两只手同时出手：她出石头，你出布，你赢！你笑着举起获胜的手在镜头前晃了晃。她不敢相信地瞪大眼睛，立刻耍赖，摆手：&quot;不行不行！刚才那局不算，我手滑了，重来！&quot;说着就要抓你的手再来一局。 8-10 秒： 你（画外音，低沉带笑）按住她的手：&quot;愿赌服输。说吧，什么要求都行。&quot;她安静了一秒，眼珠一转，坏笑着凑近镜头，声音放轻：&quot;那……你给我剥一辈子虾。&quot;说完自己先不好意思地笑出来，伸手捂住镜头像害羞挡脸，镜头在她的笑声和掌心的黑暗里结束。 人物表现：同一位年轻成年东方女性，游戏状态：兴奋、得意、耍赖、害羞四连。亲密方式是手部游戏互动、凑近镜头、最后的情话杀——全是情侣间才有的幼稚甜蜜，不做露骨色情动作。 镜头语言：iPhone 主摄普通视频模式，真实手持感，坐姿视线高度，轻微晃动与对焦呼吸。出拳瞬间允许小幅跟随晃动。10 秒一个连续镜头不切镜。不用稳定器感、大幅推拉、环绕、慢动作。 环境动态：客厅暖光稳定；茶几上的小龙虾空盒、可乐罐（其中一罐&quot;滋&quot;地打开）；地毯褶皱；她凑近时发丝轻晃。 声音：两人齐声喊&quot;石头剪刀布&quot;、她的欢呼&quot;耶&quot;、耍赖时的笑声、可乐罐开启的&quot;滋&quot;声、你的低笑、最后那句放轻的&quot;你给我剥一辈子虾&quot;和她捂住镜头的笑声。 限制：全程第一人称、男友绝不入镜；手部出镜多，绝对不要手指畸形、多指或手部变形；不要夸张扭腰走秀、不要快速甩头发、不要刻意撕扯或暴露衣服、不要低俗走光或露骨色情内容、不要胸部或腿部局部特写、不要身体比例变化、不要衣服变形、不要面部漂移、不要过度磨皮、不要电影级浅景深、不要商业广告写真感。</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/new-dress-playful-wink-chase-pov"><img src="../assets/thumbs/new-dress-playful-wink-chase-pov.jpg" alt="新裙试穿魅惑眨眼追逐 POV" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/new-dress-playful-wink-chase-pov">新裙试穿魅惑眨眼追逐 POV</a></strong><br/>
@@ -258,6 +268,8 @@
         <pre>中文提示词： 【POV男友视角，第94集，10秒，9:16竖屏】真实iPhone生活抓拍。全程严格第一人称：镜头就是男友的眼睛，男友本人绝不入镜，只允许手或前臂偶尔出现在画面边缘。 人物：年轻东方美女，黑色长发，侧脸绝美，是那种风一吹就美到不像话的类型。 场景：傍晚江边，晚风正劲，江面波光粼粼，远处灯火初上。 剧情： 0-2秒：她站在江边栏杆前，晚风把长发吹乱，她抬手把发丝别到耳后，侧脸在暮色里美得惊人。 2-5秒：镜头慢慢靠近，她转头看向镜头，发丝还在飞扬，对着镜头轻轻笑。 5-7秒：一条前臂入镜，男友伸手帮她按住被风吹乱的头发，她顺势靠过来，头轻轻靠在镜头旁边（男友肩头）。 7-10秒：两人一起看江面，江风拂面，远处灯火闪烁，她轻声说&quot;真好&quot;，镜头微微晃动（男友点头）。 对白：&quot;真好。&quot; 声音：江风声、水声。不要字幕、水印、logo。</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/playful-girlfriend-handheld-pov"><img src="../assets/thumbs/playful-girlfriend-handheld-pov.jpg" alt="女友撒娇亲昵手机 POV" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/playful-girlfriend-handheld-pov">女友撒娇亲昵手机 POV</a></strong><br/>
@@ -268,8 +280,6 @@
         <pre>女朋友向我撒娇，亲昵，手机拍摄视角，有晃动感觉</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/boyfriend-pov"><img src="../assets/thumbs/boyfriend-pov.jpg" alt="男友 POV" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/boyfriend-pov">男友 POV</a></strong><br/>
@@ -285,7 +295,6 @@
 负面约束：不切镜、不换景、不瞬移；男友不露脸、不完整出镜；女主不夸张表演、不瞪眼不咧嘴；无文字、无水印、无 Logo。</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
     <td width="33.3%" valign="top"></td>
   </tr>
 </table>
