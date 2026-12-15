@@ -8,7 +8,7 @@
 
 Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting.
 
-**25** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
+**33** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
 
 </div>
 
@@ -37,6 +37,97 @@ Realistic front-camera selfie and everyday vlog AI video prompts with natural ha
       </details>
     </td>
     <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/seoul-first-snow-night-selfie-vlog"><img src="../assets/thumbs/seoul-first-snow-night-selfie-vlog.jpg" alt="Seoul First Snow Night Selfie Vlog" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/seoul-first-snow-night-selfie-vlog">Seoul First Snow Night Selfie Vlog</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/kkkm2238/status/2132521341966524648">x.com</a></sub><br/><sub>#Selfie Vlog #Winter Snow #Night</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/seoul-first-snow-night-selfie-vlog"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Maintain exact facial consistency with the original image throughout—same face, features, face shape, makeup, and hairstyle; keep the white fluffy earmuffs and oatmeal-colored knit scarf unchanged. Front-camera selfie POV: the girl holds her phone at arm's length with one outstretched hand, camera staying about an arm's distance ahead as she walks slowly down a snowy Seoul street on the first snow night, with subtle handheld shake and gentle body bobbing with each step.
+At the start, she looks into the lens while walking, snowflakes landing on her hair and bangs as she blinks slowly a few times. Then she glances up at the falling snow, lips slightly parted in mild surprise. Returning her gaze to the camera, she tucks her chin into her scarf as if chilly and keeps strolling forward. Finally, her eyes curve softly with a faint sweet smile, nose tip slightly flushed from the cold, looking gentle and happy. Movements stay slow, natural, and continuous like a casual walking vlog on the first snow night.
+Snowflakes drift steadily through the air, glistening under streetlights, with a few softly blurred flakes passing in the foreground. A light breeze from walking stirs her long dark brown hair, loose strands fluttering beside her face. The blurred background recedes steadily: warm yellow cafe windows glide past on the left, snow-dusted parked cars and trees pass by one by one, distant pedestrians with clear umbrellas walk toward her, and headlights and streetlights form soft bokeh. Soft, steady warm yellow street and shop lights illuminate her face, blending warm and cool tones into a romantic mood. Authentic smartphone footage texture, subtle noise and grain, realistic style.
+Avoid: facial distortion, face swap, altered features or face shape, exaggerated expressions, wide laughing, sharp head turns, side profile, looking down, snow blocking eyes, blizzard, disappearing earmuffs, deformed scarf, obscured or blurry face, extra hands, malformed fingers, twisted arms, stiff walk, fast or abrupt movements, heavy camera shake, flickering light, background jump cuts, static background, cartoon, anime snow, plastic skin, over-smoothing.</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/late-night-convenience-store-selfie-vlog"><img src="../assets/thumbs/late-night-convenience-store-selfie-vlog.jpg" alt="Late-Night Convenience Store: Cyber Girlfriend Selfie Vlog" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/late-night-convenience-store-selfie-vlog">Late-Night Convenience Store: Cyber Girlfriend Selfie Vlog</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/kkkm2238/status/2132765501227237868">x.com</a></sub><br/><sub>#Portrait #Handheld #Selfie Vlog</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/late-night-convenience-store-selfie-vlog"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Front-facing smartphone selfie video of a woman wearing a black knit beanie, black hoodie, thin silver necklace, and black chain bag strap. Setting: late-night Seoul convenience store. Action: one arm extends straight along the left edge of the frame holding the phone at arm's length with slight handheld shake, while her other hand holds an iced Americano. She begins quietly looking at the camera, blinking with a calm, subtle expression. She raises the cup to drink, biting the straw while looking up at the camera, lowers the cup and gently swirls it, briefly glances toward the snack shelves, and finally lifts the cup beside her cheek with a faint smile. Background: Seoul convenience store with instant noodles and rice balls stocked on the left, refrigerated drink coolers on the right, street lights visible through the glass, softly blurred. Lighting: bright, even, steady overhead white lighting in a cool white tone. Texture: authentic front-camera smartphone footage with slight noise and grain, realistic style. Slow, fluid, natural movements with a late-night daily vlog atmosphere.
+
+Negative prompt: third-person view, zoom in, zoom out, disappearing selfie arm, facial distortion, face swap, shifting facial features, changing face shape, exaggerated expression, laughing, large head turn, side profile, looking down, disappearing beanie, obscured face, blurry face, extra hands, extra arms, deformed fingers, warped cup, disappearing straw, disappearing ice, fingers merging into cup, fast movement, sudden motion, heavy camera shake, flickering light, background jump cuts, garbled or flickering text, cartoon, plastic skin, over-smoothed skin.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/seoul-restaurant-candlelight-selfie-vlog"><img src="../assets/thumbs/seoul-restaurant-candlelight-selfie-vlog.jpg" alt="Seoul Restaurant Candlelight Selfie Vlog" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/seoul-restaurant-candlelight-selfie-vlog">Seoul Restaurant Candlelight Selfie Vlog</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/kkkm2238/status/2132780919438413978">x.com</a></sub><br/><sub>#Selfie Vlog #Portrait #Night</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/seoul-restaurant-candlelight-selfie-vlog"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Reference female character, consistent face, features, and makeup. Loose low-bun dark brown hair with stray strands, clear skin with realistic texture, subtle makeup, soft nude lips, gentle expression. Wearing double fine silver layered necklaces, black chain bag strap, dark brown ribbed knit sweater with soft texture. Real smartphone front-camera footage, 9:16 vertical, close-up, arm visible in lower-left edge. Static camera with natural slight handheld shake. Sitting in an upscale Seoul restaurant, body slightly angled, looking into lens. Slow, continuous motion: blinks, subtle smile, hand reaches up to tuck hair behind ear, head tilt toward candlelight then back to lens, soft smile. Warm restaurant lighting, flickering candlelight, cinematic depth of field, dark wood background. Authentic, grainy, realistic skin texture, high-end date night atmosphere, no excessive smoothing.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/mall-bestie-mirror-selfie-vlog"><img src="../assets/thumbs/mall-bestie-mirror-selfie-vlog.jpg" alt="Mall Bestie Mirror Selfie Vlog" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/mall-bestie-mirror-selfie-vlog">Mall Bestie Mirror Selfie Vlog</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/fffli0208/status/2132719382967337177">x.com</a></sub><br/><sub>#Portrait #Selfie Vlog #Handheld</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/mall-bestie-mirror-selfie-vlog"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>9:16 vertical video, 10s, 24fps, 240-frame, one-take mirror selfie, authentic mobile footage, 26mm wide angle. Use first frame as reference. Strictly lock identity, features, physique, hair, and clothing for two 20-year-old Asian women; no face-swapping. Left girl: long black straight hair, black sleeveless top, light gray skirt, silver bracelet, holding pink smartphone. Right girl: long dark brown hair, off-white short-sleeve dress, pearl earrings, index finger touching cheek. 0-1s: Maintain initial composition. Left girl looks at screen, right girl smiles, finger on cheek. 1-3s: Right girl leans head on left girl's shoulder, lowers hand. Left girl looks up, eye contact with gentle smiles. 3-5s: Left girl raises phone 10cm, adjusts angle. Right girl fixes hair, both look into mirror. 5-7s: Right girl makes natural 'V' gesture, slight head tilt. Left girl smiles, leans in, shoulders touch. 7-10s: Right girl lowers hand, both lean toward mirror. Left girl extends phone, transition to medium close-up. Soft smiles, natural eye contact, no freeze-frame. [Camera] Handheld POV controlled by pink phone. Movement reflects phone's lift, tilt, and forward motion. Fixed focal length, natural subtle handheld shake, no digital zoom. [Texture] Mall environment, warm lighting, escalator, glass reflections. Detailed skin texture, natural lip/eye reflections, hair physics, clothing wrinkles. Natural, non-synchronized blinking and breathing. [Negative] No face-swap, distorted features, background warping, floating hands, extra phones, mechanical movement, exaggerated expressions, over-smoothing, flashing. No dialogue, music, or subtitles. Natural ambient mall audio.</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/cold-vibe-midnight-selfie-vlog"><img src="../assets/thumbs/cold-vibe-midnight-selfie-vlog.jpg" alt="Cold Tone Midnight Selfie Vlog" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/cold-vibe-midnight-selfie-vlog">Cold Tone Midnight Selfie Vlog</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/ZX2023225/status/2132407329522176192">x.com</a></sub><br/><sub>#Selfie Vlog #Portrait #Night</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/cold-vibe-midnight-selfie-vlog"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>10s realistic mobile selfie video, 16:9, 720p, 24fps. Lock first frame to @image1: Asian female, 23, delicate oval face, soft jawline, deep brown almond eyes, straight nose, matte rose lip. Cold-toned light makeup, fair skin, gray-brown eyeshadow, light blush. Dark brown hair in low bun with black claw clip, loose strands framing face. Wearing off-shoulder gray knit top, silver stud earrings, thin silver chain. Midnight high-rise apartment background, blurry city lights through floor-to-ceiling window, dark interior, cinematic low-light environment. Filmed with iPhone front camera, close-up, slightly elevated angle, handheld jitter, natural skin texture, subtle noise. Action: Start with pose from @image1, hand touching hair near ear; slowly tuck hair behind ear, drop hand naturally along face, tilt head, stare calmly into lens with cold, indifferent expression, no smiling. Stable exposure, cold white front-fill light, no background music, no voice. High quality, realistic skin pores, avoid plastic/CG/AI filter artifacts.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/beach-selfie-vlog-reveal"><img src="../assets/thumbs/beach-selfie-vlog-reveal.jpg" alt="Beach Selfie Vlog Lip-Sync Reveal" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/beach-selfie-vlog-reveal">Beach Selfie Vlog Lip-Sync Reveal</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/Allin1828/status/2132417312070201514">x.com</a></sub><br/><sub>#Selfie Vlog #Coast #Hand Gestures</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/beach-selfie-vlog-reveal"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>10s realistic vlog, vertical 9:16, 720x1280, 28fps, white flash transition. A woman on a sunny beach, standing between sand and sea. First frame: she holds a bright-screen smartphone horizontally covering her face, with a live selfie preview on-screen. At 2s, she quickly lifts the phone to the upper-right, revealing her real face. She lowers the phone to her right hip, lip-syncing while swaying slightly. At 5.3s, her left hand touches her dress hem; at 6.5s, she reaches out towards the camera with curled fingers. At 7.6s, she glances left, looks back, and at 8.4s retracts her hand, ending with a slight head tilt and smile. Daytime beach background, soft sunlight, natural reflections on water. The woman has dark brown hair, wispy bangs, and a white floral dress with a silver heart necklace. Phone preview matches her features. Consistent perspective, natural skin tones, steady white balance. No face morphing, no disappearing phone, no background flickering, no hand distortion.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/neon-street-tweed-selfie-video"><img src="../assets/thumbs/neon-street-tweed-selfie-video.jpg" alt="Neon Street Tweed Selfie Video" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/neon-street-tweed-selfie-video">Neon Street Tweed Selfie Video</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/Yuzixuan99/status/2132369687736639570">x.com</a></sub><br/><sub>#Portrait #Selfie Vlog #Hand Gestures</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/neon-street-tweed-selfie-video"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Generate a realistic ~10.00-second vertical selfie video, 9:16 aspect ratio, 30 fps, 720×1280. A young adult woman with long straight golden-brown hair wearing a Chanel-style tweed set stands along a neon-lit city street, performing a short rhythmic hand-gesture routine to a fixed smartphone camera. One continuous take with smooth motion and the authentic look of a casual street-side front-camera phone video. She starts with a slight pout and wagging index finger, then presses her palms together and tilts her head pretending to sleep, rises to point both index fingers at the lens, places open palms flat against her chest, and finally makes a two-hand heart while leaning closer and smiling with squinting eyes. Her expression transitions from playfully serious early on to relaxed and affectionate at the end. [Subject, Outfit &amp; Background] Average build, soft oval face with slightly full cheeks, natural flat brows, dark brown eyes, softly shaded nose bridge, light coral-pink lips. Light makeup with fine outer lashes and eyeliner, clean lip borders, faint skin texture visible on the cheeks and nose up close. Subtle natural shadows under the eyes, lower lip, and chin; forehead and nose highlights shift gently with head angle. Preserve natural smartphone softness; cheeks lift and eyelids narrow when smiling, with realistic close-up facial perspective as she leans forward. Center-parted straight hair past her chest: slightly darker warm-brown roots transitioning to muted honey-golden brown lengths with fine pale-gold highlights under light. Two long front sections drape over her shoulders onto the tweed jacket, ends reaching her upper abdomen. Face-framing strands glide softly along her cheeks as she turns, ends trailing slightly; hair swings with head tilts and settles back naturally with gravity, showing stray flyaways and wispy uneven ends. Wearing an open black-and-white tweed Chanel-style jacket with natural shoulders, pearl buttons, and white trim along the front and cuffs over a plain off-white inner top. Soft gray tweed texture with natural sleeve creases and seams when raising her arms; short clean light-pink nails and natural knuckle creases when fingers bend. Background is a neon city street with colorful signs. A small neon sign sits behind her right shoulder at about four-fifths frame width and mid-height. The right side is slightly brighter, fading into soft night tones on the left under ambient outdoor streetlights. Soft illumination covers her face and upper body, catching her hair crown, nose bridge, and fabric folds. Three main color blocks—neon lights, honey-brown hair, and tweed set—complement her natural warm skin tone. [Camera &amp; Composition] Vertical smartphone fixed at eye level with subtle front-camera close-up perspective. Opens framed from head to flat abdomen, face centered horizontally with ~1/7 headroom, long hair framing both sides into the lower frame. Eyes sit around the upper third; the neon sign sits lower behind her for natural depth. Both shoulders and upper arms stay in frame; hands enter naturally from the bottom edge, index-finger gestures staying mostly between chest and chin. Background and sign stay fixed while shot scale changes solely as she leans, straightens, and approaches the lens. Horizontal swaying briefly lets her shoulder or hair occlude the sign before revealing it in place. The first eight seconds clearly capture her face and gestures; the ending moves into a close-up of her face and hand heart, hair crown naturally extending past the top edge with dark jacket edges at the bottom and sides. Allow slight motion blur during quick forward hand moves, snapping sharp once paused, with steady skin tone and exposure. [Continuous Performance &amp; Constraints] Maintain smooth rhythmic continuity. Clean frame with no subtitles, text, logos, watermarks, borders, or stickers. Avoid sudden cuts, frame skips, digital zoom, background drift, heavy bokeh, over-smoothed skin, protruding belly, or pregnant appearance. Keep facial proportions, hair part, root color, and moving jacket trim consistent throughout. Keep fingertip directions and contact clear—no extra fingers, fused fingers, palm clipping, or abrupt heart distortion. Transitions flow naturally through wrists, elbows, and shoulders with complete lift, contact, hold, and release motions.</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/midnight-apartment-cold-selfie-vlog"><img src="../assets/thumbs/midnight-apartment-cold-selfie-vlog.jpg" alt="Midnight Apartment Cold-Vibe Selfie" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/midnight-apartment-cold-selfie-vlog">Midnight Apartment Cold-Vibe Selfie</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/mzixioxio155612/status/2132364483616235902">x.com</a></sub><br/><sub>#Selfie Vlog #Night #Portrait</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/midnight-apartment-cold-selfie-vlog"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>10s realistic mobile phone selfie vlog, 16:9 horizontal, continuous single-shot. Strictly follow @Image1 for facial identity (23yo E. Asian female, oval face, muted mauve lips, cold-toned minimal makeup). Outfit: light grey off-shoulder slim-fit knit top. Setting: high-rise apartment at night, large window with blurred city lights. Lighting: cold white front-fill flash, high contrast, authentic skin texture with visible pores. Movement: start with @Image1 pose, gently tuck stray hair behind ear, revealing silver stud earring, then slowly lower hand. Neutral, aloof expression throughout, eye contact with camera, no smiling. Handheld iPhone camera shake, natural breathing, no transitions, no music, high-fidelity, photorealistic.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/golden-hour-hillside-walking-selfie-vlog"><img src="../assets/thumbs/golden-hour-hillside-walking-selfie-vlog.jpg" alt="Golden Hour Hillside Walking Selfie Vlog" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/golden-hour-hillside-walking-selfie-vlog">Golden Hour Hillside Walking Selfie Vlog</a></strong><br/>
       <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/zaihexx/status/2132105762319007861">x.com</a></sub><br/><sub>#Selfie Vlog #Sunset #Handheld</sub><br/>
@@ -46,8 +137,6 @@ Realistic front-camera selfie and everyday vlog AI video prompts with natural ha
         <pre>Raw candid iPhone front-camera selfie video, vertical 9:16 full-screen, handheld walking POV with natural footsteps shake, 10 seconds, 30fps. Strictly locking onto the exact face, identity, and details from the reference image: a young East Asian woman with an authentic unretouched face, natural skin texture, dark expressive eyes, soft rose-pink slightly parted lips, wispy choppy air bangs, and long straight jet-black hair, wearing a wrinkled pale pastel-pink collared button-down shirt with top buttons undone. Walking across an open grassy hillside at golden hour sunset, she holds her phone to record herself—starting with a frontal close-up selfie identical to the reference image, then extending her arm farther and lifting the camera higher into a wide high-angle downward shot showing her upper body and the sunlit grassy field behind her. Strong wind blows her long black hair and bangs dynamically, with loose strands frequently sweeping across and partially veiling her face. Warm low-angle sunset sunlight grazes her cheek, authentic smartphone sensor grain, stable facial identity, photorealistic. Ambient wind sound only, no speech or music.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/ferris-wheel-couple-selfie"><img src="../assets/thumbs/ferris-wheel-couple-selfie.jpg" alt="Ferris Wheel Couple Selfie" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/ferris-wheel-couple-selfie">Ferris Wheel Couple Selfie</a></strong><br/>
@@ -58,6 +147,8 @@ Realistic front-camera selfie and everyday vlog AI video prompts with natural ha
         <pre>A couple riding a Ferris wheel, the guy holding a phone to take a selfie as the girl leans in close to the camera.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/seaside-denim-girl-handheld-selfie-one-take"><img src="../assets/thumbs/seaside-denim-girl-handheld-selfie-one-take.jpg" alt="Seaside Denim Girl Handheld One-Take Selfie" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/seaside-denim-girl-handheld-selfie-one-take">Seaside Denim Girl Handheld One-Take Selfie</a></strong><br/>
@@ -209,8 +300,6 @@ The frame settles into a more readable angle: upper body left, gray jeans right,
 Extending backward, a front layer before the ear curves along the jawline while the back layer drapes over her shoulder down her back. As she nears the phone, hair ends may exit frame while long continuous strands stay visible past her shoulder. Both sides vary slightly in thickness—one slips behind her shoulder as she turns, the other falls along the neckline. Loose ends with subtle length variations let a touch of window light filter through the edges.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/golden-hour-car-selfie-portrait"><img src="../assets/thumbs/golden-hour-car-selfie-portrait.jpg" alt="Golden Hour Car Selfie Portrait" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/golden-hour-car-selfie-portrait">Golden Hour Car Selfie Portrait</a></strong><br/>
@@ -222,6 +311,8 @@ Extending backward, a front layer before the ear curves along the jawline while 
 Avoid: facial distortion, face swap, altered features, changed face shape, exaggerated expressions, large head turns, side profile, looking down, obstructed face, blurry face, extra hands, deformed fingers, disappearing seatbelt, severe camera shake, flickering light, static window background, cartoon, plastic skin, over-smoothing.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/night-street-selfie-handheld-move"><img src="../assets/thumbs/night-street-selfie-handheld-move.jpg" alt="Night Street Selfie Handheld Move" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/night-street-selfie-handheld-move">Night Street Selfie Handheld Move</a></strong><br/>
@@ -353,8 +444,6 @@ Parameters:
 Negative prompt: face swap, clothing changes, toast deformation, heart shape disappearing, deformed fingers, extra limbs, flickering, lighting jumps, low resolution, watermark, subtitles.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/gallery-milk-tea-face-lock-selfie"><img src="../assets/thumbs/gallery-milk-tea-face-lock-selfie.jpg" alt="Gallery &amp; Milk Tea Shop Face-Locked Selfie" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/gallery-milk-tea-face-lock-selfie">Gallery &amp; Milk Tea Shop Face-Locked Selfie</a></strong><br/>
@@ -401,6 +490,8 @@ No face drift, facial feature reshaping, oily shiny skin, porcelain-white skin s
 Match the two segments with a hard cut at a similar frontal framing. No on-camera speaking, no subtitles, and no music throughout; only ambient location sound. Voiceover and background music are added in post.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/handheld-forest-selfie-waist-orbit"><img src="../assets/thumbs/handheld-forest-selfie-waist-orbit.jpg" alt="Handheld Forest Selfie Waist Orbit" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/handheld-forest-selfie-waist-orbit">Handheld Forest Selfie Waist Orbit</a></strong><br/>
@@ -647,8 +738,6 @@ The final close-up leaves a very narrow margin above the head, and the warm-colo
 Avoid short hair, chin-length ends, hard wig edges, highlights, ponytail, twin braids, thick blunt bangs, strands covering both eyes as a whole sheet, sudden doubling of hair volume, hair ends growing into the arm. Avoid black top, printed trench coat, silver decorations on the chest, text on clothing, differently colored shoulder straps, long sleeves, shirt, loose long hem, black skirt, long trousers, tight leggings, skirt fabric turning into glossy leather. Avoid extra hands, duplicated fingertips, drifting dress buttons, disappearing belt loops, reversed wrists, fingers sticking to the fabric. Avoid curved stone street, distant buildings changing position, town-edge scenery passing into the street, auto-leveled horizon, black corners from rotating textures, horizontal black bars, split screen, hard cuts, slow motion, freeze-frame ending. Avoid waxy skin smoothing, sharpened white edges, fog covering the whole image, subtitles, watermarks, and UI icons.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/white-wall-selfie-extreme-close-up"><img src="../assets/thumbs/white-wall-selfie-extreme-close-up.jpg" alt="White-Wall Selfie Extreme Close-Up" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/white-wall-selfie-extreme-close-up">White-Wall Selfie Extreme Close-Up</a></strong><br/>
@@ -659,6 +748,8 @@ Avoid short hair, chin-length ends, hard wig edges, highlights, ponytail, twin b
         <pre>Subject: the female lead is the white-wall selfie girl character reference; lock facial features, hairstyle, outfit, and accessories for consistency. Scene: an indoor white-wall selfie setting with a fixed white wall; the reference image is only for the character's appearance and does not lock the first frame. Music: create an original female-vocal R&amp;B-pop track with a clear beat and flirtatious tension, around 100-108 BPM, low bass plus short electronic drum hits; camera pick-ups/set-downs and sudden face push-ins land on the beat. Layer clothing rustle, hair brushing, close-range breathing, soft laughter, and indoor room tone. Camera and editing logic (key): not a single smooth one-take. The character shoots a front-facing phone selfie and the camera is always handheld by her, but with a clear sense of camera interaction and switching-the phone can suddenly be lowered (the frame briefly drops to a medium close-up of chest/waist/abdomen/thighs, with a slight compositional jolt), then suddenly be raised again right up to her face; there can also be hard cuts or quick jump cuts between an extreme face close-up and a slightly farther medium close-up. Every time she raises the phone, the viewer should feel extremely close to her. No gimbal throughout; random handheld shake. No dialogue, no lip sync. Visual beats: 1) Opening medium close-up: from waist/abdomen to upper body; a white short-sleeve ribbed deep U-neck top lets the inner layer edge and natural neck/chest lines show faintly with her breathing; she shifts her weight left and right and swings her hands, and the phone may first be held low to capture her body movement. 2) Sudden raise to face: the front camera instantly fills the frame with eyes, nose tip, and lips; refined makeup (pink-coral lips, subtle eyeliner, stray hairs sticking to cheeks) fills the image; her expression shifts between shy and flirtatious-first lowering her eyes and pressing her lips together, then raising her eyes to lock onto the lens, tilting her head slightly, blinking lightly, with a faint almost-smile. 3) Lower again or pull back slightly: back to above the chest, brushing hair and turning her head; on the next beat she suddenly raises the phone to her face again to catch expression changes. One extremely close lower-face/lip close-up can be inserted. 4) Ending holds on a face-hugging close-up, with ambiguous eye contact and breathing rising and falling. Hard image-quality constraints: realistic phone front-camera video with a Douyin influencer beauty filter, not a clean, rigid high-definition master. The beauty filter softly brightens the skin tone, but there are still tiny random grain and a small amount of chroma noise in the midtones; when raising/lowering the phone and pushing into the face, clear motion smear and brief defocus appear; focus breathing, rolling shutter, exposure/white-balance pumping, denoise smearing, and platform compression blocks are all retained. Facial features are recognizable but not sharp everywhere. 720p; no text watermark, no noise-free look, no all-sharp look, no HDR, no studio retouching, no gimbal smoothing.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/warm-light-kneeling-selfie-video"><img src="../assets/thumbs/warm-light-kneeling-selfie-video.jpg" alt="Warm-Light Kneeling Selfie Video" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/warm-light-kneeling-selfie-video">Warm-Light Kneeling Selfie Video</a></strong><br/>
@@ -733,8 +824,6 @@ Near-silent nighttime ambient sound, possibly very faint ambient background nois
 Face shape drift, facial feature proportions jumping, unnatural mouth movements, both eyes tightly closed at the same time, stiff expression, hair suddenly changes color or disappears, outfit changes style, landscape orientation, camera cuts, large shaking, watermark, subtitles, visual effects, abrupt slow motion, motion looping, black screen at the beginning, black screen at the end, plastic skin texture.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/white-sweater-twin-tails-wardrobe-hand-dance"><img src="../assets/thumbs/white-sweater-twin-tails-wardrobe-hand-dance.jpg" alt="White Sweater Twin-Tails Wardrobe Hand Dance" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/white-sweater-twin-tails-wardrobe-hand-dance">White Sweater Twin-Tails Wardrobe Hand Dance</a></strong><br/>
@@ -809,6 +898,8 @@ In the last second, split the smile into very fine changes. As she shifts from o
 Exclude horizontal orientation, camera switching, orbiting camera, automatic face push-in, background tilting with the head, distorted cubbies, blown-out white patches, clothing color shift, colored collar, patterns or logos, hats, high ponytail, hair strands disappearing into thin air, waxy skin smoothing, facial feature jitter, blank stare. Exclude extra hands, extra fingers, reversed knuckles, an index finger passing through the other hand, a heart that cannot close, palms stuck together, cuffs swallowing fingers. Exclude frame jumps when switching sides, repeated heart gesture, arms crossed over the shoulders, waving at the end, slow fade to black, text stickers, subtitles, and watermarks.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/night-street-phone-face-reveal-video"><img src="../assets/thumbs/night-street-phone-face-reveal-video.jpg" alt="Night Street Phone Face Reveal" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/night-street-phone-face-reveal-video">Night Street Phone Face Reveal</a></strong><br/>
@@ -832,8 +923,6 @@ The camera slowly pushes in for an extreme, highly detailed close-up of the woma
 Handheld camera feel, 4k, photorealistic, cinematic lighting, moody color grading, masterpiece.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/night-sidewalk-playful-hand-gesture-routine"><img src="../assets/thumbs/night-sidewalk-playful-hand-gesture-routine.jpg" alt="Night Sidewalk Playful Hand Gesture Routine" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/night-sidewalk-playful-hand-gesture-routine">Night Sidewalk Playful Hand Gesture Routine</a></strong><br/>
@@ -844,6 +933,8 @@ Handheld camera feel, 4k, photorealistic, cinematic lighting, moody color gradin
         <pre>Create a 10-second, 9:16 vertical realistic nighttime street hand-gesture video, generated entirely from text. One continuous shot with no cuts, transitions or outfit changes. CHARACTER: One adult East Asian woman, approximately 25 years old, with a small oval face, dark almond-shaped eyes, extended eyeliner, long lashes, pronounced pink blush and glossy rose-pink lips. Very long, voluminous chestnut-brown hair with loose waves, airy bangs and lifted roots. She wears a loose oatmeal-gray knit sweater with a large fuzzy brown-and-cream animal graphic on the front. The ribbed neckline folds diagonally across the upper chest, with three brown buttons beside one shoulder. Colorful beaded bracelets decorate both wrists, with several decorative rings and long pale manicured nails. Preserve her face, hairstyle, sweater pattern and jewelry throughout. SETTING: A paved sidewalk beside a city intersection at night. Gray rectangular paving stones and a narrow reddish paving strip extend behind her. A zebra crossing, traffic-light poles, occasional passing cars and distant apartment-window lights remain visible against the dark sky. Keep the background spatially coherent. Vehicles stay on the road behind her. CAMERA AND LIGHT: An off-screen operator holds a phone around her eye level, framing her from above the hair to below the waist. Keep enough room for both hands beside her face and above her head. Small handheld drift, nearly constant subject size and no deliberate zoom. Soft frontal phone light makes her face bright against the dark street. Warm ambient streetlight catches the brown hair. Noticeable social-media beauty smoothing, pink cheeks, clear eye reflections, mildly compressed shadows and brief hand-motion blur. Avoid polished studio cinematography. PERFORMANCE: A friendly, playful gesture routine with direct eye contact, small head tilts and light shoulder movement. Gestures flow continuously from one position into the next. Her body stays approximately in place. Hair moves gently with the breeze and her shoulder turns. TIMELINE: 0.00–1.00s — HAIR AND SMILE: She lightly brushes the hair over her right shoulder with her right hand, then releases it. She looks into the lens and develops a warm smile. Her other hand begins rising from waist height. 1.00–2.10s — CROSSED INDEX FINGERS: Both hands meet in front of her upper chest. She extends the two index fingers and briefly crosses them into a small X. She glances down at the gesture, then returns her eyes to the lens. Separate the fingers before changing pose. 2.10–3.20s — FISTS BESIDE THE CHEEKS: She curls her fingers into loose fists and raises them beside her cheeks. Give two small alternating wrist pulses, then relax. Her shoulders lift slightly and settle as she smiles. 3.20–4.70s — HANDS BENEATH THE CHIN: She opens both hands and brings them together beneath her chin, fingertips pointing inward and palms angled downward, forming a gentle face-framing shelf. She tilts her head toward one side and smiles broadly, then returns toward center. Keep the hands below her jaw without covering her mouth. 4.70–5.90s — HEART AND RELEASE: She lowers her hands slightly and forms one small two-handed heart at upper-chest height. After a brief hold, she separates her hands and opens them outward. Maintain believable finger transitions rather than instantly replacing the hand shapes. 5.90–7.30s — POINT TO THE WRIST: She raises her left forearm vertically beside her face with the hand loosely closed. Her right index finger points toward the colorful bracelets on her left wrist. She briefly looks at the bracelets, then smiles back into the lens. 7.30–8.60s — SMALL HAND FLOURISH: She releases the pointing gesture and lowers both hands toward chest height. Turn one palm upward while the other makes a small downward sweep, then switch into relaxed, lightly bent wrists. Keep the movement compact and easy to follow. 8.60–10.00s — OVERHEAD FINISH: Her left hand rises above her head, palm angled downward like a small roof. Her right hand stays near her waist. She tilts her head beneath the raised hand, smiles and gently lowers her chin. End with subtle breathing, moving hair and a relaxed finishing pose. No freeze-frame or fade. CONTINUITY: Each hand has five fingers. Track each gesture through opening, contact, release and repositioning. Keep the bracelets attached to the same wrists and the sweater graphic stable. Do not repeat an earlier gesture instead of completing the timeline. Preserve natural movement speed without frantic acceleration. AUDIO — STRICTLY NO MUSIC: No background music, instrumental score, beat, singing or musical effects. Only light outdoor wind, faint passing traffic and very soft clothing and bracelet movement. No dialogue, lip-sync or audible laughter. Smiling remains silent. NEGATIVE CONSTRAINTS: No cuts, wardrobe changes, identity drift, changing hair length, shifting sweater graphic, duplicated rings, extra fingers, fused hands, broken wrists, sudden hand teleportation, excessive body swaying, camera orbit, nearby vehicles entering the sidewalk, captions, logos or watermarks.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/sea-cliff-sunset-white-hat-hair-tuck"><img src="../assets/thumbs/sea-cliff-sunset-white-hat-hair-tuck.jpg" alt="Sunset Sea Cliff White Hat Hair Tuck" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/sea-cliff-sunset-white-hat-hair-tuck">Sunset Sea Cliff White Hat Hair Tuck</a></strong><br/>
@@ -942,8 +1033,6 @@ She wears a loose, semi-sheer textured off-white long-sleeve knit sweater whose 
 Every movement draws natural momentum from the previous pose: chin-rest to forward point lifts and turns from the wrist; forward point to crossed arms tucks fingers before dropping forearms; crossed arms to dual finger wag unlaces arms outward; finger wag to cheek fists brings hands together before curling fingers. Motion blur in brisk moves concentrates on sweeping fingertips, sleeve cuffs, and stray hair strands before sharpening cleanly on knuckles and knit texture at each pause. Two beats are sharpest: the index finger lunging toward the lens—producing brief perspective enlargement—and both hands sweeping inward from her ears toward centerline—pulling blur laterally inward. Whenever foreground hands share the frame with her face, eyes and lip line stay crisp and readable. Blinks and eye shifts lead head tilts and returns, followed briefly by shoulders, cheeks, and hair. Every lip press, slight part, pout, and toothy flash stays brisk and clear, linked by the light, playful rhythm of the original clip to feel like a candid ten-second phone recording across an evening dinner table.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/hotel-room-leaf-green-top-hand-gesture-selfie"><img src="../assets/thumbs/hotel-room-leaf-green-top-hand-gesture-selfie.jpg" alt="Hotel Room Hand Gesture Dance Selfie" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/hotel-room-leaf-green-top-hand-gesture-selfie">Hotel Room Hand Gesture Dance Selfie</a></strong><br/>
@@ -1034,6 +1123,8 @@ Face swap, drifting eye spacing, sudden skin-tone shifts, excessive skin smoothi
 Verify alignment checkpoints at F036 medium shot, F061 single-eye wink, F124 crossed-wrist double open palms, F176 frame-left cheek pinch, F188 frame-right upright index finger, F253 first close palm, F278 second close palm, F297 closest finger pads, and F317 lean-back smile. Inspect screen coordinates of eyes, fingertips, cuffs, and shoulders, along with motion direction, pauses, and occlusion transitions between those points. Follow exact frame timestamps for all movements. When muxing audio, align the original audio track at 1.0x speed from 0.000s, syncing mouth movements and gesture accents.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/city-park-stroll-front-camera-selfie"><img src="../assets/thumbs/city-park-stroll-front-camera-selfie.jpg" alt="Sunny City Park Stroll Selfie" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/city-park-stroll-front-camera-selfie">Sunny City Park Stroll Selfie</a></strong><br/>
@@ -1100,8 +1191,6 @@ Keep the exact same face across extreme close-up, left profile, right profile, a
         <pre>The perspective is the camera itself on the smartphone placed on the table. Initially, her face and hands are prominently displayed directly in front of the lens; she adjusts the smartphone's angle with her hands, causing the image to shake and tilt slightly. Once positioned, she steps back, keeping the camera fixed. Then, she appears directly in front of the camera, adjusting her hair. No tripod or other camera is used. The perspective is not switched to a third-person viewpoint.</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/shy-rhythm"><img src="../assets/thumbs/shy-rhythm.jpg" alt="Shy Rhythm" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/shy-rhythm">Shy Rhythm</a></strong><br/>
@@ -1122,7 +1211,5 @@ Keep the exact same face across extreme close-up, left profile, right profile, a
 Image quality constraints: This is a real front-facing video from a mobile phone using a beauty filter popular on Douyin (TikTok), not a clean and rigid high-definition final product. The beauty filter softens and brightens skin tones, but there are still small random grains and a small amount of color noise in the mid-tones and shadows; noticeable motion blur and brief defocusing occur when picking up and putting down the camera, zooming in on the face, or flicking hair; focus breathing, rolling shutter, exposure and white balance pumping, noise reduction smoothing, and platform compression are all preserved. Facial features are discernible but not all are sharp. 720p. Watermark-free, noise-free, consistently sharp, HDR, studio-quality retouching, stabilizer smoothing.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>

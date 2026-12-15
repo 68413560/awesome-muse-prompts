@@ -8,7 +8,7 @@
 
 整理 AI 舞蹈编排、舞台跟拍与武打动作类提示词，强调肢体连贯性、节奏卡点与稳定运镜，适合短视频创作。
 
-本专题共收录 **2** 条实测可用提示词，点击任意封面即可跳转官网播放高清效果并一键复刻。
+本专题共收录 **3** 条实测可用提示词，点击任意封面即可跳转官网播放高清效果并一键复刻。
 
 </div>
 
@@ -51,6 +51,16 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/underground-garage-preppy-hiphop-dance"><img src="../assets/thumbs/underground-garage-preppy-hiphop-dance.jpg" alt="地下停车场学院风女生随手拍街舞" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/underground-garage-preppy-hiphop-dance">地下停车场学院风女生随手拍街舞</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/ke_yi85889/status/2132320366249087090">x.com</a></sub><br/><sub>#舞蹈 #生活实拍 #夜景</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/underground-garage-preppy-hiphop-dance"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>24岁中国女生，齐刘海短发、大眼睛、俏皮，淡妆，穿白衬衫配深蓝色百褶裙，学院风（成年大学生）。场景：晚上的地下停车场，顶灯直打，地上有黄色停车线。全身中景，跳街舞 hiphop，0 秒就开始动，全程 1 倍速。画质写成手机随手拍：低画质、柔和磨皮、哑光皮肤没油光、略有噪点。负面：网红脸、塑料皮肤、慢动作、肢体扭曲。</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/blonde-updo-sequin-dress-kpop-dance"><img src="../assets/thumbs/blonde-updo-sequin-dress-kpop-dance.jpg" alt="浅金盘发亮片礼服韩系高能热舞" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/blonde-updo-sequin-dress-kpop-dance">浅金盘发亮片礼服韩系高能热舞</a></strong><br/>
       <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/fffli0208/status/2132001320924303666">x.com</a></sub><br/><sub>#人像 #舞蹈 #运动</sub><br/>
@@ -82,6 +92,5 @@
 无音乐、音效、对白、说话口型、字幕及水印。</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>

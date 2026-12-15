@@ -8,7 +8,7 @@
 
 AI video prompts for dance routines, stage performances, and dynamic action choreography with smooth body motion and rhythmic camera tracking.
 
-**2** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
+**3** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
 
 </div>
 
@@ -51,6 +51,16 @@ No music, sound effects, dialogue, speaking mouth movements, subtitles, or water
       </details>
     </td>
     <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/underground-garage-preppy-hiphop-dance"><img src="../assets/thumbs/underground-garage-preppy-hiphop-dance.jpg" alt="Underground Garage Preppy Girl Hip-Hop Dance" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/underground-garage-preppy-hiphop-dance">Underground Garage Preppy Girl Hip-Hop Dance</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/ke_yi85889/status/2132320366249087090">x.com</a></sub><br/><sub>#Dance #Handheld #Night</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/underground-garage-preppy-hiphop-dance"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>A 24-year-old Chinese woman, short hair with blunt bangs, big eyes, playful look, light makeup, wearing a white shirt and dark blue pleated skirt in a preppy adult college style. Setting: underground parking garage at night, direct overhead lighting, yellow parking lines on the floor. Full-body medium shot, dancing hip-hop, starts moving immediately at 0s, 1x real-time speed throughout. Casual smartphone handheld footage: low quality, soft skin smoothing, matte non-oily skin, slight noise. Negative: influencer face, plastic skin, slow motion, distorted limbs.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/blonde-updo-sequin-dress-kpop-dance"><img src="../assets/thumbs/blonde-updo-sequin-dress-kpop-dance.jpg" alt="Blonde Updo Sequin Dress K-Pop High-Energy Dance" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/blonde-updo-sequin-dress-kpop-dance">Blonde Updo Sequin Dress K-Pop High-Energy Dance</a></strong><br/>
       <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/fffli0208/status/2132001320924303666">x.com</a></sub><br/><sub>#Portrait #Dance #Action</sub><br/>
@@ -82,6 +92,5 @@ No repetitive waving, repeated shrugs, looping arm circles, looping body waves, 
 No music, sound effects, dialogue, lip-syncing, subtitles, or watermarks.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>

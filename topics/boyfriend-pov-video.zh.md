@@ -8,7 +8,7 @@
 
 第一人称男友视角互动 AI 视频提示词合集，涵盖日常约会、近距离眼神交流与自然对话等真实沉浸式场景。
 
-本专题共收录 **14** 条实测可用提示词，点击任意封面即可跳转官网播放高清效果并一键复刻。
+本专题共收录 **17** 条实测可用提示词，点击任意封面即可跳转官网播放高清效果并一键复刻。
 
 </div>
 
@@ -76,6 +76,41 @@
 避免人脸漂移、五官重塑、油亮皮肤、过度美白、独立面部补光、机械眨眼、诡异微笑、持续盯镜头、肢体穿模、书本变形、数字推拉及稳定器漂浮感。
 
 两段内部均为连续一镜到底，第8秒处直接硬切。全程无人物对白、无自动字幕、无配乐，仅保留自然环境底噪。</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/cyber-girlfriend-night-walk-pov"><img src="../assets/thumbs/cyber-girlfriend-night-walk-pov.jpg" alt="赛博女友：步行街深情对视" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/cyber-girlfriend-night-walk-pov">赛博女友：步行街深情对视</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/lesbellachlec8/status/2132504889544568865">x.com</a></sub><br/><sub>#男友POV #情绪特写 #生活实拍</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/cyber-girlfriend-night-walk-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>以人物参考图03作为唯一人物身份依据，以首帧图01确定原始构图、人物站位、拍摄距离及环境光线。以关键帧04、06、08作为表情变化参考。严格保持同一人物的面部骨骼、眼型、鼻尖形态、唇形、下颌弧度及发际线，尤其保持低头、抬眼、侧脸微笑时的身份一致性。22岁左右的东亚女生，身材纤细，白皙精致的小鹅蛋脸，柔和饱满的额头，自然舒展的细眉，清澈湿润的杏眼，眼尾略微上扬，纤细分明的睫毛，极细的深棕色眼线，淡淡的粉色卧蚕，小巧挺翘的鼻尖，柔软饱满的玫瑰豆沙色嘴唇，干净的半哑光裸妆。黑色中分长直发，一侧头发自然别在耳后，另一侧垂落胸前，穿奶白色蕾丝花边连衣裙。场景：夜晚热闹的中国城市商业步行街，街道两侧密集的红色发光店招、紫色竖向霓虹招牌、暖色路灯、亮着灯的沿街商铺及零散经过的行人。灯光：人物经过不同店铺时，红橙色灯光自然扫过额头、鼻梁、脸颊、耳朵及颈部，肤色从柔和暖肉色逐渐过渡至偏红的环境色，头发边缘带有微弱红色反光，背光侧保留真实暗部。人物与背景共享同一套曝光与白平衡。镜头：竖屏手机情侣同行自拍记录，9秒一镜到底。手机伸至两人斜前方约45厘米，接近女生眼睛高度，略向下倾斜。人物站位：女生位于画面左侧及中央，占据画面约70%，男生位于画面右侧，仅露出肩膀、部分颈部及下颌。动作表演：两人并肩缓慢行走，镜头伴随男生步伐产生自然轻微起伏、左右偏移及不规则构图。核心表演情绪序列（0-9s）：专注倾听、自然交谈、低头抿笑、依恋对视。画质：普通手机夜间视频质感，保留暗部随机颗粒、轻微彩噪、自然运动拖影，皮肤细腻半哑光，保留微弱毛孔。禁止反复眨眼、机械转头、诡异微笑、油亮皮肤、面部独立补光。</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/late-night-bedtime-selfie"><img src="../assets/thumbs/late-night-bedtime-selfie.jpg" alt="深夜睡前自拍女友" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/late-night-bedtime-selfie">深夜睡前自拍女友</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/kkkm2238/status/2132514969149464652">x.com</a></sub><br/><sub>#人像 #生活实拍 #自拍Vlog</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/late-night-bedtime-selfie"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>全程保持原图人物面部特征完全一致，同一张脸，五官、脸型、妆容、发型不变。女生侧躺在床上，脸贴着怀里抱着的白色蓬松枕头，一只手伸直举着手机自拍，前置摄像头视角，镜头始终在她面前固定距离，轻微手持晃动。开头她困倦地看着镜头，眼睛半睁，慢慢眨了几下眼。接着她把脸往枕头里轻轻蹭了蹭，抱着枕头的手指收紧了一下，像在找一个更舒服的姿势。然后她的眼睛慢慢闭上，停顿片刻，又缓缓睁开重新看向镜头，像差点睡着。最后她嘴角浮现一点淡淡的、困困的笑意，眼神温柔慵懒地看着镜头。整个过程动作缓慢、轻柔、自然，像深夜睡前随手拍的日常。深棕色长发散落在枕头和被子上，几缕碎发随呼吸轻轻颤动。穿着米白色毛绒睡衣，领口有白色蕾丝花边。背景是温馨的卧室，床头柜上亮着一盏暖黄色的台灯，放着水杯、纸巾和护肤品，窗外是首尔夜晚的城市灯光，有几盏灯在远处轻轻闪烁，白色纱帘微微晃动。室内暖黄色的台灯光，柔和昏暗，安静温柔的深夜氛围。真实手机拍摄质感，轻微噪点和颗粒感，写实风格。避免：面部变形、换脸、五官变化、脸型变化、表情夸张、大笑、大幅转头、抬头、起身、翻身、遮挡面部、模糊脸、多余的手、手指畸形、手指融进枕头、手臂扭曲、动作过快、动作突变、镜头剧烈晃动、光线忽明忽暗、卡通、塑料感皮肤、过度磨皮。</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/candlelit-hotel-bed-lazy-gaze"><img src="../assets/thumbs/candlelit-hotel-bed-lazy-gaze.jpg" alt="烛光酒店床畔慵懒温柔凝视" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/candlelit-hotel-bed-lazy-gaze">烛光酒店床畔慵懒温柔凝视</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/kkkm2238/status/2132403983180525605">x.com</a></sub><br/><sub>#男友POV #情绪特写 #生活实拍</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/candlelit-hotel-bed-lazy-gaze"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>全程保持原图人物面部特征完全一致，同一张脸，五官、脸型、妆容、发型不变，细银色双层锁骨链和白色缎面抹胸礼服不变。她侧趴在白色蓬松的床上，头枕在手臂上。镜头固定，轻微手持晃动。
+开头她安静地看着镜头，缓慢自然地眨了几下眼，眼神慵懒。接着她慢慢垂下眼睛，像有点困了，停顿片刻后又缓缓抬眼重新看向镜头。然后她搭在被子上的那只手轻轻抬起，把脸侧的一缕碎发别到耳后，再放回被子上，手指轻轻抓了一下柔软的被子。最后她的头在手臂上轻轻蹭了一下，调整成更舒服的姿势，嘴角慢慢浮现一点淡淡的笑意，安静温柔地看着镜头。整个过程动作缓慢、连贯、自然。
+脸侧的碎发随着呼吸轻微飘动。背景床头柜上的蜡烛火苗轻轻摇曳，烛光在墙面上微微闪动，旁边放着一杯水和一小束白色花。夜晚酒店房间，环境偏暗，脸部被柔和照亮。真实手机拍摄质感，轻微颗粒感，写实风格。
+避免：面部变形、换脸、五官变化、脸型变化、表情夸张、大笑、大幅转头、抬头、起身、翻身、遮挡面部、模糊脸、多余的手、手指畸形、手指融进脸里、手臂扭曲、礼服变形、项链消失、动作过快、动作突变、镜头剧烈晃动、光线忽明忽暗、卡通、塑料感皮肤、过度磨皮。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">

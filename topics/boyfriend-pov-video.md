@@ -8,7 +8,7 @@
 
 First-person boyfriend POV AI video prompts featuring natural eye contact, cozy everyday dates, and realistic interactive moments.
 
-**14** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
+**17** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
 
 </div>
 
@@ -76,6 +76,41 @@ Skin retains natural flesh tones, subtle pores, slight redness around the nostri
 Avoid face drift, facial feature reshaping, oily skin, over-whitening, separate facial fill light, mechanical blinking, creepy smiles, continuously staring at the camera, limb clipping, book deformation, digital push-pull, and a gimbal floating feel.
 
 Both segments are continuous one-take shots internally, with a direct hard cut at the 8th second. Throughout, there is no character dialogue, no automatic subtitles, and no music, only natural ambient background noise.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/cyber-girlfriend-night-walk-pov"><img src="../assets/thumbs/cyber-girlfriend-night-walk-pov.jpg" alt="Cyber Girlfriend: Night Stroll POV" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/cyber-girlfriend-night-walk-pov">Cyber Girlfriend: Night Stroll POV</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/lesbellachlec8/status/2132504889544568865">x.com</a></sub><br/><sub>#Boyfriend POV #Close-Up #Handheld</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/cyber-girlfriend-night-walk-pov"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Referencing Image 03 for identity and Image 01 for composition/lighting. Maintain strict consistency in bone structure, eyes, nose, and lips across frames 04, 06, 08. 22-year-old East Asian female, slim, oval face, soft forehead, clear almond eyes, slightly upturned outer corners, defined lashes, fine dark brown eyeliner, subtle pink aegyo-sal, small upturned nose, rose-bean-paste lips, clean semi-matte makeup. Black center-part straight hair, one side tucked behind ear, other draping chest, cream lace dress. Setting: Busy Chinese pedestrian street at night, red signage, purple neon, warm streetlights, lit shops. Lighting: Dynamic red-orange store lighting scanning across face, neck, and hair edges, natural skin-to-ambient color transition, realistic backlight shadows. Camera: 9s handheld phone selfie, portrait orientation, 45cm distance, eye-level, tilted downward. Positioning: Girl (70% of frame, left/center), boy (right, shoulder/jaw only visible). Action: Walking side-by-side, natural camera shake/drift, 0-9s: attentive listening, talking, shy smile, lingering gaze. Quality: Amateur night phone video, film grain, slight motion blur, semi-matte skin with visible pores. No excessive blinking, robotic movement, or glossy skin.</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/late-night-bedtime-selfie"><img src="../assets/thumbs/late-night-bedtime-selfie.jpg" alt="Late Night Bedtime Selfie" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/late-night-bedtime-selfie">Late Night Bedtime Selfie</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/kkkm2238/status/2132514969149464652">x.com</a></sub><br/><sub>#Portrait #Handheld #Selfie Vlog</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/late-night-bedtime-selfie"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Consistent character face and features throughout. POV selfie, girl lying sideways on bed, face pressed against a white fluffy pillow. Handheld phone, slight motion, fixed distance. She looks drowsy, blinking slowly, rubbing her face into the pillow, gripping it for comfort. Eyes close briefly then open, looking sleepy. Faint, sleepy smile, gentle gaze. Slow, natural, everyday night-time vlog style. Long dark brown hair, soft stray hairs moving with breath. Wearing off-white plush pajama with lace collar. Warm cozy bedroom, bedside lamp on, cup and skincare items visible. Seoul city night lights through window, twinkling, white curtain swaying. Soft dim warm lighting, authentic smartphone texture, slight film grain, photorealistic. No facial distortion, no morphing, no expressive over-acting, no rapid movement.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/candlelit-hotel-bed-lazy-gaze"><img src="../assets/thumbs/candlelit-hotel-bed-lazy-gaze.jpg" alt="Lazy Candlelit Gaze on Hotel Bed" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/candlelit-hotel-bed-lazy-gaze">Lazy Candlelit Gaze on Hotel Bed</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/kkkm2238/status/2132403983180525605">x.com</a></sub><br/><sub>#Boyfriend POV #Close-Up #Handheld</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/candlelit-hotel-bed-lazy-gaze"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Maintain strict facial consistency with the original image throughout—the exact same face, features, face shape, makeup, and hairstyle, keeping the delicate silver double-layered collarbone necklace and white satin strapless dress unchanged. She lies half-prone on a fluffy white bed, her head resting on her arm. Static camera with subtle handheld shake.
+At the start, she looks quietly at the camera, blinking slowly and naturally a few times with a languid gaze. She then slowly lowers her eyes as if drowsy, pauses briefly, and gently lifts her gaze back to the camera. Next, her hand resting on the duvet lifts gently to tuck a loose strand of hair beside her face behind her ear, returns to the duvet, and her fingers lightly grip the soft fabric. Finally, she nuzzles her head slightly against her arm to settle into a more comfortable pose, a faint smile slowly forming at the corners of her lips as she gazes quietly and tenderly at the camera. All movements are slow, smooth, and natural.
+Loose strands of hair by her face stir gently with her breathing. On the background nightstand, a candle flame flickers softly, casting subtle wavering light on the wall beside a glass of water and a small bouquet of white flowers. Dimly lit nighttime hotel room with her face softly illuminated. Authentic smartphone footage texture, subtle grain, realistic style.
+Avoid: facial distortion, face swap, altered features or face shape, exaggerated expressions, laughing out loud, large head turns, lifting head, getting up, rolling over, obscured or blurry face, extra hands, deformed fingers, fingers merging into face, twisted arms, dress deformation, missing necklace, overly fast or abrupt motion, heavy camera shake, unstable lighting, cartoon, plastic skin, over-smoothed skin.</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
