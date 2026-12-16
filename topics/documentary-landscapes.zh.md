@@ -8,7 +8,7 @@
 
 汇聚航拍山河、城市延时夜景、自然奇观与人文纪实风格提示词，还原真实光影细节与大气磅礴的镜头语言。
 
-本专题共收录 **3** 条实测可用提示词，点击任意封面即可跳转官网播放高清效果并一键复刻。
+本专题共收录 **4** 条实测可用提示词，点击任意封面即可跳转官网播放高清效果并一键复刻。
 
 </div>
 
@@ -24,6 +24,20 @@
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>非洲人文纪实摄影：BBC/国家地理级非洲人文纪实电影。85mm人像电影定焦镜头，低景深。画面中一名饱经沧桑的埃塞俄比亚黑人老人头部近景特写，极高精度的皮肤肌理、深邃沉静的眼神、花白胡茬与深刻的岁月皱纹，伴随极细微自然的呼吸与眼神微动。背景是烈日下略微虚化的非洲传统露天香料市集与过往人群。侧逆光勾勒人物面部轮廓，阴影深沉克制，低饱和度胶片调色，保留胶卷真实颗粒感。16:9横屏，10秒，固定机位微颤一镜到底，严禁AI过度磨皮与塑料光滑感，保持原汁原味的粗粝纪实触感。</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/swiss-snowy-night-drive-pov"><img src="../assets/thumbs/swiss-snowy-night-drive-pov.jpg" alt="瑞士雪夜驾车第一人称" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/swiss-snowy-night-drive-pov">瑞士雪夜驾车第一人称</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/sandmrk/status/2132688464944795998">x.com</a></sub><br/><sub>#电影感 #夜景 #冬日雪景</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/swiss-snowy-night-drive-pov"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>竖版9:16，31.4秒分四段生成后拼接，电影级实景，真实摄影质感，画面无文字无水印。主题：瑞士采尔马特雪夜行车第一人称。
+第一段：挡风玻璃视角，车在雪夜村庄街道缓行，两侧木屋挂满圣诞灯串，雪松披雪，湿润路面反光，雪花落在玻璃上，雨刮偶尔扫过。
+第二段：继续穿行村庄，暖黄窗光与彩灯交替掠过，远处教堂尖顶，路面车辙反光，镜头随车身轻微晃动。
+第三段：硬切俯瞰全景，整个雪镇灯火铺在山谷里，雪山轮廓压在夜空下，镜头缓慢横移。
+第四段：回到挡风玻璃视角，车驶出村庄，路灯在雪雾里晕成光团，结尾只剩雪夜与远山。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
@@ -43,6 +57,8 @@
 避免过度磨皮、夸张虚化、过度饱和、僵硬摆拍、慢动作、突然切镜、人物变脸、肢体畸形、自行车车轮变形、脚踏板与腿部运动不一致、车把位置变化、背景扭曲、落叶大量漂浮、人物与自行车穿过物体。画面不添加字幕、水印或界面元素。</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/tibetan-old-town-stone-path-black-yak"><img src="../assets/thumbs/tibetan-old-town-stone-path-black-yak.jpg" alt="藏区古镇石板路与黑牦牛" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/tibetan-old-town-stone-path-black-yak">藏区古镇石板路与黑牦牛</a></strong><br/>
@@ -53,5 +69,7 @@
         <pre>藏区小镇古道与黑牦牛：藏区高原古镇依山而建的石板坡道，两侧是斑驳沧桑的藏式白墙平房与深色木质彩绘门窗，屋顶悬挂的彩色风马旗在微风中轻微飘动。远景是阴云笼罩下的险峻高耸雪山山峰。中景一名身穿传统深褐色藏袍的藏民缓步向石板路深处走去，背对镜头；近景右侧一头体型壮硕、毛色浓密的黑牦牛甩着尾巴慢步漫游。慢速手持摄影机缓步前移跟拍，带有自然呼吸感微颤。真实高原阴天漫射光，冷灰调色，空气中充满真实微尘与古道石板漫反射。16:9横屏，10秒，一镜到底，严禁艳丽俗气的高光与AI塑料平滑感，超写实纪录片质感。</pre>
       </details>
     </td>
+    <td width="33.3%" valign="top"></td>
+    <td width="33.3%" valign="top"></td>
   </tr>
 </table>

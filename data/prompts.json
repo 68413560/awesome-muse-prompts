@@ -1,11 +1,11 @@
 {
   "siteUrl": "https://www.museaigen.com",
   "repoUrl": "https://github.com/museaigen/awesome-muse-prompts",
-  "generatedAt": "2026-12-15T13:18:26.178Z",
+  "generatedAt": "2026-12-16T11:28:02.974Z",
   "counts": {
     "topics": 9,
-    "prompts": 106,
-    "videos": 97,
+    "prompts": 111,
+    "videos": 102,
     "images": 9
   },
   "topics": [
@@ -18,7 +18,7 @@
       "descriptionZh": "电影级人像与时尚特写 AI 视频提示词合集，专注精致五官光影、夜景街拍氛围与高质感微距运镜细节。",
       "coverUrl": "https://img.museaigen.com/datasite/covers/77911566-b1c6-493c-bb1b-eb7d314345d0.webp",
       "localCover": "assets/topics/fashion-closeup-video.jpg",
-      "count": 10,
+      "count": 11,
       "urlEn": "https://www.museaigen.com/gallery/topics/fashion-closeup-video",
       "urlZh": "https://www.museaigen.com/zh/gallery/topics/fashion-closeup-video"
     },
@@ -31,7 +31,7 @@
       "descriptionZh": "真实手机前置自拍与日常 Vlog 风格 AI 视频提示词合集，还原自然手持质感、微动作表情与生活化光影氛围。",
       "coverUrl": "https://img.museaigen.com/datasite/covers/42b8b723-a642-4c51-b0e6-a44f7cc2cc41.webp",
       "localCover": "assets/topics/selfie-vlog-video.jpg",
-      "count": 33,
+      "count": 35,
       "urlEn": "https://www.museaigen.com/gallery/topics/selfie-vlog-video",
       "urlZh": "https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video"
     },
@@ -83,7 +83,7 @@
       "descriptionZh": "聚焦电影级叙事分镜、人物情绪张力与光影构图，涵盖悬疑、科幻、治愈等微电影短剧 AI 视频提示词。",
       "coverUrl": "https://img.museaigen.com/datasite/covers/680d908f-79cd-4015-aca2-acfd5b524552.webp",
       "localCover": "assets/topics/cinematic-story-drama.jpg",
-      "count": 6,
+      "count": 7,
       "urlEn": "https://www.museaigen.com/gallery/topics/cinematic-story-drama",
       "urlZh": "https://www.museaigen.com/zh/gallery/topics/cinematic-story-drama"
     },
@@ -109,7 +109,7 @@
       "descriptionZh": "汇聚航拍山河、城市延时夜景、自然奇观与人文纪实风格提示词，还原真实光影细节与大气磅礴的镜头语言。",
       "coverUrl": "https://img.museaigen.com/datasite/covers/f0976b01-7545-40fb-9e1c-7624e12a44d2.webp",
       "localCover": "assets/topics/documentary-landscapes.jpg",
-      "count": 3,
+      "count": 4,
       "urlEn": "https://www.museaigen.com/gallery/topics/documentary-landscapes",
       "urlZh": "https://www.museaigen.com/zh/gallery/topics/documentary-landscapes"
     },
@@ -128,6 +128,164 @@
     }
   ],
   "prompts": [
+    {
+      "slug": "kamakura-seaside-tram-station-girl-glances-back",
+      "topicSlug": "cinematic-story-drama",
+      "kind": "video",
+      "modelId": "muse-video",
+      "modelName": "Muse Video",
+      "modelUrlEn": "https://www.museaigen.com/models/muse-video",
+      "modelUrlZh": "https://www.museaigen.com/zh/models/muse-video",
+      "tagsZh": [
+        "电影感",
+        "生活实拍",
+        "海边"
+      ],
+      "tagsEn": [
+        "Cinematic",
+        "Handheld",
+        "Coast"
+      ],
+      "ratio": "16:9",
+      "titleEn": "Kamakura Seaside Tram Station Girl Glances Back",
+      "titleZh": "镰仓海边电车站少女回眸短片",
+      "promptEn": "Generate a 10-second live-action realistic youth-film street video, 16:9 horizontal, 1280×720, 24fps.\r\n\r\nJapanese youth-cinema mood, just after a summer shower at a Kamakura-style seaside tram station. A young adult woman with long straight black hair and white wired earphones turns back toward the camera several times in the sea breeze. A friend films close-range with a digital camera; natural travel-documentary feel, slightly shy, ambiguous, fresh, summer-memory tone.\r\n\r\n[Character & First-Frame Lock]\r\nStrictly use @图片1 as the first frame; start directly from its pose, outfit, hairstyle, shooting distance and setting. Keep the same adult East Asian woman, about 23, throughout: exact facial features, eye shape, nose, lips, face shape, skin tone, body proportions and identity. Slender natural build, soft shoulders, slim waist, long neck. Delicate small oval face, soft cheeks, naturally tapered jaw, small rounded chin. Deep brown near-black almond eyes, very fine brown eyeliner at outer corners, distinct natural lashes, faint pink under eyes. Fine straight nose, natural sunlight highlight on tip. Muted rose-bean-paste pink lips with real lip lines. Clear natural makeup, fair skin, slight natural cheek flush, fine pores, nostril shadow and real skin sheen. Relaxed expression, quiet curiosity, faint almost-smile.\r\n\r\n[Hair & Outfit]\r\nThick, smooth, straight black hair past the waist, natural crown volume, light airy bangs; soft face-framing wisps. Deep black in shadow, fine cool-gray sheen in diffuse seaside skylight. Pale lemon-yellow fitted short-sleeve knit top with small neat collar, fine vertical ribbing, soft body-hugging fit, hem meeting skirt waist; soft clear light yellow, opaque fabric, realistic folds at shoulders and waist. Dark navy high-waisted pleated long skirt, natural drape, shifts gently with steps. Small dark chocolate-brown vintage leather shoulder bag, slim strap naturally resting on shoulder. Classic white wired earphones, cord falling from ears along black hair to chest. Same outfit, bag and earphones throughout.\r\n\r\n[Location & Space]\r\nVintage small seaside tram station in Kamakura coastal style. Summer afternoon just after a shower, humid fresh air. Left: faded mint-green metal posts, wooden waiting bench, old glass windows, retro platform canopy; minor chipped paint and damp bench reflections. Light-gray concrete platform with a little standing water reflecting sky and green posts. Right: tracks receding into distance, low seaside railing, vast gray-blue sea. Far away: green coastal hills, scattered pale houses, hazy cape. Post-rain sky bright milky white and pale blue; occasional sun through clouds, fine silver-white glints on the sea. Light breeze moves seaside plants and her long hair. She stays in the safe platform area, well away from the tracks. Authentic Japanese coastal-town life.\r\n\r\n[Camera Style]\r\nEarly digital compact camera, filmed by a friend. Close, slightly wide-angle, true handheld; subtle vertical bob and lateral drift following the walker; same physical space, real walking changes distance. 16:9 preserves coastline, canopy posts, bench and spatial relations. When close, face and eyes are sharp; distant sea and buildings slightly soft. Slight digital grain, minor highlight bloom, real motion blur, natural exposure changes. Clear colors, cyan-gray shadows, rich black hair; lemon-yellow knit contrasts with blue sea. Japanese youth-film and millennium digital-camera nostalgia.\r\n\r\n[Shot 1 | Hearing a Call, Slow Look Back]\r\nStart directly from the reference image's rear three-quarter composition. She walks slowly along the walkway under the station canopy. Camera is close behind her shoulder; long black hair falls down her back, pale-yellow knit, brown bag strap and white earphones clearly visible. The vast blue sea and distant coastline remain on frame right. As if suddenly hearing a friend call from behind, she first slows, then slowly turns her head. First show her side profile, then slowly lift her eyes from under the light bangs to find the lens. Camera arcs slightly around her shoulder to the side. A few black strands slide from cheek to shoulder; white earphone cord sways. She blinks naturally, chin slightly tucked, eyes looking at the lens through her bangs. Hold a short quiet eye contact, slightly puzzled and curious. This first look is gentle, with a half-beat delayed reaction. Direct hard cut.\r\n\r\n[Shot 2 | Walking Toward Camera, Toying with Earphone Cord]\r\nCut to frontal medium close-up. Camera slowly retreats while facing her; she walks naturally toward it. Gradually reveal the full pale-yellow knit, navy skirt waist and brown leather bag. She first looks at the lens with a very faint smile, then naturally shifts her gaze to the sea beside the frame. One hand lightly holds the white earphone cord hanging at her chest; wrist swings naturally with her steps. The cord forms a loose small arc between palm and chest, swaying with her arm; the other arm hangs relaxed. Long hair sways at both shoulders; pleated skirt moves naturally. The retro green posts and waiting bench slide backward; wet platform reflects soft skylight. Relaxed, casual feel of a friend walking backward and filming. Hard cut while she still looks aside with a faint smile.\r\n\r\n[Shot 3 | Sudden Turn, Long Hair Flung Sideways]\r\nSuddenly cut to behind her, close half-body framing. She walks away from camera; thick black hair spreads over the back of her pale-yellow knit top. Background: a row of mint-green shelter glass windows reflecting the sea and bright sky. She suddenly whips her head back toward the lens: the fastest, strongest turn in the film. Head leads, shoulders and body follow. Black hair fans outward with real inertia; large locks sweep across cheek and eyes, creating natural directional motion blur. Her face is already turned to camera, eyes accurately on the shooter, hair tips still flying to frame right. Emphasize the time lag: body stops, hair keeps moving. Then the ends fall; some hair slides to her chest, some drops behind her shoulder. White earphone cord arcs lightly. She holds direct, clear eye contact; lips slightly parted from the quick turn, then naturally close. Camera moves closer. Sunlight between clouds suddenly brightens the sea; broad bright skylight floods from upper right. Brief natural overexposure on sky and shoulders; black hair edges get a pale-white halo. Cut at peak brightness.\r\n\r\n[Shot 4 | Side-On Head Tilt, Slow Approach to Lens]\r\nRecover from the brief bright exposure. Camera moves to the other side of the shelter; she stands in the open area of the seaside platform. Left: mint-green shelter; right: coastal railing, pale blue sea and distant hills. She initially angles her body slightly left, then quickly turns her face to the lens. Body stays angled, one shoulder naturally closer to camera. Her body gradually stops while her head continues slowly tilting to frame right. Eyes stay on the lens; expression softens from surprise to gentleness, as if quietly waiting for the shooter's next words. Camera slowly approaches; she leans gently toward the lens. Framing moves from medium close-up to shoulder-and-neck close-up to clear facial close-up. Bangs fall with the tilt; black wisps lightly touch her cheek. White earphone cord runs down along her hair and exits bottom as she comes closer. She keeps a slight head tilt, eyes looking up from a slightly lower angle. A very faint smile appears, lips naturally closed. Final lens is very close; her eyes are the visual center. Bright seaside sky reflected in pupils, fine lashes, forehead wisps, nose highlight and real skin texture visible. Hold this close gaze. Near the end, motion becomes minimal: only natural breathing, a few sea-breeze strands and tiny handheld drift. Do not stand upright again, turn away or laugh. End while she still tilts her head and looks at the lens.\r\n\r\n[Hair & Motion Physics]\r\nBlack hair must have real weight, inertia and layering. On slow look-back, face-side strands move first and ends follow later. On quick turn, roots follow the head, mid-length locks form arcs, longest tips whip last. After shoulders and face stop, tips still sway briefly. Hair passing the face creates real occlusion; identical facial features must be revealed when hair clears. Earphone cord has natural gravity and slight inertia, stays connected to ears, never fuses with necklace, collar or hair. Knit top fits body; pleated skirt swings naturally.\r\n\r\n[Audio]\r\nOriginal fresh summer Mandarin pop with a touch of Japanese City Pop and youth-campus-film mood. Clear gentle female vocals, light electric-guitar plucks, soft synth melody, bouncy bass and clean drums. Music enters naturally on frame one. The first slow look-back unfolds with the melody. Shot 2 walking matches the light musical groove. Shot 3's sudden hair whip lands on a clear musical accent. Shot 4 music continues as her motion quiets. Music ends directly with the final eye contact. She never speaks, lip-syncs or sings along. No added transition SFX, shutter sounds or exaggerated ambience.\r\n\r\n[Negative Prompt]\r\nNo face swap, identity drift, changing features, sudden eye-size change, abnormal pupils, facial distortion, over-beautification or plastic skin. No hair-color change, sudden shortening, strands passing through eyes, hair appearing from nowhere or stiff whole-hair rotation. No missing earphones, broken cord, cord fusing with hair, missing bag strap, outfit color change or knit deformation. No extra arms/fingers, bent-back wrists, repeated hand-looping or repeated hair fixing. No repeated turning, spinning in place, robotic walking, walking backward or sudden teleporting. No tram suddenly entering frame, stepping onto tracks, background building deformation, static sea or looping background movement. No slow motion, repeated replay, still-image push-pull, PPT-style animation, continuous white flashes, heavy soft focus or frequent zooming. No automatic vertical cropping. No subtitles, text, stickers, dates, watermarks or film borders.\r\n\r\n[Final Execution]\r\n16:9 horizontal, 10 seconds, 24fps. Keep four distinct live-action shots: two direct hard cuts and one natural overexposure transition. The four rhythms must differ clearly: Shot 1 slow, curious look-back; Shot 2 relaxed walking, lightly swinging earphone cord; Shot 3 sudden fast turn, black hair flung outward; Shot 4 side-on stop, slow head tilt and close approach, ending on close eye contact. Prioritize facial consistency, clear shot-size differences, realistic long-hair inertia and final eye connection. Authentic summer seaside travel feel, like rediscovered youthful footage from years later.",
+      "promptZh": "生成一段10秒的真人写实青春电影街拍短片，横屏16:9，1280×720，24fps。\r\n\r\n日系青春电影氛围，夏日阵雨刚刚结束，日本镰仓风格的海边电车站，一位黑色长直发的年轻成年女性戴着白色有线耳机，在海风中几次回头望向拍摄者。\r\n\r\n朋友近距离手持数码相机拍摄，真实自然的旅行记录感，带一点青涩、暧昧、清新和夏日回忆的感觉。\r\n\r\n【人物与首帧锁定】\r\n\r\n严格使用@图片1作为视频第一帧，从参考图中的人物姿势、服装、发型、拍摄距离和环境直接开始。\r\n\r\n全程保持同一位23岁左右的成年东亚女性。\r\n\r\n严格保持参考图中的面部五官、眼型、鼻型、唇形、脸型、肤色、身材比例和个人辨识度。\r\n\r\n人物身材纤细自然，肩线柔和，腰身纤细，颈部修长。\r\n\r\n精致小巧的鹅蛋脸，面颊轮廓柔和，下颌自然收拢，下巴小巧圆润。\r\n\r\n深棕近黑色杏眼，眼尾有极细的棕色眼线，睫毛自然分明，眼下带一点淡淡的粉色。\r\n\r\n鼻梁秀气挺直，鼻尖带有自然的日光反射。\r\n\r\n嘴唇为低饱和的玫瑰豆沙粉色，保留真实唇纹。\r\n\r\n妆容清透自然，皮肤白皙，脸颊带少量自然红润，保留细微毛孔、鼻翼阴影和真实皮肤光泽。\r\n\r\n她的表情自然放松，带一点安静的好奇和若有若无的笑意。\r\n\r\n【发型与服装】\r\n\r\n浓密顺滑的黑色长直发，长度延伸至腰部以下，发顶自然蓬松，额前留有轻薄空气刘海。\r\n\r\n脸颊两侧有几缕细软的贴脸碎发。\r\n\r\n头发在阴影里呈浓黑色，在海边的散射天光下带有细腻的冷灰色光泽。\r\n\r\n穿浅柠檬黄色修身短袖针织衫，精致的小翻领，细密纵向罗纹，柔软贴合身体，衣摆自然衔接裙腰。\r\n\r\n针织衫保持柔和清透的浅黄色，布料不透明，肩部和腰部具有真实的织物褶皱。\r\n\r\n下身搭配深藏青色高腰百褶长裙，裙褶自然垂落，走动时随着步伐轻轻摆动。\r\n\r\n肩上背着一只深巧克力棕色复古皮质单肩小包，细长皮质包带自然搭在肩头。\r\n\r\n耳朵佩戴经典白色有线耳机，耳机线从耳边沿着黑色长发自然垂落至胸前。\r\n\r\n全片保持同一套服装、同一个包、同一副白色耳机。\r\n\r\n【场景与空间设计】\r\n\r\n日本镰仓海岸风格的复古临海小型电车站。\r\n\r\n夏日下午，刚刚下过一场阵雨，空气湿润清新。\r\n\r\n画面左侧是一排褪色的薄荷绿色金属立柱、木质候车长椅、老式玻璃窗和复古站台雨棚。\r\n\r\n立柱表面有少量自然掉漆，木质长椅保留雨后的湿润反光。\r\n\r\n地面是浅灰色水泥站台，残留少量积水，倒映着天空和绿色立柱。\r\n\r\n画面右侧是向远方延伸的铁轨、低矮的海边护栏，以及辽阔的灰蓝色海面。\r\n\r\n远处能够看见绿色海岸山丘、零星浅色房屋和朦胧的海岬。\r\n\r\n雨后的天空呈明亮的乳白色和浅蓝色，阳光偶尔从云层之间透出，海面出现细碎的银白色反光。\r\n\r\n微风轻轻吹动海边的植物和人物的长发。\r\n\r\n女主角始终站在站台安全区域内，与铁轨保持足够距离。\r\n\r\n整个环境具有真实的日系沿海小城生活气息。\r\n\r\n【摄影风格】\r\n\r\n使用早期数码随身相机拍摄朋友的感觉。\r\n\r\n近距离轻微广角，真实手持摄影，镜头跟随摄影者的步伐产生细微上下起伏与横向漂移。\r\n\r\n摄影者与女生处在同一个空间里，通过真实走动改变距离。\r\n\r\n横屏充分保留海岸线、雨棚立柱、候车长椅和人物之间的空间关系。\r\n\r\n人物靠近时，面部与眼睛清晰，远处的海面和建筑轻微柔化。\r\n\r\n保留轻微数码颗粒、少量高光溢出、真实运动模糊和自然曝光变化。\r\n\r\n整体色彩清透，阴影偏青灰色，黑发浓郁，柠檬黄色针织衫与蓝色海面形成鲜明对比。\r\n\r\n画面带有日系青春电影和千禧年代数码相机的怀旧质感。\r\n\r\n【第一镜｜听到呼唤，缓慢回眸】\r\n\r\n从参考图的侧后方构图直接开始。\r\n\r\n女生沿着电车站雨棚下的步道缓慢向前走。\r\n\r\n镜头距离她的后肩很近，黑色长发顺着后背自然垂落，浅黄色针织衫、棕色包带和白色耳机清晰可见。\r\n\r\n画面右侧保留辽阔的蓝色海面与远处的海岸线。\r\n\r\n她像突然听见身后的朋友叫了自己一声。\r\n\r\n先轻轻放慢脚步，随后缓慢转过头来。\r\n\r\n先露出侧脸轮廓，再从轻薄刘海下面慢慢抬起眼睛，寻找拍摄者的镜头。\r\n\r\n摄影者顺着她的肩膀稍微绕向侧面。\r\n\r\n几缕黑发从脸颊滑向肩膀，白色耳机线轻轻晃动。\r\n\r\n她自然眨眼，下巴微收，眼睛隔着刘海望向镜头。\r\n\r\n保持一小段安静的对视，神情有一点疑惑和好奇。\r\n\r\n第一次回眸动作轻缓，保留听到呼唤后慢半拍才反应过来的感觉。\r\n\r\n直接硬切进入下一个镜头。\r\n\r\n【第二镜｜迎面走来，轻轻摆弄耳机线】\r\n\r\n切换到人物正面中近景。\r\n\r\n摄影者面对女生缓慢后退，她自然地朝摄影者走来。\r\n\r\n画面逐渐露出完整的浅黄色针织衫、藏青色裙腰和肩上的棕色皮包。\r\n\r\n她先看向镜头，嘴角浮现一点非常浅的笑意。\r\n\r\n随后视线自然移向画面旁边的海面。\r\n\r\n一只手轻轻拿着胸前垂落的白色耳机线，手腕随着走路的节奏自然摆动。\r\n\r\n耳机线在手掌与胸口之间形成一个松弛的小弧线，随着手臂运动轻轻晃动。\r\n\r\n另一条手臂自然垂在身体旁边。\r\n\r\n她的长发随着脚步在肩膀两侧轻轻摆动，百褶裙产生自然的布料起伏。\r\n\r\n身后复古绿色立柱和候车长椅逐渐向后移动，雨后潮湿的站台地面反射淡淡天光。\r\n\r\n整个镜头轻松、随意，像朋友一边倒退走路一边拍摄她。\r\n\r\n在她仍然看向旁边、嘴角保留浅笑的时候直接硬切。\r\n\r\n【第三镜｜突然回头，长发横向甩开】\r\n\r\n突然切换到她的背后，近距离半身构图。\r\n\r\n女生背对镜头向前走，浓密的黑色长发铺在浅黄色针织衫后面。\r\n\r\n背景是一整排复古薄荷绿色候车亭玻璃窗，玻璃上反射着海面与明亮天空。\r\n\r\n她突然快速回头看向镜头。\r\n\r\n这是全片速度最快、视觉冲击力最强的一次转身。\r\n\r\n头部率先转动，肩膀与身体随后跟上。\r\n\r\n黑色长发因为真实惯性向外展开，大束头发短暂扫过面颊和眼睛，产生自然的方向性运动模糊。\r\n\r\n她的脸已经转向镜头，眼睛已经准确看向拍摄者，发梢仍然沿着转身的方向向画面右侧飞出。\r\n\r\n强调人物停止转动后，长发仍在继续运动的时间差。\r\n\r\n随后发尾逐渐落下，一部分头发滑回胸前，另一部分重新垂到肩后。\r\n\r\n白色耳机线随着转身轻轻摆出弧线。\r\n\r\n她保持直接而清晰的目光，嘴唇因为快速转身微微分开一点，随后自然闭合。\r\n\r\n摄影者顺势向她靠近。\r\n\r\n此时云层之间的阳光突然照亮海面，大面积明亮天光从画面右上方漫入。\r\n\r\n天空和人物肩头出现一次短促的自然过曝，黑发边缘带有浅白色光晕。\r\n\r\n在亮度最高的瞬间完成最后一次切镜。\r\n\r\n【第四镜｜侧身歪头，慢慢靠近镜头】\r\n\r\n从短暂的明亮曝光中重新恢复正常画面。\r\n\r\n机位切换到候车亭另一侧，人物站在海边站台的开阔区域。\r\n\r\n画面左侧保留薄荷绿色候车亭，右侧是海岸护栏、浅蓝色海面与远处山丘。\r\n\r\n她起初身体微微侧向画面左方，随后迅速将脸转向镜头。\r\n\r\n身体保持斜侧姿势，一侧肩膀自然靠近摄影者。\r\n\r\n她的身体逐渐停下来，头部却继续缓慢向画面右侧倾斜。\r\n\r\n眼睛始终看着镜头，表情从刚刚转身时的意外渐渐变得柔和。\r\n\r\n像是在安静地等待拍摄者说下一句话。\r\n\r\n摄影者缓慢向她走近，她也自然地向镜头方向轻轻探身。\r\n\r\n画面从半身近景逐渐进入肩颈特写，再进入清晰的面部近景。\r\n\r\n刘海顺着歪头的角度自然垂落，几缕黑发轻轻贴在脸颊边缘。\r\n\r\n白色耳机线沿黑发向下延伸，随着身体靠近逐渐退出画面下方。\r\n\r\n她保持轻微歪头，眼睛从略低的位置抬起来望着镜头。\r\n\r\n嘴角浮现出非常浅的笑意，双唇自然闭合。\r\n\r\n最后镜头距离她很近，双眼成为整个画面的视觉中心。\r\n\r\n能够看清瞳仁中倒映的明亮海边天空、细密睫毛、额前碎发、鼻尖高光和真实皮肤纹理。\r\n\r\n保持这个近距离对视。\r\n\r\n越接近结尾，动作越轻微，只留下自然呼吸、海风吹动的几根发丝和摄影者极轻的手持漂移。\r\n\r\n不要在结尾重新站直，不要回头离开，不要突然大笑。\r\n\r\n在她仍然歪头看向镜头的瞬间直接结束。\r\n\r\n【头发与动作物理】\r\n\r\n黑色长发必须具有真实重量、惯性和层次。\r\n\r\n缓慢回头时，靠近脸侧的头发先移动，发尾稍后跟上。\r\n\r\n快速转身时，发根跟随头部转动，发束中段形成弧线，最长的发梢最后甩开。\r\n\r\n肩膀和面部停止以后，发尾仍然有短暂的后续摆动。\r\n\r\n长发经过面部时产生真实遮挡，头发离开后必须露出完全相同的五官。\r\n\r\n耳机线具有自然重力和轻微惯性，始终连接耳朵，不与项链、衣领或头发融合。\r\n\r\n针织上衣贴合身体，百褶裙随着步伐自然摆动。\r\n\r\n【声音】\r\n\r\n配一段原创的清新夏日华语流行音乐，带一点日系City Pop与青春校园电影的氛围。\r\n\r\n清透温柔的女声，轻快的电吉他拨弦、柔和的合成器旋律、富有弹性的低音和干净鼓点。\r\n\r\n音乐从第一帧自然进入。\r\n\r\n第一次回眸顺着旋律缓慢展开。\r\n\r\n第二镜走路配合轻快的音乐律动。\r\n\r\n第三镜快速回头甩发落在明显的音乐重拍上。\r\n\r\n第四镜音乐继续流动，人物动作逐渐安静下来。\r\n\r\n音乐随最后的眼神对视直接结束。\r\n\r\n人物全程不说话，不对口型，不跟唱。\r\n\r\n不添加转场音效、快门声音或夸张的环境音。\r\n\r\n【负面提示词】\r\n\r\n禁止换脸、人物身份漂移、五官变化、眼睛大小突变、瞳孔异常、面部扭曲、过度美颜、塑料皮肤。\r\n\r\n禁止头发变色、头发突然变短、发丝穿过眼睛、头发凭空增加、整片头发僵硬旋转。\r\n\r\n禁止耳机消失、耳机线断裂、耳机线与头发融合、包带消失、服装变色、针织衫变形。\r\n\r\n禁止多余手臂、多余手指、手腕反折、重复绕手、反复整理头发。\r\n\r\n禁止重复转身、原地转圈、机械走路、倒着走路、身体突然瞬移。\r\n\r\n禁止电车突然冲入画面、人物进入铁轨、背景建筑变形、海面静止、背景循环移动。\r\n\r\n禁止慢动作、反复回放、静态图片推拉、PPT式动画、连续闪白、过度柔焦、频繁变焦。\r\n\r\n禁止自动裁切成竖屏。\r\n\r\n无字幕、无文字、无贴纸、无日期、无水印、无胶片边框。\r\n\r\n【最终执行要求】\r\n\r\n横屏16:9，10秒，24fps。\r\n\r\n全片保持四个不同的实拍镜头，两个直接硬切，一次自然过曝切换。\r\n\r\n四段镜头的动作节奏必须形成明显区别。\r\n\r\n第一镜，缓慢回眸，带一点好奇。\r\n\r\n第二镜，放松走路，轻轻摆动耳机线。\r\n\r\n第三镜，突然快速回头，黑色长发甩开。\r\n\r\n第四镜，侧身停下，缓慢歪头靠近，近距离眼神对视结束。\r\n\r\n优先保证人物面部一致性、镜头之间的景别差异、长发的真实惯性和最后的眼神交流。\r\n\r\n全片具有夏日海边旅行的真实感，像多年以后重新翻到的一段青春影像。",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/eeaadad5-5bbd-4ef1-9a51-2e6d99f694a8.webp",
+      "localThumb": "assets/thumbs/kamakura-seaside-tram-station-girl-glances-back.jpg",
+      "topicSortOrder": 0,
+      "resultUrl": "https://img.museaigen.com/datasite/results/videos/4a002a0e-bf59-4b4b-b5e3-fd581086fdc7.mp4",
+      "sourceUrl": "https://x.com/mzixioxio155612/status/2133007196929904952",
+      "urlEn": "https://www.museaigen.com/gallery/kamakura-seaside-tram-station-girl-glances-back",
+      "urlZh": "https://www.museaigen.com/zh/gallery/kamakura-seaside-tram-station-girl-glances-back",
+      "updatedAt": "2026-12-16T11:27:16.689Z"
+    },
+    {
+      "slug": "swiss-snowy-night-drive-pov",
+      "topicSlug": "documentary-landscapes",
+      "kind": "video",
+      "modelId": "muse-video",
+      "modelName": "Muse Video",
+      "modelUrlEn": "https://www.museaigen.com/models/muse-video",
+      "modelUrlZh": "https://www.museaigen.com/zh/models/muse-video",
+      "tagsZh": [
+        "电影感",
+        "夜景",
+        "冬日雪景"
+      ],
+      "tagsEn": [
+        "Cinematic",
+        "Night",
+        "Winter Snow"
+      ],
+      "ratio": "9:16",
+      "titleEn": "Swiss Snowy Night Drive POV",
+      "titleZh": "瑞士雪夜驾车第一人称",
+      "promptEn": "Vertical 9:16, 31.4s, generated in four segments then stitched; cinematic live action, authentic photographic texture, no text or watermark. Theme: first-person snowy-night drive through Zermatt, Switzerland.\nSegment 1: windshield POV, car slowly rolling down a snowy village street, wooden chalets hung with Christmas string lights, snow-laden firs, wet road reflections, snowflakes on glass, wipers occasionally sweeping.\nSegment 2: continuing through the village, warm yellow windows and colorful lights sweep past, distant church spire, tire tracks glinting on road, camera subtly shakes with the car.\nSegment 3: hard cut to overhead panorama, the whole snow-covered town glowing across the valley, snow mountain silhouettes under night sky, slow lateral camera move.\nSegment 4: back to windshield POV, car leaves the village, streetlights bloom into halos in snowy mist, ending on snowy night and distant mountains only.",
+      "promptZh": "竖版9:16，31.4秒分四段生成后拼接，电影级实景，真实摄影质感，画面无文字无水印。主题：瑞士采尔马特雪夜行车第一人称。\n第一段：挡风玻璃视角，车在雪夜村庄街道缓行，两侧木屋挂满圣诞灯串，雪松披雪，湿润路面反光，雪花落在玻璃上，雨刮偶尔扫过。\n第二段：继续穿行村庄，暖黄窗光与彩灯交替掠过，远处教堂尖顶，路面车辙反光，镜头随车身轻微晃动。\n第三段：硬切俯瞰全景，整个雪镇灯火铺在山谷里，雪山轮廓压在夜空下，镜头缓慢横移。\n第四段：回到挡风玻璃视角，车驶出村庄，路灯在雪雾里晕成光团，结尾只剩雪夜与远山。",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/d3edf703-9866-48e2-aa1c-3adc34c59209.webp",
+      "localThumb": "assets/thumbs/swiss-snowy-night-drive-pov.jpg",
+      "topicSortOrder": 0,
+      "resultUrl": "https://img.museaigen.com/datasite/results/videos/cbe8ccf2-2f7c-4cb5-a9d5-99291a13ed60.mp4",
+      "sourceUrl": "https://x.com/sandmrk/status/2132688464944795998",
+      "urlEn": "https://www.museaigen.com/gallery/swiss-snowy-night-drive-pov",
+      "urlZh": "https://www.museaigen.com/zh/gallery/swiss-snowy-night-drive-pov",
+      "updatedAt": "2026-12-16T11:26:30.202Z"
+    },
+    {
+      "slug": "heiress-white-gown-try-on",
+      "topicSlug": "fashion-closeup-video",
+      "kind": "video",
+      "modelId": "muse-video",
+      "modelName": "Muse Video",
+      "modelUrlEn": "https://www.museaigen.com/models/muse-video",
+      "modelUrlZh": "https://www.museaigen.com/zh/models/muse-video",
+      "tagsZh": [
+        "人像",
+        "生活实拍"
+      ],
+      "tagsEn": [
+        "Portrait",
+        "Handheld"
+      ],
+      "ratio": "9:16",
+      "titleEn": "Heiress-Style White Gown Try-On",
+      "titleZh": "千金感白礼服试穿",
+      "promptEn": "Keep the woman's facial features exactly consistent with the original image throughout—same face, features, face shape, makeup, and hairstyle unchanged: long straight jet-black waist-length hair, diamond teardrop earrings, thin necklace, floral-branch diamond ring, and silver-white sequined wide-strap long gown all remain unchanged. Camera directly in front at eye level, like a friend filming her on a phone; mostly static with only slight handheld shake.\nShe starts standing in a white living room, one hand lightly lifting the gown skirt, looking quietly at the camera and blinking slowly a few times. Then she lifts the skirt and walks slowly and gracefully two or three steps toward the camera, the gown swaying lightly with each step, sequins sparkling. She stops, raises her free hand, and gently tucks the long hair hanging over her chest behind her shoulder. Next, she turns her body slightly, glances back at the mirror behind her, then slowly turns back to face the camera. Finally, she releases the skirt, lets both hands rest naturally at her sides, tilts her head slightly to one side, a faint smile at the corners of her mouth, gazing gently at the camera. All movements slow, elegant, continuous and natural, like a casually shot video of her trying on a gown at home before an event.\nLong hair flows naturally with walking and hair-tucking; sequins on the gown, earrings, and ring shimmer with tiny glints in the light. Background: bright luxurious white living room—left: tall vase with white cherry blossom branches and white plush sofa; right: gold-framed floor mirror and off-white curtains; light marble floor; background slightly blurred. Soft bright natural daylight, even stable light, overall cool-white and off-white palette, clean and refined. Real phone-shot texture, realistic style.\nAvoid: facial distortion, face swap, changes in features/face shape/hairstyle, exaggerated expression, big laugh, large head turns, back to camera too long, looking down, face blocked, blurry face, disappearing earrings, deformed ring, deformed gown, smeared sequins, skirt clipping, extra hands/arms, malformed fingers, fingers merging into hair, twisted arms, stiff walking, too-fast movements, sudden motion changes, violent camera shake, light flicker, background jump cuts, cartoon, plastic skin, over-smoothing.",
+      "promptZh": "全程保持原图人物面部特征完全一致，同一张脸，五官、脸型、妆容、发型不变，乌黑及腰长直发，钻石水滴耳环、细项链、花枝钻石戒指和银白色亮片宽肩带长礼服始终不变。镜头在她正前方平视拍摄，像朋友用手机帮她拍，镜头基本固定，只有轻微手持晃动。\n开头她站在白色客厅里，一只手轻轻提着礼服裙摆，安静地看着镜头，慢慢眨了几下眼。接着她提着裙摆朝镜头方向缓慢优雅地走了两三步，礼服随步伐轻轻摆动，亮片闪烁。然后她停下来，空着的那只手抬起，把垂在胸前的长发轻轻拨到肩后。接下来她的身体微微侧转，回头看了一眼身后的镜子，再缓缓转回来面向镜头。最后她松开裙摆，双手自然垂在身侧，头微微歪向一侧，嘴角浮现一点淡淡的笑意，眼神温柔地看着镜头。整个过程动作缓慢、优雅、连贯自然，像出席活动前在家试礼服时被随手拍下的视频。\n长发随走动和拨头发的动作自然飘动，礼服上的亮片和耳环、戒指在光线下不断闪烁细碎的光芒。背景是明亮奢华的白色客厅，左边是插着白色樱花枝的高花瓶和白色毛绒沙发，右边是金色框的落地镜和米白色窗帘，地面是浅色大理石，背景保持轻微虚化。白天柔和明亮的自然光，光线均匀稳定，整体是冷白色和米白色调，干净高级。真实手机拍摄质感，写实风格。\n避免：面部变形、换脸、五官变化、脸型变化、发型改变、表情夸张、大笑、大幅转头、背对镜头太久、低头、遮挡面部、模糊脸、耳环消失、戒指变形、礼服变形、亮片糊成一片、裙摆穿模、多余的手、多余的手臂、手指畸形、手指融进头发、手臂扭曲、走路姿势僵硬、动作过快、动作突变、镜头剧烈晃动、光线闪烁、背景跳切、卡通、塑料感皮肤、过度磨皮。",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/926764f8-586e-4b96-90be-c3def1210e31.webp",
+      "localThumb": "assets/thumbs/heiress-white-gown-try-on.jpg",
+      "topicSortOrder": 0,
+      "resultUrl": "https://img.museaigen.com/datasite/results/videos/a7da18aa-820a-4299-af2c-f84903d5fa8f.mp4",
+      "sourceUrl": "https://x.com/kkkm2238/status/2133064565109973482",
+      "urlEn": "https://www.museaigen.com/gallery/heiress-white-gown-try-on",
+      "urlZh": "https://www.museaigen.com/zh/gallery/heiress-white-gown-try-on",
+      "updatedAt": "2026-12-16T11:26:30.028Z"
+    },
+    {
+      "slug": "rug-side-lying-peace-sign-selfie-closeup",
+      "topicSlug": "selfie-vlog-video",
+      "kind": "video",
+      "modelId": "muse-video",
+      "modelName": "Muse Video",
+      "modelUrlEn": "https://www.museaigen.com/models/muse-video",
+      "modelUrlZh": "https://www.museaigen.com/zh/models/muse-video",
+      "tagsZh": [
+        "人像",
+        "自拍Vlog",
+        "手势互动"
+      ],
+      "tagsEn": [
+        "Portrait",
+        "Selfie Vlog",
+        "Hand Gestures"
+      ],
+      "ratio": "16:9",
+      "titleEn": "Side-Lying Peace Sign Selfie Close-Up on Rug",
+      "titleZh": "地毯上侧躺比耶自拍特写",
+      "promptEn": "Character: both reference images are the same person. Face: appearance, facial features, hairstyle, hair color and makeup strictly follow the reference images; facial features and makeup details per reference. Outfit and body: outfit (black satin bow-tie slip dress), accessory (gold padlock necklace) and body proportions strictly per reference. Consistency: same person throughout, face and outfit stay consistent.\nScene: she lies on her side on a light gray coarse-woven rug, head resting on the rug, hair spread out on the rug; the edge and cushions of a white fabric sofa appear at one side of frame.\nLighting: soft daytime natural light, no obvious shadows, cool gray-white tone, low saturation.\nCamera: eye-level at floor height directly in front of her face, handheld selfie POV with slight handheld shake, phone-holding arm not in frame. Face is upright in frame; close-up of face, shoulders and chest; single continuous take.\nShots:\nSegment 1 | 0.00–3.00s | Peace sign beside chin: 0.00–0.80s she lies on her side, upper hand makes a V/peace sign with fingers pointing down beside chin and lips, eyes on camera, lips slightly parted. 0.80–1.40s holds the peace sign, turns her head slightly on the rug, eyes stay on camera. 1.40–1.80s one-eye wink, other eye on camera, gesture unchanged. 1.80–3.00s opens eyes, keeps peace sign looking at camera, fingers move slightly beside chin.\nSegment 2 | 3.00–6.80s | Hand moves to side of head, touches hair: 3.00–3.20s the peace-sign hand leaves the chin and moves toward the side of her head. 3.20–4.00s hand rests at side of head, fingers slide into hair spread on the rug, eyes on camera. 4.00–5.30s fingers gently comb hair at side of head, head tilted slightly, calm expression. 5.30–5.70s one-eye wink, hand still at side of head. 5.70–6.40s opens eyes looking at camera, lips slightly parted. 6.40–6.80s hand leaves hair, moves back toward chin.\nSegment 3 | 6.80–10.00s | Peace sign again to finish: 6.80–8.20s hand returns beside chin, forms downward V/peace sign again, lips slightly parted, looking at camera. 8.20–9.30s holds the peace sign looking at camera, slight head movement, fingers against chin. 9.30–10.00s holds the pose, blinks once, freezes to end.\nStyle: phone front-camera selfie texture, beauty filter and skin smoothing, fair translucent skin. Soft natural light, cool gray-white palette, low saturation, realistic, high definition, slow natural movement.\nAudio: background music throughout, no dialogue, no speech, no laughter.\nParams: 16:9 landscape, 10.00s, realistic, single continuous take.\nNegative prompt: face swap, outfit change, distorted facial features, wrong finger count on V sign, deformed fingers, extra arms, twisted limbs, flickering, low resolution, watermark, subtitles",
+      "promptZh": "人物：两张参考图是同一个人。脸部：人物的长相、五官、发型、发色和妆容严格按照参考图，脸部特征和妆容细节以参考图为准。服装和身材：人物的服装穿搭（黑色缎面蝴蝶结吊带裙）、配饰（金色锁头项链）和身材比例严格按照参考图。一致性：全程是同一个人，脸和服装保持一致。\n场景：人物侧躺在浅灰色的粗织地毯上，头枕在地毯上，头发铺散在地毯上，画面一侧露出一张白色布艺沙发的边缘和坐垫。\n光线：白天柔和的自然光，没有明显的阴影，色调是冷灰白色，低饱和度。\n机位：镜头在地面高度、人物脸的正前方平视拍摄，手持自拍视角，带轻微的手持晃动，举手机的手臂不入镜。脸在画面里是正向的，画面是脸、肩膀和胸口的近景，一镜到底。\n分镜：\n段落1｜0.00–3.00秒｜比耶，放在下巴旁边：0.00–0.80秒人物侧躺着，上方那只手比出\"耶\"（V字手势），手指朝下，放在下巴和嘴唇旁边，眼睛看着镜头，嘴唇微微张开。0.80–1.40秒保持比耶，头在地毯上轻轻转动一下，眼睛一直看着镜头。1.40–1.80秒闭上一只眼睛眨眼，另一只眼睛看着镜头，手势不变。1.80–3.00秒睁开眼睛，继续比耶看着镜头，手指在下巴旁轻轻移动。\n段落2｜3.00–6.80秒｜手移到头侧，摸头发：3.00–3.20秒比耶的那只手离开下巴，往头的一侧移过去。3.20–4.00秒手停在头侧，手指插进铺在地毯上的头发里，眼睛看着镜头。4.00–5.30秒手指在头侧轻轻拨着头发，头微微歪着，表情平静。5.30–5.70秒闭上一只眼睛眨眼，手还放在头侧。5.70–6.40秒睁开眼睛看着镜头，嘴唇微微张开。6.40–6.80秒手离开头发，往下巴的方向移回来。\n段落3｜6.80–10.00秒｜再比耶收尾：6.80–8.20秒手回到下巴旁边，重新比出朝下的\"耶\"手势，嘴唇微微张开，看着镜头。8.20–9.30秒保持比耶看着镜头，头轻轻动一下，手指贴在下巴旁边。9.30–10.00秒保持这个姿势，眨一下眼，定格收尾。\n风格：手机前置摄像头的自拍质感，加了美颜和磨皮，肤色白皙通透。柔和的自然光，冷灰白色调，低饱和度，写实，高清，动作缓慢自然。\n音频：全程是背景音乐，没有台词，没有说话声，没有笑声。\n参数：16:9横屏，10.00秒，写实，一镜到底。\n负面提示词：换脸、服装变化、五官变形、V字手势手指数量错误、手指畸形、多余手臂、肢体扭曲、画面闪烁、低清、水印、字幕",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/8d3cb920-cfce-4b57-9741-666e270c787c.webp",
+      "localThumb": "assets/thumbs/rug-side-lying-peace-sign-selfie-closeup.jpg",
+      "topicSortOrder": 0,
+      "resultUrl": "https://img.museaigen.com/datasite/results/videos/d4203243-a09d-46e2-acd0-2798879a3a88.mp4",
+      "sourceUrl": "https://x.com/Sunshin404/status/2133054849482903588",
+      "urlEn": "https://www.museaigen.com/gallery/rug-side-lying-peace-sign-selfie-closeup",
+      "urlZh": "https://www.museaigen.com/zh/gallery/rug-side-lying-peace-sign-selfie-closeup",
+      "updatedAt": "2026-12-16T11:26:29.859Z"
+    },
+    {
+      "slug": "side-lying-carpet-peace-sign-selfie-video",
+      "topicSlug": "selfie-vlog-video",
+      "kind": "video",
+      "modelId": "muse-video",
+      "modelName": "Muse Video",
+      "modelUrlEn": "https://www.museaigen.com/models/muse-video",
+      "modelUrlZh": "https://www.museaigen.com/zh/models/muse-video",
+      "tagsZh": [
+        "自拍Vlog",
+        "手势互动",
+        "人像"
+      ],
+      "tagsEn": [
+        "Selfie Vlog",
+        "Hand Gestures",
+        "Portrait"
+      ],
+      "ratio": "16:9",
+      "titleEn": "Side-Lying Carpet Peace Sign Selfie Video",
+      "titleZh": "侧躺地毯比耶自拍视频",
+      "promptEn": "Subject:\n• Face: appearance, facial features, hairstyle, hair color and makeup strictly follow the reference images; the second image is a face close-up anchor cropped from the left portrait—facial features and makeup details defer to the close-up.\n• Outfit and figure: clothing, accessories and body proportions strictly follow the reference images.\n• Consistency: same person throughout, consistent face and outfit.\nScene: subject lies on her side on a light gray coarse-woven rug, head resting on the rug, hair spread across it; the edge and cushion of a white fabric sofa appear on one side of frame.\nLighting: soft daytime natural light, no obvious shadows, cool gray-white tone, low saturation.\nCamera: ground-level eye-level shot directly in front of her face, handheld selfie POV with slight handheld shake. Face is upright in frame; close shot of face, shoulders and chest, essentially one continuous take.\nShots\nSegment 1 | 0.00–3.00s | Peace sign beside chin\n• 0.00–0.80s: lying on her side, upper hand makes a “V” peace sign, fingers pointing down, placed beside chin and lips. Eyes on camera, lips slightly parted.\n• 0.80–1.40s: holds the peace sign, subtly turns head on the rug, eyes stay on camera.\n• 1.40–1.80s: winks one eye, other eye on camera, gesture unchanged.\n• 1.80–3.00s: opens eyes, keeps peace sign looking at camera, fingers drift slightly beside chin.\nSegment 2 | 3.00–6.80s | Hand moves to side of head, touches hair\n• 3.00–3.20s: peace-sign hand leaves chin and moves toward the side of her head.\n• 3.20–4.00s: hand rests at side of head, fingers slide into hair spread on the rug, eyes on camera.\n• 4.00–5.30s: fingers gently comb hair at side of head, head slightly tilted, calm expression.\n• 5.30–5.70s: winks one eye, hand still at side of head.\n• 5.70–6.40s: opens eyes looking at camera, lips slightly parted.\n• 6.40–6.80s: hand leaves hair and moves back toward chin.\nSegment 3 | 6.80–10.00s | Peace sign again to end\n• 6.80–8.20s: hand returns beside chin, remakes downward “V” peace sign, lips slightly parted, looking at camera.\n• 8.20–9.30s: holds peace sign looking at camera, head moves slightly, fingers close beside chin.\n• 9.30–10.00s (add-on): holds the pose, blinks once, freeze-frame ending.\nStyle: phone front-camera selfie look with beauty filter and skin smoothing, fair translucent skin. Soft natural light, cool gray-white palette, low saturation, realistic, HD, slow natural movement.\nAudio: background music only, no dialogue, no speech, no laughter.\nParameters: 16:9 landscape, 10.00s, realistic, one continuous take.\nNegative prompt: face swap, outfit change, facial distortion, wrong finger count on V sign, deformed fingers, extra arms, twisted limbs, flicker, low resolution, watermark, subtitles",
+      "promptZh": "人物：\n• 脸部：人物的长相、五官、发型、发色和妆容严格参照参考图；第二张图是从左侧大头照裁出的脸部特写锚点，脸部特征和妆容细节以特写为准。\n• 服装和身材：人物的服装穿搭、配饰和身材比例严格按照参考图。\n• 一致性：全程是同一个人，脸和服装保持一致。\n场景：人物侧躺在浅灰色的粗织地毯上，头枕在地毯上，头发铺散在地毯上，画面一侧露出一张白色布艺沙发的边缘和坐垫。\n光线：白天柔和的自然光，没有明显的阴影，色调是冷灰白色，低饱和度。\n机位：镜头在地面高度、人物脸的正前方平视拍摄，手持自拍视角，带轻微的手持晃动。脸在画面里是正向的，画面是脸、肩膀和胸口的近景，基本一镜到底。\n分镜\n段落1｜0.00–3.00秒｜比耶，放在下巴旁边\n• 0.00–0.80秒：人物侧躺着，上方那只手比出“耶”（V字手势），手指朝下，放在下巴和嘴唇旁边。她的眼睛看着镜头，嘴唇微微张开。\n• 0.80–1.40秒：人物保持比耶，头在地毯上轻轻转动一下，眼睛一直看着镜头。\n• 1.40–1.80秒：人物闭上一只眼睛眨眼，另一只眼睛看着镜头，手势不变。\n• 1.80–3.00秒：人物睁开眼睛，继续比耶看着镜头，手指在下巴旁轻轻移动。\n段落2｜3.00–6.80秒｜手移到头侧，摸头发\n• 3.00–3.20秒：比耶的那只手离开下巴，往头的一侧移过去。\n• 3.20–4.00秒：人物的手停在头侧，手指插进铺在地毯上的头发里，眼睛看着镜头。\n• 4.00–5.30秒：手指在头侧轻轻拨着头发，头微微歪着，表情平静。\n• 5.30–5.70秒：人物闭上一只眼睛眨眼，手还放在头侧。\n• 5.70–6.40秒：人物睁开眼睛看着镜头，嘴唇微微张开。\n• 6.40–6.80秒：人物的手离开头发，往下巴的方向移回来。\n段落3｜6.80–10.00秒｜再比耶收尾\n• 6.80–8.20秒：人物的手回到下巴旁边，重新比出朝下的“耶”手势，嘴唇微微张开，看着镜头。\n• 8.20–9.30秒：人物保持比耶看着镜头，头轻轻动一下，手指贴在下巴旁边。\n• 9.30–10.00秒（补充）：人物保持这个姿势，眨一下眼，定格收尾。\n风格：手机前置摄像头的自拍质感，加了美颜和磨皮，肤色白皙通透。柔和的自然光，冷灰白色调，低饱和度，写实，高清，动作缓慢自然。\n音频：全程是背景音乐，没有台词，没有说话声，没有笑声。\n参数：16:9横屏，10.00秒，写实，一镜到底。\n负面提示词：换脸、服装变化、五官变形、V字手势手指数量错误、手指畸形、多余手臂、肢体扭曲、画面闪烁、低清、水印、字幕",
+      "coverUrl": "https://img.museaigen.com/datasite/covers/6b816732-0b9e-4ca6-8e2c-140c21c9212e.webp",
+      "localThumb": "assets/thumbs/side-lying-carpet-peace-sign-selfie-video.jpg",
+      "topicSortOrder": 0,
+      "resultUrl": "https://img.museaigen.com/datasite/results/videos/73160886-f59e-4188-af2b-ebb9e7062c18.mp4",
+      "sourceUrl": "https://x.com/paipiange/status/2132766480819511553",
+      "urlEn": "https://www.museaigen.com/gallery/side-lying-carpet-peace-sign-selfie-video",
+      "urlZh": "https://www.museaigen.com/zh/gallery/side-lying-carpet-peace-sign-selfie-video",
+      "updatedAt": "2026-12-16T11:26:29.683Z"
+    },
     {
       "slug": "evening-bedroom-japanese-ccd-retro-portrait",
       "topicSlug": null,

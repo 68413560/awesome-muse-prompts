@@ -8,7 +8,7 @@
 
 Film-grade AI prompts focused on dramatic storytelling, expressive character acting, and cinematic framing across sci-fi, suspense, and emotional shorts.
 
-**6** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
+**7** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
 
 </div>
 
@@ -43,6 +43,54 @@ Avoid: facial distortion, deformed fingers, twisted buffalo limbs, character cli
       </details>
     </td>
     <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/kamakura-seaside-tram-station-girl-glances-back"><img src="../assets/thumbs/kamakura-seaside-tram-station-girl-glances-back.jpg" alt="Kamakura Seaside Tram Station Girl Glances Back" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/kamakura-seaside-tram-station-girl-glances-back">Kamakura Seaside Tram Station Girl Glances Back</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/mzixioxio155612/status/2133007196929904952">x.com</a></sub><br/><sub>#Cinematic #Handheld #Coast</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/kamakura-seaside-tram-station-girl-glances-back"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Generate a 10-second live-action realistic youth-film street video, 16:9 horizontal, 1280×720, 24fps.
+
+Japanese youth-cinema mood, just after a summer shower at a Kamakura-style seaside tram station. A young adult woman with long straight black hair and white wired earphones turns back toward the camera several times in the sea breeze. A friend films close-range with a digital camera; natural travel-documentary feel, slightly shy, ambiguous, fresh, summer-memory tone.
+
+[Character &amp; First-Frame Lock]
+Strictly use @图片1 as the first frame; start directly from its pose, outfit, hairstyle, shooting distance and setting. Keep the same adult East Asian woman, about 23, throughout: exact facial features, eye shape, nose, lips, face shape, skin tone, body proportions and identity. Slender natural build, soft shoulders, slim waist, long neck. Delicate small oval face, soft cheeks, naturally tapered jaw, small rounded chin. Deep brown near-black almond eyes, very fine brown eyeliner at outer corners, distinct natural lashes, faint pink under eyes. Fine straight nose, natural sunlight highlight on tip. Muted rose-bean-paste pink lips with real lip lines. Clear natural makeup, fair skin, slight natural cheek flush, fine pores, nostril shadow and real skin sheen. Relaxed expression, quiet curiosity, faint almost-smile.
+
+[Hair &amp; Outfit]
+Thick, smooth, straight black hair past the waist, natural crown volume, light airy bangs; soft face-framing wisps. Deep black in shadow, fine cool-gray sheen in diffuse seaside skylight. Pale lemon-yellow fitted short-sleeve knit top with small neat collar, fine vertical ribbing, soft body-hugging fit, hem meeting skirt waist; soft clear light yellow, opaque fabric, realistic folds at shoulders and waist. Dark navy high-waisted pleated long skirt, natural drape, shifts gently with steps. Small dark chocolate-brown vintage leather shoulder bag, slim strap naturally resting on shoulder. Classic white wired earphones, cord falling from ears along black hair to chest. Same outfit, bag and earphones throughout.
+
+[Location &amp; Space]
+Vintage small seaside tram station in Kamakura coastal style. Summer afternoon just after a shower, humid fresh air. Left: faded mint-green metal posts, wooden waiting bench, old glass windows, retro platform canopy; minor chipped paint and damp bench reflections. Light-gray concrete platform with a little standing water reflecting sky and green posts. Right: tracks receding into distance, low seaside railing, vast gray-blue sea. Far away: green coastal hills, scattered pale houses, hazy cape. Post-rain sky bright milky white and pale blue; occasional sun through clouds, fine silver-white glints on the sea. Light breeze moves seaside plants and her long hair. She stays in the safe platform area, well away from the tracks. Authentic Japanese coastal-town life.
+
+[Camera Style]
+Early digital compact camera, filmed by a friend. Close, slightly wide-angle, true handheld; subtle vertical bob and lateral drift following the walker; same physical space, real walking changes distance. 16:9 preserves coastline, canopy posts, bench and spatial relations. When close, face and eyes are sharp; distant sea and buildings slightly soft. Slight digital grain, minor highlight bloom, real motion blur, natural exposure changes. Clear colors, cyan-gray shadows, rich black hair; lemon-yellow knit contrasts with blue sea. Japanese youth-film and millennium digital-camera nostalgia.
+
+[Shot 1 | Hearing a Call, Slow Look Back]
+Start directly from the reference image's rear three-quarter composition. She walks slowly along the walkway under the station canopy. Camera is close behind her shoulder; long black hair falls down her back, pale-yellow knit, brown bag strap and white earphones clearly visible. The vast blue sea and distant coastline remain on frame right. As if suddenly hearing a friend call from behind, she first slows, then slowly turns her head. First show her side profile, then slowly lift her eyes from under the light bangs to find the lens. Camera arcs slightly around her shoulder to the side. A few black strands slide from cheek to shoulder; white earphone cord sways. She blinks naturally, chin slightly tucked, eyes looking at the lens through her bangs. Hold a short quiet eye contact, slightly puzzled and curious. This first look is gentle, with a half-beat delayed reaction. Direct hard cut.
+
+[Shot 2 | Walking Toward Camera, Toying with Earphone Cord]
+Cut to frontal medium close-up. Camera slowly retreats while facing her; she walks naturally toward it. Gradually reveal the full pale-yellow knit, navy skirt waist and brown leather bag. She first looks at the lens with a very faint smile, then naturally shifts her gaze to the sea beside the frame. One hand lightly holds the white earphone cord hanging at her chest; wrist swings naturally with her steps. The cord forms a loose small arc between palm and chest, swaying with her arm; the other arm hangs relaxed. Long hair sways at both shoulders; pleated skirt moves naturally. The retro green posts and waiting bench slide backward; wet platform reflects soft skylight. Relaxed, casual feel of a friend walking backward and filming. Hard cut while she still looks aside with a faint smile.
+
+[Shot 3 | Sudden Turn, Long Hair Flung Sideways]
+Suddenly cut to behind her, close half-body framing. She walks away from camera; thick black hair spreads over the back of her pale-yellow knit top. Background: a row of mint-green shelter glass windows reflecting the sea and bright sky. She suddenly whips her head back toward the lens: the fastest, strongest turn in the film. Head leads, shoulders and body follow. Black hair fans outward with real inertia; large locks sweep across cheek and eyes, creating natural directional motion blur. Her face is already turned to camera, eyes accurately on the shooter, hair tips still flying to frame right. Emphasize the time lag: body stops, hair keeps moving. Then the ends fall; some hair slides to her chest, some drops behind her shoulder. White earphone cord arcs lightly. She holds direct, clear eye contact; lips slightly parted from the quick turn, then naturally close. Camera moves closer. Sunlight between clouds suddenly brightens the sea; broad bright skylight floods from upper right. Brief natural overexposure on sky and shoulders; black hair edges get a pale-white halo. Cut at peak brightness.
+
+[Shot 4 | Side-On Head Tilt, Slow Approach to Lens]
+Recover from the brief bright exposure. Camera moves to the other side of the shelter; she stands in the open area of the seaside platform. Left: mint-green shelter; right: coastal railing, pale blue sea and distant hills. She initially angles her body slightly left, then quickly turns her face to the lens. Body stays angled, one shoulder naturally closer to camera. Her body gradually stops while her head continues slowly tilting to frame right. Eyes stay on the lens; expression softens from surprise to gentleness, as if quietly waiting for the shooter's next words. Camera slowly approaches; she leans gently toward the lens. Framing moves from medium close-up to shoulder-and-neck close-up to clear facial close-up. Bangs fall with the tilt; black wisps lightly touch her cheek. White earphone cord runs down along her hair and exits bottom as she comes closer. She keeps a slight head tilt, eyes looking up from a slightly lower angle. A very faint smile appears, lips naturally closed. Final lens is very close; her eyes are the visual center. Bright seaside sky reflected in pupils, fine lashes, forehead wisps, nose highlight and real skin texture visible. Hold this close gaze. Near the end, motion becomes minimal: only natural breathing, a few sea-breeze strands and tiny handheld drift. Do not stand upright again, turn away or laugh. End while she still tilts her head and looks at the lens.
+
+[Hair &amp; Motion Physics]
+Black hair must have real weight, inertia and layering. On slow look-back, face-side strands move first and ends follow later. On quick turn, roots follow the head, mid-length locks form arcs, longest tips whip last. After shoulders and face stop, tips still sway briefly. Hair passing the face creates real occlusion; identical facial features must be revealed when hair clears. Earphone cord has natural gravity and slight inertia, stays connected to ears, never fuses with necklace, collar or hair. Knit top fits body; pleated skirt swings naturally.
+
+[Audio]
+Original fresh summer Mandarin pop with a touch of Japanese City Pop and youth-campus-film mood. Clear gentle female vocals, light electric-guitar plucks, soft synth melody, bouncy bass and clean drums. Music enters naturally on frame one. The first slow look-back unfolds with the melody. Shot 2 walking matches the light musical groove. Shot 3's sudden hair whip lands on a clear musical accent. Shot 4 music continues as her motion quiets. Music ends directly with the final eye contact. She never speaks, lip-syncs or sings along. No added transition SFX, shutter sounds or exaggerated ambience.
+
+[Negative Prompt]
+No face swap, identity drift, changing features, sudden eye-size change, abnormal pupils, facial distortion, over-beautification or plastic skin. No hair-color change, sudden shortening, strands passing through eyes, hair appearing from nowhere or stiff whole-hair rotation. No missing earphones, broken cord, cord fusing with hair, missing bag strap, outfit color change or knit deformation. No extra arms/fingers, bent-back wrists, repeated hand-looping or repeated hair fixing. No repeated turning, spinning in place, robotic walking, walking backward or sudden teleporting. No tram suddenly entering frame, stepping onto tracks, background building deformation, static sea or looping background movement. No slow motion, repeated replay, still-image push-pull, PPT-style animation, continuous white flashes, heavy soft focus or frequent zooming. No automatic vertical cropping. No subtitles, text, stickers, dates, watermarks or film borders.
+
+[Final Execution]
+16:9 horizontal, 10 seconds, 24fps. Keep four distinct live-action shots: two direct hard cuts and one natural overexposure transition. The four rhythms must differ clearly: Shot 1 slow, curious look-back; Shot 2 relaxed walking, lightly swinging earphone cord; Shot 3 sudden fast turn, black hair flung outward; Shot 4 side-on stop, slow head tilt and close approach, ending on close eye contact. Prioritize facial consistency, clear shot-size differences, realistic long-hair inertia and final eye connection. Authentic summer seaside travel feel, like rediscovered youthful footage from years later.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/cinematic-single-tear-snow-closeup"><img src="../assets/thumbs/cinematic-single-tear-snow-closeup.jpg" alt="Cinematic Single Tear Extreme Close-Up in Snow" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/cinematic-single-tear-snow-closeup">Cinematic Single Tear Extreme Close-Up in Snow</a></strong><br/>
       <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/Yobert88ace/status/2132077102908457431">x.com</a></sub><br/><sub>#Close-Up #Cinematic #Winter Snow</sub><br/>
@@ -52,6 +100,8 @@ Avoid: facial distortion, deformed fingers, twisted buffalo limbs, character cli
         <pre>Locked 16:9 cinematic extreme close-up, 10 continuous seconds. For the first 3 seconds, her downcast eyes remain exactly as in the first frame—dry cheeks, still lips, holding it together. At 3 seconds, she raises only her eyes to meet the camera as a single bright tear instantly spills over her lower eyelid and races down her cheek in the same motion. Eye contact releases the tear; it visibly rolls down as her eyes widen, catching the bright side light and reaching the side of her nose within half a second. She holds the camera's gaze with a quiet, composed, unreadable expression and one glistening tear track. No sobbing, frowning, lip movement, or new tears; her head barely moves. Maintain the bright warm light from frame left, black cap, freckles, fine blowing snow, and dark green background throughout. Fixed framing, no cuts, text, or speech.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/blue-hour-snow-mountain-cinematic-portrait"><img src="../assets/thumbs/blue-hour-snow-mountain-cinematic-portrait.jpg" alt="Blue Hour Snow Mountain Cinematic Portrait" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/blue-hour-snow-mountain-cinematic-portrait">Blue Hour Snow Mountain Cinematic Portrait</a></strong><br/>
@@ -83,8 +133,6 @@ Negative Prompt:
 beauty filter, skin smoothing, oversaturated, cartoon, text watermark, extra fingers, facial distortion, outfit change, hair clipping, flickering</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/sanya-beach-white-dress-youth-film"><img src="../assets/thumbs/sanya-beach-white-dress-youth-film.jpg" alt="Sanya Beach White Dress Youth Short Film" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/sanya-beach-white-dress-youth-film">Sanya Beach White Dress Youth Short Film</a></strong><br/>
@@ -119,6 +167,8 @@ The camera begins with a medium shot outside the door, moves smoothly as she ste
 The overall mood is warm, languid, and nostalgic summer. Golden sunlight, blue-green shadows, soft highlights, moderate film grain, realistic skin and clothing textures, with recognizable lived-in details preserved in the background. Avoid over-smoothed skin, exaggerated bokeh, stiff posed acting, slow motion, sudden cuts, face morphing, limb deformities, and background warping. Do not add subtitles, watermarks, or UI elements to the frame.</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/forest-breeze-two-glances"><img src="../assets/thumbs/forest-breeze-two-glances.jpg" alt="Two Glances in the Forest Breeze" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/forest-breeze-two-glances">Two Glances in the Forest Breeze</a></strong><br/>
@@ -274,5 +324,7 @@ Avoid face-shape drift, pupil-size jumps, diverging eye lines, and excessive bea
 Exclude a static background, looping tree shadows, bending trunks, the pine swapping sides, and the passerby suddenly turning to steal the shot. No slow-motion freeze, repeated playback, consecutive white flashes, orbiting shots, or frequent unmotivated zooming. Preserve natural shadows and brief overexposure. No subtitles, no letterboxing, no stickers, no timecode, no watermark, no bulging abdomen, no pregnancy, no protruding belly.</pre>
       </details>
     </td>
+    <td width="33.3%" valign="top"></td>
+    <td width="33.3%" valign="top"></td>
   </tr>
 </table>
