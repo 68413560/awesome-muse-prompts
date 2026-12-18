@@ -4,7 +4,7 @@
 
 **[English](./README.md) · 简体中文**
 
-[![Try Online](https://img.shields.io/badge/Try%20Online-museaigen.com-7c3aed?style=for-the-badge)](https://www.museaigen.com/zh) [![Prompts](https://img.shields.io/badge/Prompts-117-ec4899?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![Videos](https://img.shields.io/badge/Videos-108-0ea5e9?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![Images](https://img.shields.io/badge/Images-9-f59e0b?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![Topics](https://img.shields.io/badge/Topics-9-3b82f6?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
+[![Try Online](https://img.shields.io/badge/Try%20Online-museaigen.com-7c3aed?style=for-the-badge)](https://www.museaigen.com/zh) [![Prompts](https://img.shields.io/badge/Prompts-126-ec4899?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![Videos](https://img.shields.io/badge/Videos-115-0ea5e9?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![Images](https://img.shields.io/badge/Images-11-f59e0b?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![Topics](https://img.shields.io/badge/Topics-9-3b82f6?style=for-the-badge)](https://www.museaigen.com/zh/gallery) [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
 
 精选 **Muse Video / Muse Image** 高质量 AI 视频与图片提示词开源库。<br/>每张封面点击即可跳转官网观看高清原片并一键复刻同款提示词。
 
@@ -54,12 +54,12 @@
       <a href="./topics/fashion-closeup-video.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/fashion-closeup-video">🌐 官网在线看 →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video"><img src="assets/topics/selfie-vlog-video.jpg" alt="自拍Vlog" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video">自拍Vlog</a></strong> &nbsp;<code>39 条提示词</code><br/>
+      <a href="https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video"><img src="assets/topics/selfie-vlog-video.jpg" alt="自拍Vlog" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video">自拍Vlog</a></strong> &nbsp;<code>41 条提示词</code><br/>
       <sub>真实手机前置自拍与日常 Vlog 风格 AI 视频提示词合集，还原自然手持质感、微动作表情与生活化光影氛围。</sub><br/><br/>
       <a href="./topics/selfie-vlog-video.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video">🌐 官网在线看 →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/topics/boyfriend-pov-video"><img src="assets/topics/boyfriend-pov-video.jpg" alt="男友POV视角互动" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/boyfriend-pov-video">男友POV视角互动</a></strong> &nbsp;<code>17 条提示词</code><br/>
+      <a href="https://www.museaigen.com/zh/gallery/topics/boyfriend-pov-video"><img src="assets/topics/boyfriend-pov-video.jpg" alt="男友POV视角互动" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/boyfriend-pov-video">男友POV视角互动</a></strong> &nbsp;<code>18 条提示词</code><br/>
       <sub>第一人称男友视角互动 AI 视频提示词合集，涵盖日常约会、近距离眼神交流与自然对话等真实沉浸式场景。</sub><br/><br/>
       <a href="./topics/boyfriend-pov-video.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/boyfriend-pov-video">🌐 官网在线看 →</a>
     </td>
@@ -71,7 +71,7 @@
       <a href="./topics/80s-90s-retro-video.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/80s-90s-retro-video">🌐 官网在线看 →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/topics/transitions-outfit-change"><img src="assets/topics/transitions-outfit-change.jpg" alt="转场与变装特效" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/transitions-outfit-change">转场与变装特效</a></strong> &nbsp;<code>3 条提示词</code><br/>
+      <a href="https://www.museaigen.com/zh/gallery/topics/transitions-outfit-change"><img src="assets/topics/transitions-outfit-change.jpg" alt="转场与变装特效" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/transitions-outfit-change">转场与变装特效</a></strong> &nbsp;<code>5 条提示词</code><br/>
       <sub>精选丝滑一镜到底、瞬间变装与空间穿越转场提示词，适合制作高完播率的创意短视频与潮流卡点内容。</sub><br/><br/>
       <a href="./topics/transitions-outfit-change.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/transitions-outfit-change">🌐 官网在线看 →</a>
     </td>
@@ -88,12 +88,12 @@
       <a href="./topics/dance-choreography.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/dance-choreography">🌐 官网在线看 →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/topics/documentary-landscapes"><img src="assets/topics/documentary-landscapes.jpg" alt="纪实与自然风光" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/documentary-landscapes">纪实与自然风光</a></strong> &nbsp;<code>4 条提示词</code><br/>
+      <a href="https://www.museaigen.com/zh/gallery/topics/documentary-landscapes"><img src="assets/topics/documentary-landscapes.jpg" alt="纪实与自然风光" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/documentary-landscapes">纪实与自然风光</a></strong> &nbsp;<code>5 条提示词</code><br/>
       <sub>汇聚航拍山河、城市延时夜景、自然奇观与人文纪实风格提示词，还原真实光影细节与大气磅礴的镜头语言。</sub><br/><br/>
       <a href="./topics/documentary-landscapes.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/documentary-landscapes">🌐 官网在线看 →</a>
     </td>
     <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/topics/ancient-chinese-aesthetics"><img src="assets/topics/ancient-chinese-aesthetics.jpg" alt="古风与东方美学" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/ancient-chinese-aesthetics">古风与东方美学</a></strong> &nbsp;<code>1 条提示词</code><br/>
+      <a href="https://www.museaigen.com/zh/gallery/topics/ancient-chinese-aesthetics"><img src="assets/topics/ancient-chinese-aesthetics.jpg" alt="古风与东方美学" width="100%" /></a><br/><strong><a href="https://www.museaigen.com/zh/gallery/topics/ancient-chinese-aesthetics">古风与东方美学</a></strong> &nbsp;<code>2 条提示词</code><br/>
       <sub>精选汉服、仙侠、武侠与历史国风 AI 提示词案例，涵盖衣袂飘动、水墨意境与东方光影运镜，一键复制生成唯美国风大片。</sub><br/><br/>
       <a href="./topics/ancient-chinese-aesthetics.zh.md">📄 仓库全部列表</a> · <a href="https://www.museaigen.com/zh/gallery/topics/ancient-chinese-aesthetics">🌐 官网在线看 →</a>
     </td>
@@ -300,7 +300,7 @@
 
 ---
 
-## 🎬 自拍Vlog（39）
+## 🎬 自拍Vlog（41）
 
 > 真实手机前置自拍与日常 Vlog 风格 AI 视频提示词合集，还原自然手持质感、微动作表情与生活化光影氛围。
 
@@ -324,6 +324,45 @@
       <details>
         <summary><sub>📋 展开提示词</sub></summary>
         <pre>生成一段 严格 10 秒、9:16 竖屏、24fps 的写实手机前置自拍视频。白天，一位年轻成年东亚女性坐在汽车后排靠窗的位置。全片保持一个连续的手持自拍视角。她先托腮看镜头，松手歪头，安静地看了一会儿，忽然把脸凑得特别近，最后自己先憋不住，退回去低头捂嘴笑。  人物与首帧。 从已经托好腮的姿势直接开始。镜头接近眼睛高度，略微俯看，头顶留少量空间，下缘收到上胸。她留着接近中分的深棕色长直发，额头露出，两侧头发垂在胸前。靠窗的一侧被阳光照出栗棕色发丝。深棕色眼睛，细长睫毛，眼尾略微上扬，眼皮是浅暖粉色，唇色自然偏玫瑰红。画面左侧那只眼睛的外眼角下方贴着一颗很小的亮蓝色爱心，旁边还有细小闪点。她穿深红色宽领针织上衣，长罗纹袖口遮着半个手掌。颈间戴窄黑色颈圈，下面叠着两条细银链，带很小的蓝色坠饰。  光线与空间。 上方是米棕色车顶，身后是棕色座椅头枕，窗外只露出小片天空和模糊的街道。低角度暖阳从画面左前方斜照进车内，鼻梁一面明亮，另一面有清楚的阴影。几缕头发的细影落在眉骨、眼尾和脸颊上，随她歪头轻轻移动。脸颊受光处透出蜜桃色，暗部保留自然肤色。 时间动作、构图与表情 0.00–1.25 秒红袖从画面左下方伸上来，掌心托住同侧脸颊，脸颊被轻轻顶起，嘴角也随之有一点不对称。她下巴微收，抬眼看镜头，嘴唇合拢。开头这一秒让她保持安静，只有眼珠和手持画面极轻的移动。 1.25–2.25 秒她轻眨一下眼，手掌松开，指尖沿脸颊滑到下颌，红袖才落出左下角。头顶慢慢偏向画面右侧，双眼连线随之倾斜，长发顺着脸侧滑下。手移开后，黑色颈圈和叠戴的细链露出来。 2.25–4.50 秒保持歪头的全脸近景，下缘还能看到颈圈。她看着镜头，视线偶尔落低一点，像在看手机屏幕里的自己。嘴唇轻轻分开，到三秒多时嘴角短暂浮起一点笑意，又收住。让这个姿势停留片刻，能看清她眼下的蓝色爱心和发丝投下的细影。 4.50–5.65 秒她忽然把脸往手机前凑。在不到一秒里，额头越过上边缘，肩膀和车窗退出画面，眼睛、鼻梁、嘴唇依次放大。红色袖口和几根微弯的手指从左下方重新进入，指节轻抵嘴角，指尖在受光的脸上投下小块阴影。 5.65–7.65 秒到达全片最近的位置。鼻尖占据画面中央，画面左上的眼睛和蓝色爱心贴近边缘，另一只眼睛被裁掉一部分。 下方只见一截嘴唇、指节和红袖口。保留手机近距离拍摄时鼻尖略大的透视感。她先睁眼停一瞬，在约 6.8–7.0 秒慢慢眯眼、闭眼，脸颊微微抬起。闭眼以后再停半拍。 7.65–8.40 秒她迅速往后缩，完整的脸、下巴和颈圈重新入画。同步让面部从金色直射光退入较暗的车内阴影，鼻梁上鲜明的亮暗分界随之消失。眼睛仍然眯着，两边嘴角终于扬起来，头也跟着低下去。 8.40–10.00 秒她用包在红袖里的手捂住嘴，弯起的眼睛和鼻尖露在手指上方。头和肩膀随着笑轻轻动两下，长发从两侧垂下来遮住部分脸颊。最后半秒，她仍在笑，脸向画面左下方偏出去，右边露出更多棕色头枕和明亮车窗。就在这个动作里结束。   负面提示词 硬切，多机位，绕拍，第三人称视角，整张画面等比放大，开场大笑，夸张张嘴，持续对口型，蓝色爱心左右换位，两侧脸颊同时出现蓝钻，项链漂浮，手指穿过嘴唇，多指，鼻尖变形，鱼眼圆框，塑料磨皮，环形灯眼神光，整段恒定橙光，强烈频闪，结尾定格，黑场淡出，字幕，水印</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/luxury-closet-mirror-selfie"><img src="./assets/thumbs/luxury-closet-mirror-selfie.jpg" alt="奢华衣帽间对镜自拍" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/luxury-closet-mirror-selfie">奢华衣帽间对镜自拍</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/kkkm2238/status/2133782013228499304">x.com</a></sub><br/><sub>#自拍Vlog #人像 #电影感</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/luxury-closet-mirror-selfie"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>高级感对镜自拍视频，奢华酒店衣帽间，暖金色灯光，大理石墙面，背景有白色花束和衣架。一位深棕色湿发大背头的女生，戴黑色窄框猫眼墨镜、珍珠耳钉和珍珠戒指，穿焦糖色大毛领皮草外套，用银色手机挡住下半张脸对镜自拍。
+0–3秒：她保持自拍姿势，轻轻侧了一下头，手指在手机背面轻点。
+3–6秒：她慢慢把手机往下移，露出精致的下半张脸和淡粉色嘴唇，嘴角微微一扬。
+6–9秒：她用另一只手把墨镜往下拉一点，从镜框上方看向镜子，眼神慵懒又自信。
+9–10秒：她拢了拢皮草领口，转身离开画面，毛领随动作轻轻晃动。
+暖色电影感光线，毛领毛发细节清晰随动作飘动，手机拍摄质感，轻微手持感，保持人物面部一致，动作优雅缓慢，高清画质。
+负面提示词：脸部变形、墨镜变形、手机穿模、多余手指、镜像错乱、画面闪烁</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/dim-room-handheld-selfie-timeline"><img src="./assets/thumbs/dim-room-handheld-selfie-timeline.jpg" alt="昏暗房间手持自拍时间轴" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/dim-room-handheld-selfie-timeline">昏暗房间手持自拍时间轴</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/Sunshin404/status/2133407501270000000/history">x.com</a></sub><br/><sub>#自拍Vlog #人像 #生活实拍</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/dim-room-handheld-selfie-timeline"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>昏暗房间内，深色窗帘背景，中性柔光，手持前置自拍视角，9:16 竖屏，10 秒一镜到底。
+
+人物：年轻成年女性，长卷发披肩，浅灰色吊带背心，细项链，蓝色美甲，妆容清淡，真实皮肤质感。照片只提供人物脸部身份，发型、衣服、滤镜、背景保持不变。
+
+动作时间轴：
+0–2s 正对镜头，头微侧看镜头；
+2–4s 闭眼低头，手指伸向镜头前，蓝色美甲入镜并虚化；
+4–6s 睁眼抬头看镜头，淡淡微笑；
+6–8s 转头看向侧面，手抬起拨耳边头发；
+8–10s 转回正对镜头，拨发后定格看镜头收尾。
+
+全程手持轻微晃动。负面词：换发型、换衣服、暖红滤镜、换背景、硬切、水印、字幕。</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
@@ -602,8 +641,6 @@
 真实、清新、自然、慵懒，具有日系女友感。</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/carpet-selfie-peace-gesture-closeup"><img src="./assets/thumbs/carpet-selfie-peace-gesture-closeup.jpg" alt="地毯自拍比耶手势特写" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/carpet-selfie-peace-gesture-closeup">地毯自拍比耶手势特写</a></strong><br/>
@@ -642,34 +679,14 @@
 负面提示词：换脸、服装变化、五官变形、V字手势手指数量错误、手指畸形、多余手臂、肢体扭曲、画面闪烁、低清、水印、字幕</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/overhead-chin-rest-selfie-micro-expression-closeup"><img src="./assets/thumbs/overhead-chin-rest-selfie-micro-expression-closeup.jpg" alt="俯拍托腮自拍微表情特写" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/zh/gallery/overhead-chin-rest-selfie-micro-expression-closeup">俯拍托腮自拍微表情特写</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/DC__Yang/status/2132869355675541550">x.com</a></sub><br/><sub>#人像 #生活实拍 #自拍Vlog</sub><br/>
-      <sub><a href="https://www.museaigen.com/zh/gallery/overhead-chin-rest-selfie-micro-expression-closeup"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
-      <details>
-        <summary><sub>📋 展开提示词</sub></summary>
-        <pre>写实真人自拍视频，手机前置原相机实拍质感，画面清晰、皮肤纹理真实、轻微噪点，无美颜滤镜、无柔焦、不过度磨皮。一位年轻成年东亚女性，鹅蛋瓜子脸、下巴较尖，鼻梁挺直，嘴唇饱满；皮肤白皙水光，颧骨、鼻尖、额头、下巴有真实高光，毛孔与唇纹清晰可见。深棕近黑长直发偏中分贴头皮，几缕碎发落在额头和脸侧，一侧头发别到耳后，其余垂在肩后，无发饰。妆容精致：浓密卷翘睫毛、上挑黑色眼线、卧蚕和下眼线明显、蓝灰色虹膜、深而平直的眉毛、粉色腮红集中在颧骨和眼下、水润粉红色唇蜜。服装：白色短袖衬衫，翻领、领口敞开，袖口宽大有卷折泡袖感；细金色项链，细银色手镯；长杏仁形美甲蓝黑渐变、指尖深蓝近黑。场景与镜头：室内居家，她坐在浅米色编织垫低处，背景米灰色地毯地板，右上背景有一只浅米色拖鞋，画面底部露出编织垫面和双腿膝部。暖色室内柔光，面部受光均匀、阴影柔和、对比度偏低，米白奶油浅棕色调。竖屏 9:16，7.0 秒单一连续镜头不切镜；高机位俯拍自拍，镜头在她眼睛上方近距离俯视，她仰脸看镜头，鼻尖和下巴被近距离透视轻微放大；面部特写到中近景，脸占画面上半部约 60% 高度，头顶贴近画面上缘，脸偏左略偏上，身体与手形成左上到右下斜线，右手在画面中央、手指弯曲托在下巴下颌处成前景；手持基本固定、极轻微晃动呼吸漂移，不推拉摇移、不变焦。逐秒微表情动作（慢节奏、微表情驱动、无大动作，动作连续过渡不跳变，呼吸眨眼真实）：0.00 秒开场即近距离俯拍，她头向画面右侧轻歪，眼睛睁开但视线偏向镜头下方，嘴唇微张，手指托下巴。0.00–1.00 秒眼皮慢慢垂下，约 0.5 秒半睁、视线下移，嘴唇微张露出一点牙齿，头轻微下沉侧歪。约 1.00 秒眼睛基本闭上低垂、睫毛向下，嘴唇合拢抿唇，表情安静带一点困倦沉浸，手仍托下巴。1.00–2.00 秒眼睛重新睁开抬向镜头，嘴巴逐渐张开，约 2.00 秒嘴唇张开可见牙齿和舌尖边缘，手指更贴近下唇和下巴，像跟着音乐轻声呼吸。约 3.00 秒视线转向画面下方侧方，嘴唇半张，眉眼放松，头部只有小幅晃动。3.00–4.00 秒眼神回到镜头，嘴巴张得更开，约 4.00 秒可见舌面，眉毛轻抬，手指在下巴处微微张开、食指靠近嘴角。4.00–5.00 秒嘴巴慢慢合上，眼神稳定直视镜头，嘴角上扬，约 5.00 秒形成闭唇浅笑。约 6.00 秒笑意收住，眉头轻皱，嘴唇闭合微嘟，带一点委屈撒娇表情，仍直视镜头。6.00–7.00 秒眼皮再次半垂、视线下移，嘴唇合拢，手指在下颌处展开，回到安静姿势结束。无挥手、无起身、无转身。声音层：带英文女声的轻柔流行歌曲片段氛围（只写氛围，不唱具体歌词），音量低，叠加极轻室内环境声；无人声旁白、无中文口播。负面约束：不切镜、不变焦、不慢动作、人脸不变形不漂移、五官真实不夸张、无美颜柔焦、手指正确不畸变、蓝黑美甲不变色、无字幕、无水印、无贴纸、无其他人物、无雪无户外场景。</pre>
-      </details>
-    </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/cafe-selfie-iced-latte"><img src="./assets/thumbs/cafe-selfie-iced-latte.jpg" alt="咖啡店自拍喝冰拿铁" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/zh/gallery/cafe-selfie-iced-latte">咖啡店自拍喝冰拿铁</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/kkkm2238/status/2133149744025448908">x.com</a></sub><br/><sub>#自拍Vlog #生活实拍 #人像</sub><br/>
-      <sub><a href="https://www.museaigen.com/zh/gallery/cafe-selfie-iced-latte"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
-      <details>
-        <summary><sub>📋 展开提示词</sub></summary>
-        <pre>全程保持原图人物面部特征完全一致，同一张脸，五官、脸型、妆容、发型不变，高马尾、头顶的深酒红色墨镜、细银色项链、白色印花抹胸上衣和红色下装始终不变。这是一段手机前置摄像头自拍视频，她坐在明亮的咖啡店里，一只手全程伸直举着手机自拍，这只手臂始终出现在画面左侧边缘，镜头略微俯拍，始终在她面前约一臂距离，轻微手持晃动。她只用另一只手做动作。开头她用空着的那只手托着脸颊，安静地看着镜头，嘴巴微微嘟着，慢慢眨了几下眼，表情有点小傲娇。接着她把托腮的手放下来，拿起桌上的冰拿铁，咬着吸管喝了一口，眼睛从下往上看着镜头。然后她把杯子放回桌上，轻轻晃了晃，冰块随之晃动。接下来她的眼神瞟向旁边的草莓蛋糕，停顿一下，又转回来看着镜头。最后她重新用手托住脸颊，头微微歪向一侧，嘴角慢慢浮现一点淡淡的笑意。整个过程动作缓慢、自然、连贯，像夏天在咖啡店随手拍的日常vlog。高马尾和脸侧的碎发轻轻晃动。桌上是大理石圆桌，放着冰拿铁、一块草莓奶油蛋糕、一部手机和一个白色小包。背景是明亮的咖啡店，米白色的藤编椅子、绿植和其他客人，背景柔和虚化。夏天白天明亮柔和的自然光，光线均匀稳定，色调清新温暖。真实手机前置摄像头拍摄质感，轻微颗粒感，写实风格。避免：第三人称视角、镜头推近、镜头拉远、举手机的手臂消失、面部变形、换脸、五官变化、脸型变化、表情夸张、大笑、大幅转头、低头、墨镜消失、墨镜变形、遮挡面部、杯子长时间挡住脸、模糊脸、多余的手、多余的手臂、手指畸形、手指融进脸里、手指融进杯子、杯子变形、吸管消失、冰块消失、蛋糕变形、动作过快、动作突变、镜头剧烈晃动、光线闪烁、卡通、塑料感皮肤、过度磨皮。</pre>
-      </details>
-    </td>
   </tr>
 </table>
 
-👉 **[查看「自拍Vlog」全部 39 条提示词（还有 33 条）→](./topics/selfie-vlog-video.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video)**
+👉 **[查看「自拍Vlog」全部 41 条提示词（还有 35 条）→](./topics/selfie-vlog-video.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://www.museaigen.com/zh/gallery/topics/selfie-vlog-video)**
 
 ---
 
-## 🎬 男友POV视角互动（17）
+## 🎬 男友POV视角互动（18）
 
 > 第一人称男友视角互动 AI 视频提示词合集，涵盖日常约会、近距离眼神交流与自然对话等真实沉浸式场景。
 
@@ -738,6 +755,62 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/christmas-car-toe-tap-fashion-video"><img src="./assets/thumbs/christmas-car-toe-tap-fashion-video.jpg" alt="圣诞车内袜尖轻点时尚短片" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/christmas-car-toe-tap-fashion-video">圣诞车内袜尖轻点时尚短片</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/dannywayli/status/2133731424809468034">x.com</a></sub><br/><sub>#时尚街拍 #情绪特写 #夜景</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/christmas-car-toe-tap-fashion-video"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>【规格与人物】
+
+总时长11.00秒，竖屏9:16，60fps。夜间高端手机后摄质感。车内时尚短片，不加对白。全片只在前景遮满镜头时做一次隐藏切换，其余镜头运动连续。
+
+人物肖像图1只用于锁定唯一出镜的成年女主：保持同一张脸和身材、深色侧分长发和五官特征。服装：圣诞帽、短款斗篷式外套、蓬松白毛领、毛边袖口和下摆，搭配包住脚趾的白色半透丝袜。全程不穿鞋，不加眼镜、手袋或人物手里的手机。
+
+【驾驶舱布局与人物位置】
+
+一辆已停稳的左舵高档轿车。仪表亮着，车辆不行驶。驾驶位在车内左侧，方向盘与冷白数字仪表固定在左前方；两张前排座位之间是黑色中央通道和带缝线的皮革扶手。女主坐在右侧前排乘客座，臀部始终留在座垫上，身体略朝中央扶手转。她的右腿一直留在乘客座一侧，只有靠近中央通道的左腿屈膝抬起，不伸进驾驶位脚舱。
+
+女主身后右侧是乘客侧车门，门板上有一条细紫色氛围灯，车窗外看得见静止的绿篱、树干和一点暖黄路灯。冷白仪表光照亮驾驶位一侧，柔和的暖色车内光照到女主的脸和毛领。白色衣料有纹理，黑皮革留有暗部层次，紫灯不把皮肤染紫。
+
+同一名画外拍摄者坐左侧驾驶位，右手持手机，左手托白纸杯，本人不露脸。手机起点在中央扶手上沿附近，略低于女主坐姿胸口，镜头斜向右侧仰拍。纸杯位于中央通道靠乘客侧，杯口向上，内有少量稠厚白色道具膏。杯、腿、手机互不接触，袜尖只与杯中的膏体接触一次。
+
+【11秒严格分镜】
+
+00.00—01.00｜低机位建立近远关系。
+
+首帧就看见白纸杯位于画面下方、女主左脚悬在杯口上方。白毛边外套和右侧黑色座椅在中后景，她低头看杯口，但不急着给完整正脸。用手机超广角的视觉让近处杯沿和袜尖显大，后方座舱保持纵深；腿部比例不拉长变形。
+
+01.00—03.10｜袜尖轻点，离杯落拍。
+
+女主左膝保持弯曲，袜尖向下轻点杯面一次，短停后抬起，带起少量白膏。托杯的手稳住杯底，不跟着脚一起抬。她的右腿留在乘客侧，躯干仍靠着座椅。约3.10秒，袜尖完全离开杯沿，落一个清楚的轻拍。
+
+03.10—05.00｜袜尖带近，手机向左扫到仪表。
+
+顺着抬脚的动作，女主左脚短暂带至镜头前方，画面出现一次明显的近大远小，但不碰镜片。手机从扶手低位向左前方短扫，画面依次经过中控饰板、左侧方向盘和冷白数字仪表。白杯自然退到画面下缘，女主的脚留在近前景。约4.60秒，仪表亮面掠过画面中心，落一个副拍。此处不切镜、不滚转。
+
+05.00—08.00｜从驾驶侧转回乘客侧，遮挡中左滚转。
+
+手机在方向盘斜前方停留一小拍，让观众辨认车内空间。随后，女主开始把左腿收回右侧座位，拍摄者同步将手机向右转回乘客侧，并从扶手低位抬到接近她坐姿肩部的高度。袜面借着这两条相对运动在镜前横扫。约7.45—8.00秒，前景完全遮住画面时，摄影机做一次约90°的单向左滚转，并藏入唯一一次切点：从超广角低位接到斜侧主摄近景。8.00秒遮挡打开，女主的眼睛清楚合焦；门板和紫色灯带也随相机呈侧置构图。不是座椅或人物突然转了90°。
+
+08.00—09.30｜近景揭晓，她先笑开。
+
+手机停在中央通道上方，斜朝右侧乘客座，取女主脸、肩和白毛领。她仍坐在原位，已经把左腿收回乘客侧，手自然落在自己膝边。她先看一眼镜头旁的拍摄者，再真正对上镜头，眼睛一弯，露出短促、自然的笑。最清楚的音乐重拍落在眼睛合焦这一刻。
+
+09.30—11.00｜笑收住，镜头也收住。
+
+露齿笑慢慢收成闭唇浅笑。她不撩头发、不再抬腿，只留一次自然眨眼和轻微呼吸。手机保持侧置近景，只留很轻的手持微漂。车窗外的绿篱和右侧紫色门灯仍在原位，不再翻回正向、不再切回脚或纸杯。11.00秒直接结束。
+
+【音乐与连续性】
+
+采用简洁的时装电子节拍：前段轻，3.10秒袜尖抬离、约4.60秒扫过仪表、8.00秒眼神合焦，三处强度递增；露脸后不再加新的镜头重拍。只保留少量衣料摩擦、纸杯声和低车厢底噪，不加撞镜音效。
+
+禁止车门与方向盘换边、车辆行驶、人物换座、多出一只脚或手、丝袜消失、出现鞋子、纸杯复制或飞溅。禁止未遮满就切、镜头穿过车体、滚转来回摇摆、露脸后再次转场、换脸、字幕、水印和平台UI。</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/cyber-girlfriend-night-walk-pov"><img src="./assets/thumbs/cyber-girlfriend-night-walk-pov.jpg" alt="赛博女友：步行街深情对视" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/cyber-girlfriend-night-walk-pov">赛博女友：步行街深情对视</a></strong><br/>
       <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/lesbellachlec8/status/2132504889544568865">x.com</a></sub><br/><sub>#男友POV #情绪特写 #生活实拍</sub><br/>
@@ -747,8 +820,6 @@
         <pre>以人物参考图03作为唯一人物身份依据，以首帧图01确定原始构图、人物站位、拍摄距离及环境光线。以关键帧04、06、08作为表情变化参考。严格保持同一人物的面部骨骼、眼型、鼻尖形态、唇形、下颌弧度及发际线，尤其保持低头、抬眼、侧脸微笑时的身份一致性。22岁左右的东亚女生，身材纤细，白皙精致的小鹅蛋脸，柔和饱满的额头，自然舒展的细眉，清澈湿润的杏眼，眼尾略微上扬，纤细分明的睫毛，极细的深棕色眼线，淡淡的粉色卧蚕，小巧挺翘的鼻尖，柔软饱满的玫瑰豆沙色嘴唇，干净的半哑光裸妆。黑色中分长直发，一侧头发自然别在耳后，另一侧垂落胸前，穿奶白色蕾丝花边连衣裙。场景：夜晚热闹的中国城市商业步行街，街道两侧密集的红色发光店招、紫色竖向霓虹招牌、暖色路灯、亮着灯的沿街商铺及零散经过的行人。灯光：人物经过不同店铺时，红橙色灯光自然扫过额头、鼻梁、脸颊、耳朵及颈部，肤色从柔和暖肉色逐渐过渡至偏红的环境色，头发边缘带有微弱红色反光，背光侧保留真实暗部。人物与背景共享同一套曝光与白平衡。镜头：竖屏手机情侣同行自拍记录，9秒一镜到底。手机伸至两人斜前方约45厘米，接近女生眼睛高度，略向下倾斜。人物站位：女生位于画面左侧及中央，占据画面约70%，男生位于画面右侧，仅露出肩膀、部分颈部及下颌。动作表演：两人并肩缓慢行走，镜头伴随男生步伐产生自然轻微起伏、左右偏移及不规则构图。核心表演情绪序列（0-9s）：专注倾听、自然交谈、低头抿笑、依恋对视。画质：普通手机夜间视频质感，保留暗部随机颗粒、轻微彩噪、自然运动拖影，皮肤细腻半哑光，保留微弱毛孔。禁止反复眨眼、机械转头、诡异微笑、油亮皮肤、面部独立补光。</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/late-night-bedtime-selfie"><img src="./assets/thumbs/late-night-bedtime-selfie.jpg" alt="深夜睡前自拍女友" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/late-night-bedtime-selfie">深夜睡前自拍女友</a></strong><br/>
@@ -772,20 +843,10 @@
 避免：面部变形、换脸、五官变化、脸型变化、表情夸张、大笑、大幅转头、抬头、起身、翻身、遮挡面部、模糊脸、多余的手、手指畸形、手指融进脸里、手臂扭曲、礼服变形、项链消失、动作过快、动作突变、镜头剧烈晃动、光线忽明忽暗、卡通、塑料感皮肤、过度磨皮。</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top">
-      <a href="https://www.museaigen.com/zh/gallery/warm-smile-by-breezy-white-curtains"><img src="./assets/thumbs/warm-smile-by-breezy-white-curtains.jpg" alt="微风白纱窗边的温暖微笑" width="100%" /></a><br/>
-      <strong><a href="https://www.museaigen.com/zh/gallery/warm-smile-by-breezy-white-curtains">微风白纱窗边的温暖微笑</a></strong><br/>
-      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/Sunshin404/status/2132083462568042506">x.com</a></sub><br/><sub>#人像 #生活实拍 #男友POV</sub><br/>
-      <sub><a href="https://www.museaigen.com/zh/gallery/warm-smile-by-breezy-white-curtains"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
-      <details>
-        <summary><sub>📋 展开提示词</sub></summary>
-        <pre>写实手持手机实拍视频，柔和的自然日光。薄透白纱帘前的年轻女子自然眨眼，微风轻拂起纱帘，并吹动她深棕色长发的几缕细丝。她短暂望向窗光，随后回头看向镜头，露出含蓄而真诚的温暖微笑，轻轻将一缕碎发别到耳后。真实自然的皮肤质感，轻微的手持呼吸感与微幅晃动，柔和的日光高光，无美颜滤镜，无慢动作。安静的室内环境音伴着微弱风声，无配乐，无对白。</pre>
-      </details>
-    </td>
   </tr>
 </table>
 
-👉 **[查看「男友POV视角互动」全部 17 条提示词（还有 11 条）→](./topics/boyfriend-pov-video.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://www.museaigen.com/zh/gallery/topics/boyfriend-pov-video)**
+👉 **[查看「男友POV视角互动」全部 18 条提示词（还有 12 条）→](./topics/boyfriend-pov-video.zh.md)** &nbsp;·&nbsp; **[🌐 官网高清专题页 →](https://www.museaigen.com/zh/gallery/topics/boyfriend-pov-video)**
 
 ---
 
@@ -866,7 +927,7 @@
 
 ---
 
-## 🎬 转场与变装特效（3）
+## 🎬 转场与变装特效（5）
 
 > 精选丝滑一镜到底、瞬间变装与空间穿越转场提示词，适合制作高完播率的创意短视频与潮流卡点内容。
 
@@ -913,6 +974,71 @@
 负面提示词：换脸、服装变化、转场后人物变样、甩镜推迟、肢体畸形、手指错乱、多余手臂、背景建筑扭曲、画面闪烁、硬切镜头、低清、水印、字幕</pre>
       </details>
     </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/pajamas-to-black-dress-hard-cut-outfit-change"><img src="./assets/thumbs/pajamas-to-black-dress-hard-cut-outfit-change.jpg" alt="睡衣到黑裙的硬切变装" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/pajamas-to-black-dress-hard-cut-outfit-change">睡衣到黑裙的硬切变装</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/WAdam_bossman/status/2133769219993157744">x.com</a></sub><br/><sub>#人像 #时尚街拍 #创意风格</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/pajamas-to-black-dress-hard-cut-outfit-change"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>所有左右均以观看者视角为准。实时 1 倍速，无慢放。以提供的首帧图作为开场第 0 帧，生成约 5 秒、9:16 竖屏变装视频。全程固定机位、禁数字变焦、禁推拉摇移，手机竖屏直出质感，室内暖光从左上方打下，暗部带轻微高感颗粒，禁 HDR 锐化。
+
+构图坐标：开场头顶约在画高 7%、双眼约在画高 16%、椅面约在画高 65%，人物居中占画宽约 70%；变装后头顶约在画高 10%、双眼约在画高 16%。机位、黑色高脚椅和深棕木纹墙背景全程不变，只是人物坐姿和服装改变。
+
+主体锚点：同一位成年女性，栗棕色高马尾，柔和圆脸，杏眼自然卧蚕，浅珊瑚粉唇，不戴眼镜。开场穿浅粉色缎面短袖睡衣套装，白色细滚边、白色纽扣，双手撑在椅面两侧，双腿并拢朝镜头伸直。变装后高马尾放下变成栗棕色大波浪长发垂到胸前，穿黑色细吊带亮片上身、长款开衩黑裙，穿黑色红底高跟鞋，左手在肩侧捏着一根细长黑色道具，左手腕一根细银手链全程不变。
+
+动作链与切镜（总长约 5 秒，第 2.0 秒一次硬切变装）：
+0-1 秒：她坐在椅子上正对镜头，身体轻微后靠再坐直，嘴唇微张，眼神看镜头，高马尾随动作轻晃。
+1-1.6 秒：她抬起观看者右侧的手朝镜头伸出，五指张开，随即收手。
+1.6-2.0 秒：她猛地抬起观看者左侧的腿朝镜头踢出，浅粉色裤腿快速放大糊满整个画面，当转场遮罩。
+2.0 秒硬切：同一机位同一椅子，她已换成黑裙大波浪造型，踢出的腿朝镜头伸直，黑色红底鞋底正对镜头占画面右上区域，另一条腿朝镜头垂下。
+2.5-5 秒：她把伸直的腿收回，向观看者右侧交叉叠到另一条腿上，双腿交叉定格，左手捏细长道具停在肩侧，头微微仰起，眼神向下看镜头，结尾保持不动。
+
+声音层：无中文歌词、无旁白，只有强劲电子鼓点节拍，在第 2.0 秒硬切处落一个重拍。不要字幕、水印、贴纸或文字，不要新增人物。</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/rooftop-acappella-snap-to-sunrise"><img src="./assets/thumbs/rooftop-acappella-snap-to-sunrise.jpg" alt="响指天亮天台清唱" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/rooftop-acappella-snap-to-sunrise">响指天亮天台清唱</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/ProofOfVibe_HQ/status/2133717630758371764">x.com</a></sub><br/><sub>#人像 #创意风格 #手势互动</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/rooftop-acappella-snap-to-sunrise"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>使用上传图片作为视频首帧和人物参考，生成一段真实自然、具有生活感的真人音乐短视频。
+
+女孩穿着白色短袖，披着自然的黑色长发，站在城市天台上，身后是深蓝色的夜空和零星亮着灯的高楼。
+
+【动作时间线】
+
+0–3 秒
+女孩微微歪着头，温柔地看向镜头，开始轻声唱歌。微风轻轻吹动发丝，表情自然，嘴型与歌声精准同步。
+
+3–6 秒
+女孩站在原地继续唱歌，身体随着旋律轻微摆动，镜头缓慢拉远，逐渐露出更多城市夜景。
+
+6–7 秒
+女孩微笑着抬起右手，在脸旁清晰地打一个响指。就在响指声响起的瞬间，整个背景从黑夜瞬间变成白天！夜空变成明亮的蓝天，晨光照亮整座城市。不要渐变，不要延时摄影，不要闪白。
+
+7–10 秒
+女孩自然放下手，继续唱完最后一句，阳光温柔地洒在发丝上，最后对着镜头露出甜美的微笑。
+
+【英文清唱歌词】
+
+The city's fast asleep
+Under midnight skies
+With just one little wish
+（响指，天亮）
+I make the sun rise
+
+【声音要求】
+清澈温柔的年轻女性嗓音，自然英文清唱，无伴奏。响指声清脆明确，天亮后加入轻微的清晨鸟鸣。
+
+【重要限制】
+全程一镜到底，保持人物五官、发型、服装和建筑物位置一致。人物始终站在原地，只有环境光线和昼夜发生变化。禁止换脸、发型变化、手指畸形、多余动作、字幕及水印。</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/hair-flip-outfit-change-seaside-red-dress"><img src="./assets/thumbs/hair-flip-outfit-change-seaside-red-dress.jpg" alt="甩头变装·海边红裙" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/hair-flip-outfit-change-seaside-red-dress">甩头变装·海边红裙</a></strong><br/>
@@ -987,6 +1113,7 @@
 不要任何音乐、额外剪辑、缓慢换装、闪光转场、换脸、多余的手、手指变形、锅铲复制、揭示后残留围裙、厨房几何变化、悬浮首饰、夸张跳舞、塑料感面部解剖、字幕、标志或水印。</pre>
       </details>
     </td>
+    <td width="33.3%" valign="top"></td>
   </tr>
 </table>
 
@@ -1505,7 +1632,7 @@
 
 ---
 
-## 🎬 纪实与自然风光（4）
+## 🎬 纪实与自然风光（5）
 
 > 汇聚航拍山河、城市延时夜景、自然奇观与人文纪实风格提示词，还原真实光影细节与大气磅礴的镜头语言。
 
@@ -1522,6 +1649,30 @@
       </details>
     </td>
     <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/chaka-salt-lake-fpv-red-train-chase"><img src="./assets/thumbs/chaka-salt-lake-fpv-red-train-chase.jpg" alt="茶卡盐湖FPV追拍红火车" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/chaka-salt-lake-fpv-red-train-chase">茶卡盐湖FPV追拍红火车</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/DenboLeahy39518/status/2133460939139891622">x.com</a></sub><br/><sub>#电影感 #运动</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/chaka-salt-lake-fpv-red-train-chase"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>真实户外实拍质感，搭载专业电影级运动相机的FPV穿越机第一人称超广角长镜头跟拍视频，完整30秒一镜到底，带有自然的超广角镜头轻微桶形畸变、真实快门动态模糊与细腻的空气透视感，无CG与塑料渲染感。
+
+【0-7秒：极低贴水起飞与速度感建立】镜头以距水面仅半米的极低高度紧贴着清澈通透的碧蓝色茶卡盐湖浅水面高速向前滑翔，清亮的浅碧蓝湖水如平展明镜般倒映着翻涌的白云与清透蓝天，浅水下方清晰可见细密泛白的天然结晶盐层与细小盐粒，画面底部的碧蓝水面因极速飞行产生强烈的向后动态模糊，无人机下洗气流在澄净水面上吹出一道清晰扩散的细密涟漪。
+
+【7-14秒：丝滑左倾压弯切入并行追车】无人机在开阔碧蓝的水面上流畅地向左侧大角度微倾压弯，以极具视觉冲击力的贴水低仰角精准切入左侧笔直延伸向盐湖深处的古老深色窄轨水上铁轨，与铁轨保持近距离并行加速跟拍，半浸在清澈碧蓝浅水中的深褐色风化枕木与微带锈迹的钢轨在镜头边缘飞速向后掠过。
+
+【14-21秒：贴近车身高速推进与细节特写】笔直的水上铁轨上，一列鲜红色的茶卡盐湖复古全景观光小火车正平稳疾驰，鲜艳沉稳的绯红色金属车身带有简洁清晰的白色横向条纹与真实细微漆面反光，宽大的深色全景车窗清晰倒映着移动的白云与碧蓝湖面；镜头顺着车身侧面高速向前推进并贴近掠过一节节疾驰的车厢，车轮高速碾过浅水铁轨在两侧激起细密晶莹的雪白水花，整列绯红色火车在澄净的碧蓝浅水中拉出清晰晃动的鲜红倒影，充满极致的冲刺感与生机活力。
+
+【21-26秒：丝滑超越车头并压低仰拍迎面冲刺】无人机在加速超越鲜红车头的瞬间，极其流畅地向右前方微弧甩尾并略微侧倾，在车头斜前方保持低空贴水倒飞仰拍，清晰捕捉复古圆润的鲜红车头劈开浅水、顶着高原清风全速迎面冲刺的震撼画面，水花在车轮下方持续飞溅，笔直的水上铁轨向后方无尽延伸。
+
+【26-30秒：大幅拉升与大气圆弧全景收尾】镜头随即停止倒飞，顺势沿着优美的大圆弧轨迹向高空大幅度丝滑拉升，视野骤然宏大敞开：整片无边无际、由浅碧蓝向深碧蓝自然过渡的清澈盐湖如巨幅镜面铺展在天地之间，笔直纤细的水上铁轨与疾驰的鲜红小火车化作碧蓝湖面上极具冲击力的一抹亮色；正前方远景中，巍峨连绵、山体陡峭且沟壑纵横的灰褐色青藏高原巨型雪山拔地而起，险峻岩壁残留着斑驳积雪，厚重翻涌的白色低空云海紧紧缠绕在山顶与山腰之间，厚云上方与缝隙间透出大片清透湛蓝的高原天空。
+
+青海高原多云间晴的明亮真实自然散射光，通透天光把整片盐湖照得清澈碧蓝而不发灰，远山背阴岩壁与深色铁轨枕木暗部扎实深沉，鲜红水上小火车、洁白翻涌云海与澄净碧蓝盐湖形成极具电影大片质感的实拍撞色对比。
+
+全程30秒保持高速贴水与高空拉升衔接如丝般顺滑稳定，节奏张弛有度、临场沉浸感拉满，4K超清实拍画质，自然纪实调色，60fps流畅帧率。</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/swiss-snowy-night-drive-pov"><img src="./assets/thumbs/swiss-snowy-night-drive-pov.jpg" alt="瑞士雪夜驾车第一人称" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/swiss-snowy-night-drive-pov">瑞士雪夜驾车第一人称</a></strong><br/>
       <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/sandmrk/status/2132688464944795998">x.com</a></sub><br/><sub>#电影感 #夜景 #冬日雪景</sub><br/>
@@ -1535,6 +1686,8 @@
 第四段：回到挡风玻璃视角，车驶出村庄，路灯在雪雾里晕成光团，结尾只剩雪夜与远山。</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/late-autumn-ginkgo-avenue-cycling"><img src="./assets/thumbs/late-autumn-ginkgo-avenue-cycling.jpg" alt="深秋银杏大道骑行" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/late-autumn-ginkgo-avenue-cycling">深秋银杏大道骑行</a></strong><br/>
@@ -1552,8 +1705,6 @@
 避免过度磨皮、夸张虚化、过度饱和、僵硬摆拍、慢动作、突然切镜、人物变脸、肢体畸形、自行车车轮变形、脚踏板与腿部运动不一致、车把位置变化、背景扭曲、落叶大量漂浮、人物与自行车穿过物体。画面不添加字幕、水印或界面元素。</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/tibetan-old-town-stone-path-black-yak"><img src="./assets/thumbs/tibetan-old-town-stone-path-black-yak.jpg" alt="藏区古镇石板路与黑牦牛" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/tibetan-old-town-stone-path-black-yak">藏区古镇石板路与黑牦牛</a></strong><br/>
@@ -1565,7 +1716,6 @@
       </details>
     </td>
     <td width="33.3%" valign="top"></td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>
 
@@ -1573,12 +1723,22 @@
 
 ---
 
-## 🎬 古风与东方美学（1）
+## 🎬 古风与东方美学（2）
 
 > 精选汉服、仙侠、武侠与历史国风 AI 提示词案例，涵盖衣袂飘动、水墨意境与东方光影运镜，一键复制生成唯美国风大片。
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/china-in-a-drop-of-ink"><img src="./assets/thumbs/china-in-a-drop-of-ink.jpg" alt="一滴墨里的中国" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/china-in-a-drop-of-ink">一滴墨里的中国</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/andyfeng2016/status/2133435605774389670">x.com</a></sub><br/><sub>#东方美学 #创意风格</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/china-in-a-drop-of-ink"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>国风短片《一滴墨里的中国》：一滴墨落在宣纸上，晕开千里江山。一轮明月化作青花瓷盘，盘中的锦鲤游过丝绸与刺绣，穿越人间烟火，最终化作金龙腾空。以水墨转场串联画面，尽显东方美学。</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/nine-tailed-white-fox-red-clad-swordswoman"><img src="./assets/thumbs/nine-tailed-white-fox-red-clad-swordswoman.jpg" alt="青丘九尾白狐俯首红衣女侠" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/nine-tailed-white-fox-red-clad-swordswoman">青丘九尾白狐俯首红衣女侠</a></strong><br/>
@@ -1673,7 +1833,6 @@
       </details>
     </td>
     <td width="33.3%" valign="top"></td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>
 
@@ -1681,10 +1840,54 @@
 
 ---
 
-## ✨ 精选独立案例（16）
+## ✨ 精选独立案例（18）
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/cozy-sofa-lazy-selfie-closeup"><img src="./assets/thumbs/cozy-sofa-lazy-selfie-closeup.jpg" alt="居家沙发慵懒自拍近景" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/cozy-sofa-lazy-selfie-closeup">居家沙发慵懒自拍近景</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-image">Muse Image</a> · <code>9:16</code> · <a href="https://x.com/kkkm2238/status/2133785716211757517">x.com</a></sub><br/><sub>#人像 #自拍Vlog #生活实拍</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/cozy-sofa-lazy-selfie-closeup"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>竖构图近景自拍，明确成年的二十多岁亚洲女性，统一脸不变，五官脸型妆容保持同一人，冷白皮肤带自然水光，真实毛孔细小绒毛，底妆清透，眉毛自然平直，睫毛纤长卷翘，眼神安静直视镜头，唇色裸粉微润双唇轻闭，嘴角几乎看不出的淡淡笑意，表情冷淡慵懒不夸张。她侧躺在浅灰色布艺沙发上，头枕着沙发扶手或靠背，一只手托着脸颊，手指自然弯曲贴在下巴和脸侧，指甲干净裸粉色，另一只手臂垂在身侧或不出画，肩膀放松，身体微微蜷着，像在家随手拍的一瞬间。黑色长发散开铺在沙发和肩膀上，中分，脸两侧有碎发垂下来，几缕贴在脸颊，发丝有光泽不油腻，发尾自然弧度。服装是米白色长袖上衣，面料柔软微透，袖口有一圈白色蕾丝花边，领口略低但不暴露，衣服有真实褶皱。背景是暖白色墙面和浅灰沙发靠背，简洁干净没有多余家具，没有文字没有logo。光线是室内暖白柔光，从画面左前方照过来，脸部明亮均匀，皮肤高光在鼻尖颧骨，阴影柔和，整体曝光偏高，背景比脸略亮，色调暖米白低饱和，胶片颗粒轻微，真实摄影质感不是插画不是3D，皮肤保留纹理不磨皮不塑料。相机是手机前置，一臂距离，略微俯拍，焦点在眼睛，人物脸占画面大比例，头顶接近画面上缘，下巴和手在画面中部，沙发靠背在画面下半或侧边。构图地标：眼睛约画面35%高度，托脸的手约55%，蕾丝袖口清楚可见，头发占画面两侧，背景留白干净。避免换脸五官变化歪头过度大笑露齿墨镜帽子夸张首饰多余手臂手指畸形手指融进脸头发遮住眼睛衣服换色蕾丝消失背景杂乱文字水印logo卡通塑料皮肤过度磨皮皮肤发黄过曝。妆容锁定清透韩系底妆白皙水润眉形自然眼影浅棕眼线细睫毛卷翘卧蚕自然腮红极淡唇裸粉。皮肤锁定冷白底色毛孔可见纹理真实水润血色自然阴影淡冷灰不发黄。每一版只变表情视线和手的位置，淡淡笑闭眼看侧面托腮，构图服装发型光线背景全部定死，像同一次拍摄连拍。生成后放大检查脸手手指蕾丝袖口头发丝，确认无变形无多余肢体再交付，并说明检查结果。补充细节：沙发面料是细密布纹，靠背边缘有缝线，墙面平整带一点暖黄，人物耳边一枚小耳钉，脖子线条自然锁骨浅浅可见，上衣面料在肩膀处有拉伸褶皱，袖口蕾丝是小花边不夸张。眼神不要锐利带一点困倦和放松，眉毛放松不皱，鼻尖小巧高光，嘴唇微干带纹理。整体氛围安静居家柔软，像冬天下午窝在沙发上被朋友或自己随手拍下，不是摆拍写真，头发不整齐衣服有褶皱表情自然。画幅可以竖构图也可以横构图近景，横构图时人物横躺头在右侧手托脸，竖构图时脸占上半沙发在下。不要把场景换成床酒店咖啡厅户外，不要加道具杯子手机包包，不要站起来不要全身。保持暖白明亮不要夜晚暗调不要冷蓝调。量化参考平均明度偏高背景四角亮于脸中心饱和度低对比柔和。验收逐项核对脸头发手服装蕾丝背景光线构图，有一维偏了只改那一段重跑。再补充锁定：拍摄距离近到能看清睫毛和皮肤纹理，但不要广角变形不要大头小身，脸型保持鹅蛋下巴小巧，眼睛大小真实不放大，瞳孔深棕有眼神光，卧蚕和下眼睑阴影自然。手托脸时手指不要压变形脸颊，脸颊肉微微被托起，手指长度正常关节自然，指甲形状椭圆裸粉。头发根部蓬松发量多，散开时有层次，碎发横过额头但不挡眼睛，耳边头发别到耳后露出小耳钉。衣服颜色米白带一点奶油黄，面料是细针织或莫代尔，贴身但不紧绷，袖子长到手腕蕾丝边翻出来。沙发颜色浅灰带暖调，布面有细小颗粒，靠背高度到人物肩膀，背景墙和沙发之间有柔和阴影分界。光线不要直闪不要硬阴影，窗边自然光加室内暖光混合，脸部左右明暗差小，鼻影轻，修容弱。色彩以米白浅灰黑发肤色为主，没有鲜艳颜色，没有红色绿色抢眼。画面干净安静呼吸感强，留白在头顶和侧边，人物不在正中也可以偏一侧。负面再加：不要双下巴不要脸肿不要眼睛一大一小不要嘴歪不要鼻子变形不要耳朵消失不要脖子过长不要肩膀一高一低不要衣服透视走光不要蕾丝变粗糙不要沙发变床不要背景出现窗帘电视挂画人物。生成时一次一张，生成后和原图并排看构图姿势服装背景光线，偏了只改一段。交付说明检查了脸手头发服装背景哪项没过。保持同一张脸最高优先级参考图只供姿势服装场景光线不供身份。这套适合做连拍组图每张只换表情闭眼淡淡笑看侧面托腮手贴脸，背景服装发型定死连起来像同一天下午拍的。也可以换横构图做封面竖构图发帖，两种画幅人物占比都大脸清楚。最后再强调真实手机自拍感轻微噪点轻微柔焦对焦在眼睛皮肤不假白衣服褶皱真实头发丝真实。</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/winter-fitting-room-mirror-selfie"><img src="./assets/thumbs/winter-fitting-room-mirror-selfie.jpg" alt="冬日试衣间镜面自拍名媛" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/winter-fitting-room-mirror-selfie">冬日试衣间镜面自拍名媛</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-image">Muse Image</a> · <code>3:4</code> · <a href="https://x.com/kkkm2238/status/2133394076703785404">x.com</a></sub><br/><sub>#人像 #时尚街拍 #生活实拍</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/winter-fitting-room-mirror-selfie"><strong>🖼️ 查看高清图 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>画面：一张冬日的试衣间镜子自拍，竖构图3:4，室内。一名年轻女性站在首尔一家精品店的试衣间里，对着全身镜举着手机拍照。画面就是镜子里的倒影：她从头顶到腰部出现在画面中间，身后左边是一面深炭灰色的墙，右边是一面米白色的墙角，背景极简。
+
+人物：一名明确成年的二十多岁年轻亚洲女性，韩系名媛长相，流畅的鹅蛋脸，下颌线柔和，鼻梁秀挺，嘴唇饱满。深棕偏黑的头发全部往上梳，在头顶扎成一个圆润饱满的高丸子头，发髻光滑整齐，额头和脸部完整露出，鬓角干净。妆容精致柔和：底妆白皙透亮，有细腻的光泽；眉毛是自然的柔和平眉；眼线细长，眼尾微微拉出；腮红是淡淡的粉色，扫在颧骨；唇色是水润的蜜桃粉色。
+
+皮肤：统一为冷调的白皙皮肤，脸、脖子和手是同一个白底色，阴影处只带一点淡淡的冷灰，不发黄。皮肤是真实的，可见细腻的毛孔和细微纹理，像经过轻度修片，没有磨皮。
+
+表情：她微微侧着脸，眼睛看着镜子里手机屏幕上的自己，嘴角带一点温柔的浅笑，表情恬静乖巧，带一点贵气。
+
+姿态：她身体微微侧向一边，一只手把手机举在脸的斜前方，手机挡住画面左侧一小部分，手指修长，指甲是干净的裸粉色。另一只手藏在皮草外套里。皮草外套从一侧肩膀微微滑下，松松地挂在手臂上。
+
+服装：里面是一件奶白色的细罗纹修身长袖针织衫，小圆领。外面是一件奶白色的长毛仿皮草大衣，毛绒蓬松厚实，毛尖柔软有光泽，宽大的落肩廓形，袖口和领口的毛特别饱满。脖子上松松地系着一条奶油色的薄纱长围巾，在领口打了一个随意的结，长长的两端垂在胸前。
+
+配饰：耳朵上一对小巧的珍珠耳钉。脖子上一条细细的金色项链，坠着一个小巧的白色贝母水滴形吊坠。手机是奶白色的波浪纹软胶手机壳，镜头边框是浅粉色。
+
+构图：画面就是镜子里的倒影，相机就是她手里的手机，与下巴差不多高，略微俯拍。人物从头顶到腰部占画面约百分之九十，头顶的丸子头在画面上方约百分之五处。皮草外套占据画面下半部分，蓬松的白色毛绒是画面的主体质感。
+
+光影：试衣间柔和明亮的顶光和正面补光，脸部均匀明亮，几乎没有阴影，皮草的毛尖有柔和的光泽。
+
+色彩：低饱和的白色系，整体是奶白、象牙白、奶油色、深炭灰和一点浅粉，干净温柔。
+
+质感：皮草的长毛根根分明，蓬松柔软；罗纹针织衫有清晰的竖条纹理；薄纱围巾有自然的细褶和轻微的透光感；珍珠和贝母吊坠有温润的光泽。真实手机摄影质感，轻微颗粒感，写实风格。
+
+画风：2020年代韩国名媛的试衣间日常自拍，像ins上富家女逛街试衣服时随手发的一张，温柔、恬静、贵气。
+
+负面：面部变形，换脸，五官不对称，发型改变，丸子头变形，手机挡住整张脸，镜面倒影错乱，出现两个人，左右手错乱，多余的手指，手指畸形，手臂扭曲，皮草变形，皮草结块，围巾变形，首饰变形，皮肤发黄，过度曝光，浓妆，卡通，动漫，3D渲染，塑料感皮肤，过度磨皮，大眼瘦脸，文字乱码，水印。</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/evening-bedroom-japanese-ccd-retro-portrait"><img src="./assets/thumbs/evening-bedroom-japanese-ccd-retro-portrait.jpg" alt="傍晚卧室日系CCD复古人像抓拍" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/evening-bedroom-japanese-ccd-retro-portrait">傍晚卧室日系CCD复古人像抓拍</a></strong><br/>
@@ -1695,6 +1898,8 @@
         <pre>傍晚昏暗卧室，成年亚洲女性，韩系长相，冷调超白皮肤，V型鹅蛋脸，狭长狐狸眼，淡妆豆沙唇，黑长发半干微卷拨到背后，整张脸露出。穿浅色连体泳衣，侧身靠浅米色墙，一只手臂高举扶墙，头靠在手臂下，下巴微压，眼神慵懒看镜头。背景深灰布艺沙发，房间深处暗影。窗户暖黄余晖斜照，闪光灯正面补光，皮肤冷白不发黄。竖幅近景，2000年代日系CCD卡片机抓拍，闪光直打，彩色颗粒噪点，偏冷偏青，JPEG压缩感，真实毛孔质感，无磨皮。</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/cool-toned-dreamcore-girl-portrait"><img src="./assets/thumbs/cool-toned-dreamcore-girl-portrait.jpg" alt="冷调梦核风少女头像" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/cool-toned-dreamcore-girl-portrait">冷调梦核风少女头像</a></strong><br/>
@@ -1723,8 +1928,6 @@
 复古 CCD 特有的曝光感，和老式 DV 摄像机拍出来一样的质感。柔和的光线、细腻的胶片颗粒、低分辨率、微微模糊梦幻的柔焦、背景绿植自然虚化、像记录日常一样真实的抓拍感、浅景深和细腻的皮肤质感。不刻意打扮却精致慵懒的艺术写真，全身构图，感性的镜头语言，竖版 9:16。</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/windswept-beach-white-scarf-hair-tuck"><img src="./assets/thumbs/windswept-beach-white-scarf-hair-tuck.jpg" alt="海边微风白围巾轻扬拢发背影" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/windswept-beach-white-scarf-hair-tuck">海边微风白围巾轻扬拢发背影</a></strong><br/>
@@ -1792,6 +1995,8 @@
 避免围巾变成驼色、格纹、条纹或带文字的布，避免生成第二条围巾。避免围巾绕上颈部、穿过手指或裤腿、接手时跳位、流苏凭空增减。避免包换肩、包身悬空、人物变脸、头发突然变长、手指和袖口融合、回头直视镜头、夸张甩头、大步走动。避免游客突然跳位、鸟群冲向镜头、远山形变、海平线抖动、推拉变焦、切镜、转场、慢放、末帧定格、重度磨皮、过度锐化、浓烈橙青滤镜、假胶片划痕、字幕、水印和贴纸。</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/hong-kong-night-market-step-printed-escape"><img src="./assets/thumbs/hong-kong-night-market-step-printed-escape.jpg" alt="港风夜市抽帧急奔频频回头" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/hong-kong-night-market-step-printed-escape">港风夜市抽帧急奔频频回头</a></strong><br/>
@@ -1832,8 +2037,6 @@
         <pre>生成 11.10 秒的图生视频，竖屏 9:16，720×1280，30 帧每秒，共 333 帧。表现同一位白衣单板滑手在蓝调雪场上的连续动作。开场从参考图里的近距离背影开始，跟着人绕到正面，抱在胸前的双手打开，一只手套抬高。画面约 2.27 秒硬切到侧后方下坡机位，随后一路跟拍，依次表现贴雪滑行、压低身体、小幅腾空、落地吸收、连续两次低弧转向，以及最后一臂斜举、一手贴雪的低位横滑。以下时间以第一张画面为零点，左右均按观众看屏幕的方向。  【首帧定位】  首帧使用参考图的完整构图。滑手背对镜头，白色外套背部填满中下部，头低在两肩之间，只看见肩线中央圆鼓鼓的白色帽兜轮廓。两肘屈起并向外撑开，肘外侧撑宽肩部，两只黑手套出现在画面纵向约百分之四十一处。左手套在横向约百分之二十一，右手套在约百分之七十四，两只手略有前后差。白色袖管从肩部斜托上去，右侧后摆鼓出一角。白裤双膝弯曲分开，裤腿往下延伸到边缘，框底截在小腿附近，低处可见两块深浅相间的裤腿补片。将脸、镜片和雪板的首次露出安排在身体随镜头移动之后。以左上角为位置原点，外套背部中轴贴近横向一点过半的位置，鼓起的帽顶约在纵向百分之四十二。白衣的两个袖弯跨过大半画幅，背中间的宽褶向下接到左、右腰胯。画面右侧下摆离体更远，形成被蓝影包住的小尖角。两膝之间能看见窄窄的雪地，人物在截断处还有继续向下的裤腿。以这些边缘作为起步时的遮挡关系，滑手转开后才逐次露出领口、板面和两只固定脚。  上半部是由深蓝向淡蓝和粉橙渐变的暮色天空，几条细深色缆索从画面左上斜向右下，左缘有被裁掉一截的吊椅。暖光只在山脊附近形成窄带，远方是层层积雪山面，山谷灯点从白上衣两边透出来。人物右侧远处有几个站着或滑行的小剪影，左下远处有一名暖红上衣的人低坐在雪上。蓝白的雪地和较深的山体沿着参考图轮廓延伸。首帧的白布处于蓝影，帽面、背部、袖口和裤腿仍靠褶纹与阴影分出厚度。首张画面一入片便处在抬臂滑行中，接着从当前姿势自然继续。缆索的斜度贯穿首帧近半幅天空，左方的粉色小云及下缘雪场的将暗未暗的灯光给天空留出清楚的层次。暖橙天际与人物手背处在相近的高度，黑色手套保有干净的剪影，雪坡的亮灯主要集中在一个低于两肩的位置。  【人物、装备、场地与摄影】  始终是同一位成年滑手。宽松纯白连帽雪服有蓬松的肩、肘和袖管，拉链在前襟偏开，正面可见纯白圆领打底和外套里缘。衣领在脸旁翻开，连帽随肩胛转动和滑行惯性摆动。长白裤有较宽的腿围和自然堆褶，外侧现出浅灰布片与低对比的护片纹理。膝弯处白色布面挤出深一点的蓝灰折影。黑色面罩覆盖鼻口与下脸，深蓝镜面雪镜在眉眼上方有弧面反光，正面近景能见到镜片下方一窄条眉眼。手套为黑色，雪靴和固定器也为深色。双脚卡在同一块长条单板上，板面深灰黑，有局部浅斑和粘雪，两头微翘，板和双脚的距离与朝向在滑行、抬板和着雪时保持物理连续。  坡面有顺坡和交叉划过的细雪纹，红橙护网、远处杆灯、吊厢和谷底建筑在同一山谷里分层。开场绕到正面时，红灯和红网从滑手身后扫过。下坡跟拍里可见一串白色灯点沿远处雪坡排上山，天空深蓝带薄云，山脊一线窄橙余晖时隐时现。近处雪地受坡灯照成清冷蓝白，灯侧的白雪服亮起来，背光侧有自然蓝灰阴影。跟拍相机接近手持广角运动视角，随人物转向有小幅滚转。近处雪纹向框底快速流动，杆灯、围网和远处建筑扫得较慢，远山始终作为背景参照。快速转向时灯点和雪纹可有短拖影，人物的白衣外缘、黑手套和深色雪板仍可辨认。正面的白衣近景比起始背面亮，人物与背后照雪的灯光共同起落。整片维持枝状山沟和坡道灯线的方向，后方山坡的亮点围绕画幅中段变化。靠近杆灯时衣领和眼区的照度略升，背对灯的胳膊内侧、裤腿后缝继续带冷色阴影。以肤色小区域、深蓝雪镜和白色前襟的三种亮度并置，区别柔软布面与硬镜壳。  【0.00–2.27 秒，背影绕到正面】  0.00–0.30 秒。接住参考图中弯膝、背向镜头的姿势。两只手套从肩上抬起的位置稍往两边打开，白袖与后摆向外鼓，身体顺坡往前。镜头在近处随滑手跟进并开始绕向一侧，右方外衣摆朝外掀起一点，白裤在膝后形成两三道受力横褶。缆索、雪山和左侧晚霞在后方产生平滑的横向视差。  0.30–0.68 秒。两条手臂向身体收，膝深弯一点，滑手从完整背影转为偏侧背。头从白色帽兜前方露出，黑色头部和深蓝镜片先出现在躯干靠画面左侧，脸仍偏向坡道。近侧黑手套没入胸前，另一臂从身旁回弯，白外套的下摆被转肩带起后自然落回。镜头保持很近，底边有几帧掠过靴尖和裤脚，雪粒在前景轻微拖动。  0.68–1.36 秒。两只前臂在胸前交叉抱近，黑手套压在对侧白袖上，肩收拢。滑手从侧面往镜头转头，镜头沿原来的绕拍方向继续移向正面。约 1.1 秒后，深蓝雪镜和黑面罩逐渐转到画面中心，眼睛开始对视，身体略前俯。红色灯光从背后出现，绕到头侧后方，雪地宽度从人物两边展开。白色棉服占画面中下部，领口与帽边叠出软褶。  1.36–1.83 秒。面部已大体正对镜头。先把交叉的手从胸前解除，一只手向下经过衣摆，另一只也松开，手套在白色内搭前短暂交错。拉开的衣襟露出纯白打底，躯干随开手稍站高，头仍看着镜头。双臂从贴身过渡到向左右张开，转身速度略快，手套、袖沿和背景杆灯带出轻薄拖影。画面近景截到裤腿上段。  1.83–2.27 秒。滑手面向镜头把双臂打开到框边。约 2.0 秒两侧白袖撑开，外套前面呈两条松散的竖线。随后画面右侧手肘弯起，黑手套向右上方举到头顶附近，掌面略向镜头，画面左侧的手仍张开在较低处。雪镜保持朝前，红灯落在头的远后方。第 67 帧仍在这组高低手位上，紧接着第 68 帧硬切到侧后方下坡。切前的近镜取到眼睛和展臂，胸口白色内搭靠在画面中央。切后第一张能看出侧后朝向和贴雪滑动的距离，人的头靠画幅顶端下方约五分之一，雪板伸进下缘附近。切点只有这一处明显视角跳变，手掌还在回收的中途，下一镜就从已经顺坡滑起来接续。  【2.27–11.10 秒，跟拍、起跳和低位横滑】  2.27–3.05 秒。切换后雪场一下铺宽，摄影者处于滑手侧后方。白衣滑手偏在中右，双脚和单板很快全部进入下半画面，板头斜指向右下。滑手肩朝随坡前进的方向，头略回看侧后方，手从胸下方松下。右后远处有绿色外套的滑客在坡上经过，白色坡道灯沿雪山向上排开，近处雪纹从雪板下面向镜头流来。  3.05–4.14 秒。身体侧向继续下滑，双膝柔和屈伸。靠近脸的黑手套短暂抬到面罩与雪镜附近，另一手低低垂在身侧。头低下看雪道，白色帽兜从后颈凸出，外套微微往后摆。雪板由较贴顺下坡的方向渐渐斜横，摄影者跟着往侧面移，山谷灯点和头顶远处的缆车短暂掠过。约 4 秒后近脸的手开始降下，肘弯落回前胸以下。  4.14–5.25 秒。逐渐压低重心。两臂放低，一只前探，一只接近膝盖，后背白衣压出弯弧，白裤在髋膝处折起来。雪板平贴雪面走弧线，板端在左下前景变得清楚。雪地灯把滑手和板影向画面右边拉得很长，影子随摄影位置滑动。约 4.7–5.1 秒维持较深的蹲姿，板在脚下、膝在板上、帽子在胸前偏前。5.17 秒后肘往上收，腰胯开始伸展，板的一端轻抬。  5.25–5.85 秒。把压缩的姿势释放成一次紧凑的小跳。约 5.3 秒双腿由深屈膝转为向上，雪板先斜抬一端，5.37–5.70 秒整板短暂离开雪面，双脚同时随固定器提高。膝盖回收，板两头略斜、板底的深浅纹理显露，板下阴影清楚分离。肩、臀和板作幅度很小的随动，黑手套靠身体前方维持平衡，白色袖子和衣摆略被带起。到约 5.77 秒，板面朝回雪面，腿在落地前先弯一点。起跳过程中相机主体落在胸和腰胯之间，伸腿时帽顶能在镜头里上升，收腿时板身被带进画幅中下部。离雪的几帧保有一点蓝色间隙，板底斜对镜头，雪面纹路从下方迅速扫过，远坡灯点相对较稳。到着雪前，两侧雪裤膝褶鼓起，靠近右边的影子收缩回黑板附近，做出滑手仍沿坡向前的感觉。  5.85–6.55 秒。雪板接地，双膝继续向下折，腰胯沉下去吸收力量。板后扬起短促的薄雪粉，近侧黑手套下探到膝边，另一只沿着身体前方回收。衣摆落下来遮住裤腰，脚、固定器和板成为连在一起的斜向轮廓。影子重新和板底接近，白裤的膝褶随重心最低点堆叠。之后滑手慢慢把身子抬高一点，持续沿坡走，机位跟上侧后轮廓。  6.55–7.58 秒。滑手向下一道弧转去，先露较多背面，再横出侧身。约 6.85–7.35 秒膝盖深弯，臀更低，板甩到画面右下方，脚前的翘端从袖口前下方探出。两手分工不同，一只朝前伸，另一只靠脸侧抬一小下。白色外套和胳膊的形状靠明暗分离，深板刮出贴地细粉。板和腿向右延伸时，躯干位于更靠画面左上的位置，远方灯带稳定向后掠过。  7.58–8.27 秒。结束上一道横向弧线，缓缓从低位回高，手臂收拢，身体回到板的上方。板由横向变为指向坡下的斜向，白裤两腿从较深的折叠逐渐伸开。摄影者沿弧线追随，远处楼房和一束站立的杆灯划过背景，斜坡上的橙色地平线和深蓝云层时而入画。到 8 秒以后，滑手再次伏低，靠雪面一侧的手先从膝边垂下，准备进入更长的低弧。  8.27–9.67 秒。滑手压入一段贴地的长弧，前倾的上身向画面右侧送，板身在下方接近横向，从身体偏右位置朝左后拖开。手套从靠近雪面的高度逐渐擦过身侧的雪，另一臂短时伸向背后和上方，随后带回身体。雪粉在板后成一条窄而长的蓝白尾迹，板刃刻出的线留在坡面。约 8.9–9.5 秒保持深蹲并沿弧低滑，衣服仍能读出背、肩与两只袖管的厚度，长影与薄粉随滑动向旁边移开。此时相机离人有一段距离，人在画幅中部偏下，板身横向占下一小段长度，前面还留几道延伸到镜头前的弯雪纹。触雪手的黑色轮廓在板前方与地面相交，粉雪只在贴地处盖过一小段板沿。  9.67–10.17 秒。低位略抬，肩胯顺着换刃转开。先让贴雪的手离开雪面，另一条胳膊往画面右侧前方伸，随后沿斜弧向上。摄影者随转势快速横跟，背景雪山、灯列和建筑在画幅内斜着走，近处板刃依旧贴着雪。约 9.95 秒后白衣上身再次前压，身体从较正的侧背转至背向偏侧，板转往右侧延伸，为最后一个靠雪的动作做过渡。  10.17–11.10 秒。滑手沉进最后一个低位横滑姿势。一只黑手套随着白袖向上举，手臂从斜伸转为近乎竖直，另一手落回雪面旁协助平衡。约 10.33 秒板已侧横，向画面右边伸出，臀和膝靠近坡面，低手贴雪，身后只扬起薄薄一层粉尾。上举的手和深蓝雪镜在白服上方清楚可见，冷蓝阴影压住外套褶沟。镜头沿弯道跟过一小段，人物渐往画面中央靠并稍缩小，雪板与地面继续相对移动。保持抬臂的动势到第 332 帧，在横滑还在延续的瞬间直接结束。结尾画幅下半部有大量带纹理的前景雪面，中间的滑手与雪面成低斜线，黑板伸向右下。上举的手较早一拍到顶，后续只随滑行略向左倾。低手的黑色压痕沿坡面移动，远山和灯线从人物背后缓慢扫过。末段的停留感由身体保持低位、机位沿坡减速</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/retro-ferry-porthole-pink-hair-breeze-cinematic"><img src="./assets/thumbs/retro-ferry-porthole-pink-hair-breeze-cinematic.jpg" alt="复古渡轮舷窗粉发海风随拍" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/retro-ferry-porthole-pink-hair-breeze-cinematic">复古渡轮舷窗粉发海风随拍</a></strong><br/>
@@ -1844,6 +2047,8 @@
         <pre>【人物、妆发与着装】  全片为同一位年轻成年东亚女性。脸型偏窄的椭圆，从颧部向下收得自然，下巴小而圆。内双或浅双眼皮，眼睛略长，深棕瞳仁在窗口光里有小片柔和反光。眉毛是低眉峰的细长深米棕，眼线贴着睫毛根部，到眼尾做一小段细长收尖。鼻梁顺，鼻尖和颧部有轻柔的亮度变化，嘴唇保留柔和的豆沙暖粉，上下唇合上时有一条自然的弧线。肤色偏中性暖白，窗侧亮，远窗侧有轻淡的灰棕影。眼下、鼻翼和唇周保有真实的皮肤质地，近景有少量毛孔和细发，甩发时皮肤的短暂柔焦由真实移动造成。开头松唇轻开、随后合唇，中段以眼神控制表情，风廊镜头转侧脸时微微笑开，结尾安静垂眼。  头发是腰长的雾玫瑰粉，近中分。发根略深，为灰玫瑰粉，主体是能明显辨认出粉色的低饱和玫瑰，发尾在冷蓝光下偏淡粉，在暖光下带一点桃调。头顶有顺着头形自然隆起的体积，两片修饰脸型的发束从鬓角垂到下颌附近，细丝有长短落差。窗边大束发丝垂到腰，部分随着歪头分到一边前胸。风廊里主发束随头部甩动划弧，外围细碎发更轻，在主发束之后半拍追上。粉色在各镜头都由染发本身呈现，根部暗、受光面亮，背面阴影较灰，发丝依然分层。细金链和米粒大小的吊坠贴在锁骨下，近耳处短暂露一枚小白色耳饰，画面左手腕在托窗这一镜能见一圈窄黑腕绳。  上衣为黑色真丝缎面细肩带，采用与人物身形相合的利落剪裁。两根细黑肩带顺着肩头自然下落，前领口是浅方弧形，衣身沿着胸口与腰部贴合，外层有细软的顺丝光，里面有稳定的遮蔽内衬。缎面基础色是干净的黑，受窗外的冷蓝反光时是暗蓝灰细亮边，靠室内铜灯的部分只有一小道暖亮纹。领口、腋下和腰横褶随坐姿与扭肩挤出窄而斜的亮暗面。在宽镜里下摆自然落到牛仔裤腰线附近，前缘轻收进裤腰一小截。丝缎光泽像一层柔窄的反射，手移动、头发扫过时，反射在对应折面上短暂出现和消失。  裤子是靛蓝水洗牛仔裤，高腰、直筒，腰身服帖，腿部略松。保留蓝色斜纹和适度的旧化，袋口有细金棕车线，前中一枚小古铜扣和纵向明缝，口袋角很轻的磨白在近镜能认出。裤腰随着坐姿在髋边堆一两道横褶，站进船舱门廊时前侧纹路纵向拉平，重心靠一条腿时，另一侧裤面自然起斜折。腰线最清楚的两拍在前一组双腕搭窗和门廊推近前，一个是坐姿松褶，一个是站姿落布。裤前片近腹股沟会有浅立体磨白，口袋边的铜扣和线迹比磨白更细。偏暗处依然有靛色斜纹，亮面只沿膝前和外侧车线抬亮。前两镜只在下缘逐渐露出裤腰与上段裤腿。第三镜近取人物胸腰，牛仔布在画底露一点。风廊的起始构图里，两条靛蓝裤腿从腰盖到画幅底边，向前跟拍后由大腿上部慢慢裁到裤腰。主色在各镜都是黑丝缎、靛蓝牛仔布、柔粉长发，受蓝暖两种光时仍辨别得出材料。  【港湾渡轮的空间和调色】  前三镜和最后一镜共用一间复古渡轮客舱。舱壁是偏浅的暖灰绿烤漆金属，下半部有同色压边和窄窄的横缝。画面左侧设一扇横向宽大的圆角舷窗，窗上角圆得很轻，框宽约一指，亚光铜边上有一点磨损。窗的下三分之一是一条较宽的横杆，横杆的一端有扁平的旧卡扣，下方有可以自然搭手的浅灰绿窗沿。第一镜与末镜在画面右缘露出一点栗棕皮革座背和船舱壁，压住边缘。第二镜能看到窗框全貌和少许下方壁板，第三镜收一点，让窗沿只从人物腰肩的后面穿过去。窗框相对于机位稳定，代表船内的固定结构。  船在水面缓缓驶过有灯的旧港口。窗外由近处的码头栏杆、泊位立桩、水面滑动反光和远处水际灯构成。最贴窗的栏杆横向掠得最快，码头岸边的仓房和铜黄小灯在中景拖短线，远处港岸和蓝灰天际缓慢移动。开场窗里先有较浅的蓝绿水光，随后几根离船较近的竖栏投出轻微明暗带。第二镜窗外层次看得更宽，岸边暗线有规律地扫过，暖灯在上方和水里的小倒影之间断续出现。第三镜与末镜的窗口背景更柔，海面灰蓝和暖金灯带形成比较连续的水平流动，远处天际只占窗上部一小条。外部运动沿同一侧方向贯穿。在四个舷窗镜头里，岸景主要从画面左向右划过。较近的立桩以窄竖形先进入窗左，扫过中段再从右端出去，远港灯更慢，下面海面的倒影沿水纹略有垂向断裂。浅色窗沿、深色密封条和旧金属卡扣稳定在舱内，决定哪些光点在玻璃外，哪些小反光在玻璃上。窗上段留一点窄通风缝，发丝的浮动来自这里的侧风。场景中大块窗外亮色保持克制，既看出速度和水际，也方便读窗前的侧脸。  第四镜进入同一艘船舱与观景廊之间的风廊。门洞狭长，侧边涂深墨青，接近黑色的金属板上有低反光。门框边缘是老化的窄暗铜线，楣上横过一条偏铜棕的小结构。画面右侧下部有一根向外弯的金属扶手，末端进入暗处，另一边有不太显眼的短扶边。人物站在门廊内侧，身体后方是比前景亮一级的蓝色水际和舱道浅光，远处甲板小暖灯及护栏在亮缝中一闪而过。风从门廊侧面进入，把粉发向脸旁、上方和右后方相继带动。由同一船体的漆面、铜边和蓝暖光关系建立空间连续。门框和扶手的铜色很深，近处几道常接触的弧面有窄而暖的细亮，后方较高的海蓝窗光从透空处来，人的轮廓在两束光之间。门洞右侧暗板留完整的大面，左侧承接室内暖灰绿壁色，亮处通过门缝落到观景廊甲板，形成一段看得见方向的浅冷光。用这组亮缝给人物的前后距离一个参照，风廊的斜角与走廊纵深在全镜一致。  整体是蓝调时刻仍能看清肤色的真实影像。舷窗为冷蓝侧光，船内有不抢眼的琥珀色漫反射，脸的窗侧眼窝和鼻梁读得清，两种光在下巴和半边脸上柔和交接。海面反光掠过时，眼下、锁骨和粉发靠窗的边短时变亮，随后恢复原来的暗面深度。黑丝缎在窗边呈柔亮的丝纹，门廊里整体更低调，靠背光留下的细边交代肩带和肩线。牛仔裤保持深靛蓝的布色和织物质地。镜头带轻微手持感，画面可见细颗粒、真实的景深和很薄的运动拖影。五镜各自完成一次情绪或姿势转换，窗边保持相对水平，只有风廊明确采用倾斜构图。  【0.00–1.13 秒，侧面近景】  0.00–0.23 秒。直接从人物在窗边坐好的近景进入。她大致在画面右侧三分之二处，脸朝镜头偏左，肩胛靠近右端座背，鼻梁落在画面横向六成附近。头顶从画面上方约五分之一开始，最下面截到胸前黑色缎面，牛仔裤此时在框底下。浅粉长发顺面颊、肩前和背后分开，靠窗的一缕落得更直。有几根细发贴近鼻梁，较近耳朵露小白耳饰。眼睛以微微半睁的状态望向镜头旁近处，嘴唇留一条浅缝。左侧窗口的灰蓝水光和几处柔糊的铜黄岸灯已在横向移动。  0.23–0.53 秒。先轻轻合上嘴唇，再把瞳仁慢慢从镜头邻近带到画面左侧窗外，头转得很小。下巴往上提少许，上眼皮抬开，使眼睛看起来比首帧更清楚。正脸的一小半还保留在镜头里，粉发贴着靠窗的肩顺肩滑一下。窗外略亮的间隙经过，在侧额和鼻尖上出现一块窄亮面，细金链在锁骨下短闪。右侧皮革背靠呈柔暗的栗棕，窗下横杆和人物肩保持近乎水平的关系。相机轻微随船身起伏，脸的位置只有一小段位移。  0.53–0.87 秒。她的目光稍抬向左上方，像正顺着窗口外一处远灯看去。脸朝向仍略偏左，膝下保持在画框以下，肩头随着呼吸轻轻上升。几绺浅粉面边发随着视点改变从眉尾附近分开，头发的大块重量自然垂到框下。窗外栏杆经过时在眼下落不到一拍的灰影，随后端口的水光重新照到左脸。脸明暗相对柔和，变化呈现经过灯带和阴影区的光照规律。嘴唇合着，神情自持而松弛。  0.87–1.13 秒。让起初向窗外的眼神微微回到镜头前方一点，眼珠先动，侧脸轮廓仍留出鼻梁下方的阴影。肩靠原位置，粉发前端贴着黑衣肩带，头微小地回正。过窗的岸景从较亮的水际带进较暗的码头背面，半张脸的光落深一点。第 33 帧仍是右侧近景。下一帧切到完整舷窗的较宽镜位，人物双腕直接已经在窗台上，保持像在同一航程中被剪进下一个姿势。  【1.13–2.13 秒，双腕搭窗台】  1.13–1.40 秒。第 34 帧换成从略远正面偏侧看她的镜头，以圆角大窗作取景框。主人物靠中间偏右，从头顶拍到腰下和大腿上部。她稍往后挨窗台，双肘各向一边弯，靠画面左侧的前臂较开，腕骨自然搭在窗横杆之后，手掌和四指向内侧下垂。画面右侧的手靠着腰外和窗沿相接，只露一小段前臂。粉发从两侧披落，较大一束垂到画面左半胸前。黑丝缎下缘停在高腰牛仔裤上方，裤扣在窄亮带里露出。  1.40–1.65 秒。托窗的动作保持松，腕口的黑色细圈靠着窗横档，指尖受重力轻弯，手掌和窗沿有小小的接触影。她把头更加转向画面左侧，窗边微亮的肩头随之稍走前一点，近侧头发从颊边滑到领口。少量发丝掠向画面右侧，样子像过窗气流带了一下。船外暖灯与岸边栏杆交错滑过，较亮条纹短暂分隔头发边缘和近侧肩带。画面下缘见牛仔裤裤腰及靠前的大腿，布纹跟着坐姿起一点横褶。  1.65–1.91 秒。她从略侧向变成更完整的向左看窗外，下巴轻抬，眼珠追随远处的亮点。左侧手从放松的指尖开始垂得更低一点，右侧手仍回弯在窗边。身体基本面对镜头，胸口只有一次小幅呼吸，面部和肩之间形成清楚的反向扭转。粉发主束保持在画面左前侧，靠右细发稍向外撇。窗本身的角框在四比三画幅里完整，栏杆、暖光与水面横向流过。  1.91–2.13 秒。侧脸对着画面左边再停一小拍，眼睛微微上移，嘴唇仍接近合上。发丝与窗前亮色叠合，窗台水平线依次从两只手下面经过。约 2.10 秒两肘仍分开搭着，画面底部刚见牛仔裤大腿上端的深蓝和浅旧化。到第 64 帧直接切成上半身正面近一些的画面，两手放下，头发分配到屏幕右方，让切镜的动作变化清楚落在原节拍上。  【2.13–3.07 秒，正面视线】  2.13–2.37 秒。切后头顶仍有一小段余量，肩和胸口离镜头更近，人物位于横向中央稍右，身体面对镜头，下身主要截在腰口。双臂沿身体自然垂下，桌沿附近有少量前臂轮廓。头轻向画面右侧歪，发缝也顺势偏一点，粉发的大束从屏幕右肩落到胸前，窗侧少量细发绕在肩后。用深棕瞳仁对着镜头，唇合成柔和的弧，脸左侧被窗光照出浅亮轮廓。  2.37–2.63 秒。下巴小幅内收，眼珠继续停在镜头，只在靠近 2.55 秒微微向下。眉头姿态松，眼皮从较松的睁眼变成更有专注感的直视。黑色肩带贴服，两侧肩头在画面里近似水平，丝缎前片的冷亮叠影由领口滑到一侧腰线。靠画面右边的发束因气流向外浮起细半寸，远海灯光软成横向浅带。  2.63–2.90 秒。目光略挪向画面一侧再回到镜头，头倾的角度一点点收回，外眼角跟着动一厘。胸前主发束从外缘落回肩前，几根细丝擦过右边颈侧。下半身只有很小一截牛仔裤腰线和上衣下摆露在边缘。相机在比较稳的视角中随船的轻摆，窗下横杆和胸口衣领两条线相互平行。保持动作的弹性，让这个眼神段短而清楚。  2.90–3.07 秒。留一拍较静的正面眼神，她的下巴在收住的位置，嘴角只带最小的一点弧。右胸发帘受窗侧光补亮一条浅粉边，露出从皮肤到黑缎再到发丝的前后顺序。背景外的码头灯影继续轻快掠过，人物没有迎着窗动太多。在第 91 帧的窗边正面之后，紧接第 92 帧切进较暗而有倾角的船舱门廊。  【3.07–5.53 秒，倾斜门廊与甩发】  3.07–3.34 秒。进到风廊的一刻先给出稍远的斜向中景，门洞的两条长边从画面左上斜向右下，倾角约二十度。门楣的短横线一端抬高，将暗墨青的前景与门洞里的冷亮海色分开。她站在门洞内部的浅光区域，头低着，长发沿两边颊侧包下，尖端沾着一圈海蓝背光。一只手在画面右侧垂到身体外沿，指尖轻搭固定的弯扶手，另一只手垂在门边暗处。双肩稍靠前，裤腰和两条靛蓝大腿进入画面下部，两腿有前后的站位差，将体重压在较靠门外的一边。镜头沿门框轻轻向前，人物仍完整在门洞内，船舱暗面包住前景左右两侧。  3.34–3.61 秒。她从垂脸状态略往前挪重心，领口和吊坠跟着向镜头近一点。画面右边的手顺着扶手的方向自然贴住，拇指在上、余指在下，腕关节放松。转头之前头颈先绕出很小的弧，下巴仍低，鬓发和前侧发束相对脸先浮起来。风让一侧浅粉发往后送，面中央的发片落在眉眼边，锁骨和黑缎肩带从阴影里露出来。两肩随着头部微偏形成一高一低，裤腿的位置相对稳定，衣身动势主要来自头、肩及腰胯那一小次前移。镜头推进到能看清高腰扣和手指的位置。  3.61–3.85 秒。第一下头发横摆开始。她把头从稍偏一侧拨近正下方，下巴贴近胸前，靠耳边的发片先松开一点。粉发主束从脸两侧同时抬起，轻的细丝先飘，靠画面左边的一整片长发过去得更快，短暂扫到眉眼前方和颈边。画面右边将要甩出去的一束还在肩后蓄势。左边那条门边透进的冷光打亮了发缝和颊侧，背光的发内层呈深玫瑰灰。记住手的落点在右侧下方，牛仔裤腰与黑缎下缘仍在同一条线上，整个身体以很小的惯性偏转承托这一下发束移动。  3.85–4.07 秒。头继续压低并开始向画面左侧拧出预备转向，前发从颧骨上掠过一瞬，眼区被柔暗的粉发局部遮挡。最先甩起的发梢到画面左上侧略弹起，主发束正从颈后脱开。夹在黑缎肩带和发尾中间的明暗分界快速移动，前后光泽真实连在同一块丝料上。右臂从肩到扶手沿门框方向形成长斜线，手肘压低。前一瞬镜头较暗，约 4 秒后随着她脸侧抬起，暖铜门框内的蓝色光落在颈侧和下巴一带，准备接到下一拍更明显的转头。  4.07–4.33 秒。主要发势在这里完成。她把下巴抬起并向画面左边转，露出鼻尖、颊弧、下颌线和干净的右侧颈线。约 4.13–4.22 秒主发束沿后脑向画面右上方甩出去，几缕在顶端划出弯弧，稍重的一束从右肩后方横过，较细的发丝沿弧的外沿扬起。以她脸朝左、发尾向右后方的对向姿势作为风廊镜头的主画面。粉发亮边从深玫瑰灰粉泛到浅桃粉，发中仍有丰富的深浅。嘴角顺着转脸抬一点，眼睛半眯，近侧锁骨在黑缎上方出现一条很薄的亮线。摄影者轻推到腰胸偏近，视线仍沿斜门洞进入。对照这一拍的投影位置，门洞左边在上半幅约四成宽内，脸转到门洞偏左，肩带以下的上衣构成低处深色主形，右边手臂落在暖铜和青黑之间。甩出去的发丝从脸的遮挡后分出，最高的一束接近门楣下沿，其余沿右窗光分成几层。焦点跟在脸的侧线和靠近的发根，甩至前景的细丝在过镜时略松焦，发梢回到后肩时又能看到根根细线。  4.33–4.68 秒。延长刚转完头的那拍，脸保留朝画面左侧的三分之二侧面，下巴比起势时高，短暂出现轻松的小笑。头顶周围有一小片粉发仍向右后悬开，发梢的弧线沿风向向右滑，重的发束比轻丝回落快。面部、肩线和搭在扶手上的低手在构图中仍各自清楚，镜头近距离能读到真实发丝掠过亮天空的变软。黑缎上衣前片沿呼吸轻微鼓动，靠领口的光面在肩转之后才倾过来，裤腰铜扣和深蓝布纹露在画面底缘。门楣近边呈暖铜，右侧大暗面和泄进来的蓝色光缝有明显层次。这个短停顿保住三处点位，脸在画幅偏左上，右侧腕骨在较低外侧，门洞后亮缝沿着背面的发尾。任意两处之间的距离只随手持前后轻晃微变。发尾仍有一点快于身体的余势，尾尖经过冷光时亮一下即可。  4.68–5.10 秒。保持左侧脸的停留，甩开的粉发从头上渐落到右后肩，发梢在暖灯投来的边上短暂亮起细粉线。约 4.8 秒空气中还见几根高的长丝，4.95 秒后大束已经压回肩背，留下几绺再慢慢落下。她的唇角还有一点浅弧，头的方向与手搭扶杆的开合角度只有极小调整，胸口回到正面的分量比脸更大。衣摆褶纹因抬头后的肩部回舒而均匀放松，牛仔裤腰线对着相机位置略微与门框交斜。镜头继续沿原来的倾角观察，窄亮门廊让脸的侧轮廓和浅粉发尾更有分离感。  5.10–5.53 秒。把剩下的发势收小，画面右边的头发沿耳后和肩胛落定，仅在门口海风中轻抖。她仍朝画面左边看，下巴轻收，由小笑过渡到安静的唇线。画面右侧手指在斜扶手边保持弯曲，肩随船的轻晃回正一点。构图在斜斜的船舱门边停足一拍，暗色门板和铜角线清楚，人物从发顶到蓝色裤腰都在主要光带上。靠近 5.50 秒有一绺细发在后肩浮起后落下，随即在第 166 帧硬切回近距离的水平舷窗。以“左侧脸的抬头”接“窗边的低头”，给最后的安静一段留出节奏反差。  【5.53–7.30 秒，窗边低头收尾】  5.53–5.83 秒。室内画幅回到较亮而柔的水平侧窗，机位更接近第一镜稍前方的位置。她坐在窗框右边，画面中上部偏右首先看见粉发的柔弧，头低向左下，视线落在框外的手边或膝上。黑色上衣的领口与左肩带在窗边反光里清楚，较厚的一片粉发从画面右肩垂在胸前，细发被气流抬向画面右侧。两只手在胸以下自然放松，身体靠窗边而非门框。海港的水平暖光在窗外滑过，海蓝天光从她窗侧脸颊边、耳后发缘一路过到锁骨。切回时动作速度从风廊的发势回到低头这一个小动作。  5.83–6.20 秒。眼皮在向下看的位置轻轻合一下，再松一点，嘴唇保持贴合，唇色从暖影里显出来。头向画面左边多倾一小角，额前两三根短发与主发帘分开，其中一根贴着脸颊下落。屏幕右边的细发尾沿窗框的外缘伸出去，以微弧摆起来，再自然向下。主发束仍沉沉压住黑色缎面前片，肩下侧的织物亮点与头发之间有短而清楚的遮挡纹路。靠亮窗口呈现干净的空气感，外面栏杆与暖金灯光因船体速度形成的细长模糊。刚切回来时窗里先经过一团较大的浅光，随后近岸灯逐步拉成更明显的水平亮带。灯纹沿着窗框内侧掠过去，窗景在人物身后，发梢的浅粉反光比窗口亮点更宽、更软，衣肩线和下垂的眼睫依然看得清。  6.20–6.55 秒。保持轻俯的姿势。头在画面里下移一点，上睫毛顺着低垂的眼皮覆下来，嘴角变成很浅的一点笑，紧接着又松回安静。窗沿横杆透过身后沿画面左边露出，两道较淡的港灯反光从横杆上方滑向远边。她的右侧粉发被一阵轻短气流向画面右上方吹出几根，起在耳后而不是整个发根同时抬起。发尾等气流变弱时回垂，胸前的黑缎照旧贴着身体平顺下落，裤腰若在底部出现，只留一小块深蓝暗形。  6.55–6.90 秒。把低头的姿态安静停住，脸的方向斜向左下，眼神保持在镜头外侧。影与亮在侧鼻和颊顶发生轻小变化，后方一段较近的码头廊柱扫过去，使窗里的亮与暗交替一次。发丝的一点弹性沿右肩到发梢逐段传过去，几根末端有半拍的惯性摆动。她的身体只有胸口轻微呼吸，衣领和肩头的位置很稳，主要运动来自窗景和发梢。耳侧饰物和细金链偶尔被发遮住，使人物轮廓清楚而表情很收。  6.90–7.30 秒。末段镜头稍有船舱起伏感，人物依旧在画面右半，窗中水色和远灯照常横移。约 7.00 秒一小束细粉发往右过窗框，呈较长的弧，之后逐渐落回肩线。她仍垂着眼睛，唇角的笑弱到几乎消失，呼吸令肩头轻微回落。画面在最后一刻看清发缝、垂睫和黑衣肩带，人物坐在冷蓝窗光和暖灰绿舱壁之间。最后一帧是头朝左下、粉色发梢还在轻扬、窗外灯影还在行进的状态。到 7.30 秒直接结束。  【构图与速度对照】  以画幅左上角作为画面位置的起点。第一镜窗占左边大半幅，人物脸在宽度约六成处，发顶在高度约五分之一处，肩在横向窗沿前面，裤子从底边裁掉。第二镜相机退到能读取全窗和完整双手的位置。圆角窗的左缘约在宽度一成，右缘在八成附近，脸在宽度五成上下，大腿上缘被画底横截，拉开人物与背景的比例差。第三镜收近到头顶只剩少量空气，脸略靠右，窗口滑动的大色块占左半，前后发束的分布从左胸换到右胸。门廊镜头开始时暗前景在左右两侧较宽，亮门缝偏中央，跟推的过程中侧面亮缝和窄铜边逐步滑向画框两侧，人从头到腿的构图收成上半身。结尾又还原一块明显的左侧舷窗留白，发顶较第三镜低一小截，给低头与向右飘的发尾留下空间。  船舱内的窗框和固定扶手相对镜头稳定，画框的变化来自各镜位和真实的轻微摇摆。第一、二镜外景以较靠窗的栏杆和窗外中景立桩做速度对照。第三与第五镜以更近的景别看向同一扇窗，窗外同样的移动在画面上更容易形成柔带。风廊以约二十度的斜竖线和小幅前推改变视觉重心，推进量集中在她起势和转脸之前后。4.33 秒以后仍有运动，但头、手和鞋下重心的变动都比起势时小，主要让转向后的侧脸和发梢在空中多停留几拍。第五镜的画幅回到水平，动势由门廊里竖向、斜向的发弧变成水平景色与轻发丝。  织物与发丝按真实遮挡推进。窗边的粉发覆盖肩带时，黑缎的细光沿发束边缘消失；头一转，遮住的肩带又从外侧露出一条。第一镜一侧发帘随近肩下垂，第二镜发量更多堆在屏幕左胸，第三镜切成右边较重的一束，切回结尾时顺着左低头的方向落在右胸。甩发的最亮一帧靠背光显出逐缕分开的发丝和松散弧线，发根紧贴头形，过一拍之后才由发梢逐根回落。手搭窗和扶栏的位置在同一镜内相互连续，分开的手指各自有短而真实的阴影。牛仔裤的口袋、铜扣及直筒垂感在坐与站之间都能认出来，丝缎的表面反射跟随动作背光侧的凹褶，和靛蓝牛仔的哑光斜纹分得清。</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/veiled-on-the-clouds"><img src="./assets/thumbs/veiled-on-the-clouds.jpg" alt="云端蒙纱" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/veiled-on-the-clouds">云端蒙纱</a></strong><br/>
@@ -1892,8 +2097,6 @@
         <pre>为一部以土耳其为背景的独立科幻电影设计一张竖版海报。构思一个简短易记的土耳其语片名，并准确地将其呈现。构建一个独特的电影概念，而非模仿现有的系列作品。运用一个强有力的中心视觉元素，控制留白，采用写实的摄影风格，简洁的制作人员名单，以及统一的色彩调校。片名必须是海报中最清晰的文字元素。</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/old-master-portrait-look"><img src="./assets/thumbs/old-master-portrait-look.jpg" alt="古典肖像感" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/old-master-portrait-look">古典肖像感</a></strong><br/>
@@ -1906,6 +2109,8 @@
 在她身后，斑驳的蓝绿色和深蓝色石膏墙面暗示着岁月的痕迹和静谧的庄严。柔和的光线从左侧倾泻而下，勾勒出她手臂和裙摆的轮廓，而右侧则笼罩在淡淡的阴影中。运用克制的冷暖色调对比、艺术摄影技巧、电影般的色彩分级、丰富的触感质感以及永恒的沉思氛围。</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/renaissance-portrait"><img src="./assets/thumbs/renaissance-portrait.jpg" alt="文艺复兴古典肖像" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/renaissance-portrait">文艺复兴古典肖像</a></strong><br/>
@@ -1926,8 +2131,6 @@
         <pre>将输入图像中的主体转化为生动有趣的黏土动画角色，并保持其相似度。采用手工橡皮泥风格，画面简洁，哑光黏土材质，带有指纹痕迹，大而富有表现力的眼睛，圆润的五官，温暖的摄影棚灯光，柔和的粉彩色背景。</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/photo-with-my-future-self"><img src="./assets/thumbs/photo-with-my-future-self.jpg" alt="与30年后的自己合影" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/photo-with-my-future-self">与30年后的自己合影</a></strong><br/>
@@ -1938,6 +2141,8 @@
         <pre>生成一张我和30年后的自己的照片，我们都看着镜头，头微微向对方倾斜。让未来的自己穿上不同的衣服，更符合年龄，但也要和我现在的衣服搭配。</pre>
       </details>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/ferry-window-light"><img src="./assets/thumbs/ferry-window-light.jpg" alt="渡轮窗光 · 忧郁回眸" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/ferry-window-light">渡轮窗光 · 忧郁回眸</a></strong><br/>
@@ -1983,8 +2188,6 @@
 保持人物身份、五官、发型、服装和背景连续稳定。一镜到底，不推拉、不切换。只有女生本人说话，无其他人声、画外音、旁白、背景音乐、字幕或水印。</pre>
       </details>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/lipstick-e-commerce"><img src="./assets/thumbs/lipstick-e-commerce.jpg" alt="口红电商图" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/lipstick-e-commerce">口红电商图</a></strong><br/>
@@ -1995,8 +2198,6 @@
         <pre>韩国美女模特口红电商宣传图</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
-    <td width="33.3%" valign="top"></td>
   </tr>
 </table>
 

@@ -8,7 +8,7 @@
 
 精选丝滑一镜到底、瞬间变装与空间穿越转场提示词，适合制作高完播率的创意短视频与潮流卡点内容。
 
-本专题共收录 **3** 条实测可用提示词，点击任意封面即可跳转官网播放高清效果并一键复刻。
+本专题共收录 **5** 条实测可用提示词，点击任意封面即可跳转官网播放高清效果并一键复刻。
 
 </div>
 
@@ -57,6 +57,71 @@
 负面提示词：换脸、服装变化、转场后人物变样、甩镜推迟、肢体畸形、手指错乱、多余手臂、背景建筑扭曲、画面闪烁、硬切镜头、低清、水印、字幕</pre>
       </details>
     </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/pajamas-to-black-dress-hard-cut-outfit-change"><img src="../assets/thumbs/pajamas-to-black-dress-hard-cut-outfit-change.jpg" alt="睡衣到黑裙的硬切变装" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/pajamas-to-black-dress-hard-cut-outfit-change">睡衣到黑裙的硬切变装</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/WAdam_bossman/status/2133769219993157744">x.com</a></sub><br/><sub>#人像 #时尚街拍 #创意风格</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/pajamas-to-black-dress-hard-cut-outfit-change"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>所有左右均以观看者视角为准。实时 1 倍速，无慢放。以提供的首帧图作为开场第 0 帧，生成约 5 秒、9:16 竖屏变装视频。全程固定机位、禁数字变焦、禁推拉摇移，手机竖屏直出质感，室内暖光从左上方打下，暗部带轻微高感颗粒，禁 HDR 锐化。
+
+构图坐标：开场头顶约在画高 7%、双眼约在画高 16%、椅面约在画高 65%，人物居中占画宽约 70%；变装后头顶约在画高 10%、双眼约在画高 16%。机位、黑色高脚椅和深棕木纹墙背景全程不变，只是人物坐姿和服装改变。
+
+主体锚点：同一位成年女性，栗棕色高马尾，柔和圆脸，杏眼自然卧蚕，浅珊瑚粉唇，不戴眼镜。开场穿浅粉色缎面短袖睡衣套装，白色细滚边、白色纽扣，双手撑在椅面两侧，双腿并拢朝镜头伸直。变装后高马尾放下变成栗棕色大波浪长发垂到胸前，穿黑色细吊带亮片上身、长款开衩黑裙，穿黑色红底高跟鞋，左手在肩侧捏着一根细长黑色道具，左手腕一根细银手链全程不变。
+
+动作链与切镜（总长约 5 秒，第 2.0 秒一次硬切变装）：
+0-1 秒：她坐在椅子上正对镜头，身体轻微后靠再坐直，嘴唇微张，眼神看镜头，高马尾随动作轻晃。
+1-1.6 秒：她抬起观看者右侧的手朝镜头伸出，五指张开，随即收手。
+1.6-2.0 秒：她猛地抬起观看者左侧的腿朝镜头踢出，浅粉色裤腿快速放大糊满整个画面，当转场遮罩。
+2.0 秒硬切：同一机位同一椅子，她已换成黑裙大波浪造型，踢出的腿朝镜头伸直，黑色红底鞋底正对镜头占画面右上区域，另一条腿朝镜头垂下。
+2.5-5 秒：她把伸直的腿收回，向观看者右侧交叉叠到另一条腿上，双腿交叉定格，左手捏细长道具停在肩侧，头微微仰起，眼神向下看镜头，结尾保持不动。
+
+声音层：无中文歌词、无旁白，只有强劲电子鼓点节拍，在第 2.0 秒硬切处落一个重拍。不要字幕、水印、贴纸或文字，不要新增人物。</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/rooftop-acappella-snap-to-sunrise"><img src="../assets/thumbs/rooftop-acappella-snap-to-sunrise.jpg" alt="响指天亮天台清唱" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/rooftop-acappella-snap-to-sunrise">响指天亮天台清唱</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/ProofOfVibe_HQ/status/2133717630758371764">x.com</a></sub><br/><sub>#人像 #创意风格 #手势互动</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/rooftop-acappella-snap-to-sunrise"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>使用上传图片作为视频首帧和人物参考，生成一段真实自然、具有生活感的真人音乐短视频。
+
+女孩穿着白色短袖，披着自然的黑色长发，站在城市天台上，身后是深蓝色的夜空和零星亮着灯的高楼。
+
+【动作时间线】
+
+0–3 秒
+女孩微微歪着头，温柔地看向镜头，开始轻声唱歌。微风轻轻吹动发丝，表情自然，嘴型与歌声精准同步。
+
+3–6 秒
+女孩站在原地继续唱歌，身体随着旋律轻微摆动，镜头缓慢拉远，逐渐露出更多城市夜景。
+
+6–7 秒
+女孩微笑着抬起右手，在脸旁清晰地打一个响指。就在响指声响起的瞬间，整个背景从黑夜瞬间变成白天！夜空变成明亮的蓝天，晨光照亮整座城市。不要渐变，不要延时摄影，不要闪白。
+
+7–10 秒
+女孩自然放下手，继续唱完最后一句，阳光温柔地洒在发丝上，最后对着镜头露出甜美的微笑。
+
+【英文清唱歌词】
+
+The city's fast asleep
+Under midnight skies
+With just one little wish
+（响指，天亮）
+I make the sun rise
+
+【声音要求】
+清澈温柔的年轻女性嗓音，自然英文清唱，无伴奏。响指声清脆明确，天亮后加入轻微的清晨鸟鸣。
+
+【重要限制】
+全程一镜到底，保持人物五官、发型、服装和建筑物位置一致。人物始终站在原地，只有环境光线和昼夜发生变化。禁止换脸、发型变化、手指畸形、多余动作、字幕及水印。</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/hair-flip-outfit-change-seaside-red-dress"><img src="../assets/thumbs/hair-flip-outfit-change-seaside-red-dress.jpg" alt="甩头变装·海边红裙" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/hair-flip-outfit-change-seaside-red-dress">甩头变装·海边红裙</a></strong><br/>
@@ -131,5 +196,6 @@
 不要任何音乐、额外剪辑、缓慢换装、闪光转场、换脸、多余的手、手指变形、锅铲复制、揭示后残留围裙、厨房几何变化、悬浮首饰、夸张跳舞、塑料感面部解剖、字幕、标志或水印。</pre>
       </details>
     </td>
+    <td width="33.3%" valign="top"></td>
   </tr>
 </table>

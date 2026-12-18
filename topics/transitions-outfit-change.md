@@ -8,7 +8,7 @@
 
 Creative AI prompts for seamless one-take transitions, instant outfit changes, and portal-style scene morphs built for high-retention short videos.
 
-**3** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
+**5** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
 
 </div>
 
@@ -57,6 +57,62 @@ Parameters:
 Negative prompt: face swap, outfit change, character changes after the transition, delayed whip pan, deformed limbs, messy fingers, extra arms, distorted background buildings, flickering, hard cuts, low resolution, watermark, subtitles.</pre>
       </details>
     </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/pajamas-to-black-dress-hard-cut-outfit-change"><img src="../assets/thumbs/pajamas-to-black-dress-hard-cut-outfit-change.jpg" alt="Pajamas to Black Dress Hard-Cut Outfit Change" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/pajamas-to-black-dress-hard-cut-outfit-change">Pajamas to Black Dress Hard-Cut Outfit Change</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/WAdam_bossman/status/2133769219993157744">x.com</a></sub><br/><sub>#Portrait #Fashion #Creative Style</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/pajamas-to-black-dress-hard-cut-outfit-change"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>All left/right are from viewer's perspective. Real-time 1x speed, no slow motion. Use the provided first frame as frame 0; generate an approx. 5s 9:16 vertical outfit-change video. Fixed camera throughout, no digital zoom, no pan/tilt/dolly; phone vertical direct-output look; indoor warm light from upper left; slight high-ISO grain in shadows; no HDR sharpening.
+
+Composition: opening head top at ~7% frame height, eyes ~16%, chair seat ~65%, subject centered at ~70% frame width; after change head top ~10%, eyes ~16%. Camera, black high stool and dark brown wood-grain wall background remain unchanged throughout; only pose and outfit change.
+
+Subject anchor: same adult woman, chestnut-brown high ponytail, soft round face, almond eyes with natural aegyo sal, light coral-pink lips, no glasses. Opening: light pink satin short-sleeve pajama set with thin white piping and white buttons, hands braced on both sides of chair seat, legs together extended toward camera. After change: ponytail down into chestnut-brown big wavy long hair falling to chest; black thin-strap sequined top, long slit black skirt, black red-soled high heels; left hand pinches a slender black prop at shoulder side; thin silver bracelet on left wrist unchanged throughout.
+
+Action chain &amp; cut (~5s total, one hard cut at 2.0s):
+0-1s: seated facing camera, leans back slightly then sits upright, lips slightly parted, eyes on camera, high ponytail sways.
+1-1.6s: raises viewer-right hand toward camera, fingers spread, then withdraws.
+1.6-2.0s: sharply kicks viewer-left leg toward camera; light pink pant leg rapidly enlarges to fill frame as transition wipe.
+2.0s hard cut: same camera and chair; she is now in black dress with wavy hair, kicked leg extended toward camera, black red sole facing camera in upper-right area, other leg hanging toward camera.
+2.5-5s: retracts extended leg, crosses it over the other leg toward viewer right, legs crossed and frozen; left hand pinches slender prop at shoulder side, head tilted slightly up, eyes looking down at camera, holds still to end.
+
+Audio: no Chinese lyrics or narration, only strong electronic drum beat, with a heavy beat on the 2.0s hard cut. No subtitles, watermark, stickers or text; no additional people.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/rooftop-acappella-snap-to-sunrise"><img src="../assets/thumbs/rooftop-acappella-snap-to-sunrise.jpg" alt="Rooftop A Cappella: Snap to Sunrise" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/rooftop-acappella-snap-to-sunrise">Rooftop A Cappella: Snap to Sunrise</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/ProofOfVibe_HQ/status/2133717630758371764">x.com</a></sub><br/><sub>#Portrait #Creative Style #Hand Gestures</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/rooftop-acappella-snap-to-sunrise"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Use the uploaded image as the video's first frame and character reference to create a realistic, natural, slice-of-life live-action music short video.
+
+A girl in a white short-sleeve top with natural long black hair stands on a city rooftop, with a deep blue night sky and scattered lit high-rises behind her.
+
+[Action Timeline]
+0–3s: She tilts her head slightly, looks gently into the camera, and begins singing softly. A light breeze moves her hair; natural expression, precise lip-sync with the vocals.
+3–6s: She stays in place, continues singing, and sways slightly to the melody. The camera slowly pulls back, revealing more of the city night view.
+6–7s: Smiling, she raises her right hand and gives a clear snap beside her face. At the exact snap, the whole background instantly switches from night to day: the night sky becomes bright blue, and morning sunlight illuminates the city. No fade, no timelapse, no white flash.
+7–10s: She naturally lowers her hand, finishes the last line, sunlight gently highlights her hair, and she ends with a sweet smile to the camera.
+
+[English A Cappella Lyrics]
+The city's fast asleep
+Under midnight skies
+With just one little wish
+(snap, sunrise)
+I make the sun rise
+
+[Audio]
+Clear, gentle young female voice; natural English a cappella, no accompaniment. The snap is crisp and distinct; add soft morning birdsong after sunrise.
+
+[Key Restrictions]
+One continuous shot throughout. Keep facial features, hairstyle, outfit, and building positions consistent. The character remains in place; only lighting and day-night change. No face swap, hairstyle change, deformed fingers, extra movements, subtitles, or watermarks.</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/hair-flip-outfit-change-seaside-red-dress"><img src="../assets/thumbs/hair-flip-outfit-change-seaside-red-dress.jpg" alt="Hair-Flip Outfit Change: Seaside Red Dress" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/hair-flip-outfit-change-seaside-red-dress">Hair-Flip Outfit Change: Seaside Red Dress</a></strong><br/>
@@ -118,5 +174,6 @@ CONTINUITY: Exactly one makeover cut. Keep identity and kitchen layout consisten
 NEGATIVE: No music, extra cuts, slow costume morphing, flashing transition, face replacement, extra hands, warped fingers, duplicated spatula, residual apron after reveal, changing kitchen geometry, floating jewelry, exaggerated dancing, plastic facial anatomy, subtitles, logos, or watermarks.</pre>
       </details>
     </td>
+    <td width="33.3%" valign="top"></td>
   </tr>
 </table>

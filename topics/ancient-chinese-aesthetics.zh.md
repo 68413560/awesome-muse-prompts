@@ -8,7 +8,7 @@
 
 精选汉服、仙侠、武侠与历史国风 AI 提示词案例，涵盖衣袂飘动、水墨意境与东方光影运镜，一键复制生成唯美国风大片。
 
-本专题共收录 **1** 条实测可用提示词，点击任意封面即可跳转官网播放高清效果并一键复刻。
+本专题共收录 **2** 条实测可用提示词，点击任意封面即可跳转官网播放高清效果并一键复刻。
 
 </div>
 
@@ -16,6 +16,16 @@
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/zh/gallery/china-in-a-drop-of-ink"><img src="../assets/thumbs/china-in-a-drop-of-ink.jpg" alt="一滴墨里的中国" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/zh/gallery/china-in-a-drop-of-ink">一滴墨里的中国</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/zh/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/andyfeng2016/status/2133435605774389670">x.com</a></sub><br/><sub>#东方美学 #创意风格</sub><br/>
+      <sub><a href="https://www.museaigen.com/zh/gallery/china-in-a-drop-of-ink"><strong>▶ 在线看视频 & 同款生成 →</strong></a></sub>
+      <details>
+        <summary><sub>📋 展开提示词</sub></summary>
+        <pre>国风短片《一滴墨里的中国》：一滴墨落在宣纸上，晕开千里江山。一轮明月化作青花瓷盘，盘中的锦鲤游过丝绸与刺绣，穿越人间烟火，最终化作金龙腾空。以水墨转场串联画面，尽显东方美学。</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/zh/gallery/nine-tailed-white-fox-red-clad-swordswoman"><img src="../assets/thumbs/nine-tailed-white-fox-red-clad-swordswoman.jpg" alt="青丘九尾白狐俯首红衣女侠" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/zh/gallery/nine-tailed-white-fox-red-clad-swordswoman">青丘九尾白狐俯首红衣女侠</a></strong><br/>
@@ -109,7 +119,6 @@
 而那个渺小的红衣女子，披风长发在风中飞扬，始终没有后退一步。</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
     <td width="33.3%" valign="top"></td>
   </tr>
 </table>

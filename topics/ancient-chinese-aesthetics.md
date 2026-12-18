@@ -8,7 +8,7 @@
 
 Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics featuring flowing fabrics, poetic lighting, and cinematic camera movement.
 
-**1** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
+**2** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
 
 </div>
 
@@ -16,6 +16,16 @@ Curated AI prompts for Hanfu, Xianxia, Wuxia, and classical Oriental aesthetics 
 
 <table>
   <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/china-in-a-drop-of-ink"><img src="../assets/thumbs/china-in-a-drop-of-ink.jpg" alt="China in a Drop of Ink" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/china-in-a-drop-of-ink">China in a Drop of Ink</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/andyfeng2016/status/2133435605774389670">x.com</a></sub><br/><sub>#Oriental Aesthetics #Creative Style</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/china-in-a-drop-of-ink"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Chinese-style short film &quot;China in a Drop of Ink&quot;: a drop of ink falls onto rice paper and blooms into a thousand miles of rivers and mountains. A full moon turns into a blue-and-white porcelain plate; koi fish in the plate swim across silk and embroidery, pass through scenes of everyday life, and finally transform into a golden dragon soaring into the sky. Ink-wash transitions link every shot, fully expressing Eastern aesthetics.</pre>
+      </details>
+    </td>
     <td width="33.3%" valign="top">
       <a href="https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman"><img src="../assets/thumbs/nine-tailed-white-fox-red-clad-swordswoman.jpg" alt="Nine-Tailed White Fox Bows to Red-Clad Swordswoman" width="100%" /></a><br/>
       <strong><a href="https://www.museaigen.com/gallery/nine-tailed-white-fox-red-clad-swordswoman">Nine-Tailed White Fox Bows to Red-Clad Swordswoman</a></strong><br/>
@@ -64,7 +74,6 @@ Negative Prompt: No four eyes, duplicate eyes, double-face dissolve, eye afterim
 Pacing: 1s: viewers sense a presence deep in the peaks. 3s: a massive forepaw breaks the cloud sea. 6s: the beast's impossible scale sinks in. 9s: the deity's face fills the entire sky—while the tiny red-clad woman, cloak and hair whipping in the wind, never takes a step back.</pre>
       </details>
     </td>
-    <td width="33.3%" valign="top"></td>
     <td width="33.3%" valign="top"></td>
   </tr>
 </table>
